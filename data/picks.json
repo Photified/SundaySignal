@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-  "lastSuccessfulUpdate": "2026-11-29T08:47:05.854909+00:00",
+  "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+  "lastSuccessfulUpdate": "2026-11-29T17:51:02.406563+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
-      "count": 7,
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
+      "count": 5,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
-      "count": 61,
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
+      "count": 66,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
       "count": 77,
       "message": "Public expert selections retrieved"
     },
@@ -47,11 +47,11 @@
       "feed": "https://www.covers.com/nfl",
       "website": "https://www.covers.com/nfl",
       "enabled": true,
-      "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
       "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
       "count": 1,
-      "message": "Public expert selections retrieved"
+      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
       "id": "sportschat",
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
       "count": 9,
       "message": "Public expert selections retrieved"
     },
@@ -76,8 +76,8 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
       "count": 1,
       "message": "Public expert selections retrieved"
     },
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,794 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-      "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00",
-      "count": 4,
+      "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
+      "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "a190e6b50db7f14a",
+      "title": "Bet This NFL Player Prop Parlay in Week 12 for Shot at 15-1 Payout",
+      "url": "https://www.sportsbettingdime.com/news/nfl/player-prop-parlay-week-12-shot-at-15-1-payout/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Matt McEwan",
+      "publishedAt": "2026-11-29T15:30:00+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
+    {
+      "id": "cc15d0a2cf6b605f",
+      "title": "NFL Week 12 Picks, Predictions and Parlays",
+      "url": "https://www.bettingpros.com/articles/nfl-week-12-picks-predictions-and-parlays/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Maher",
+      "publishedAt": "2026-11-29T14:27:28+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": []
+    },
+    {
+      "id": "1214c63c0f6810f4",
+      "title": "NFL Sunday Night Football Same Game Parlay: Raiders vs. Browns",
+      "url": "https://www.bettingpros.com/articles/nfl-sunday-night-football-same-game-parlay-raiders-vs-browns/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Josh Shepardson",
+      "publishedAt": "2026-11-29T12:15:28+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 650,
+          "legs": [
+            {
+              "selection": "Quinshon Judkins Over 16.5 Rush Attempts ( +102 )",
+              "market": "Props",
+              "context": "Las Vegas Raiders at Cleveland Browns",
+              "event": {
+                "id": "401873086",
+                "startAt": "2026-11-30T01:20Z",
+                "state": "pre",
+                "teams": [
+                  "Browns",
+                  "Raiders"
+                ],
+                "matchup": "Las Vegas Raiders at Cleveland Browns",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Quinshon Judkins Over 61.5 Rushing Yards ( -113 )",
+              "market": "Props",
+              "context": "Las Vegas Raiders at Cleveland Browns",
+              "event": {
+                "id": "401873086",
+                "startAt": "2026-11-30T01:20Z",
+                "state": "pre",
+                "teams": [
+                  "Browns",
+                  "Raiders"
+                ],
+                "matchup": "Las Vegas Raiders at Cleveland Browns",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Fernando Mendoza Over 0.5 Interceptions ( -138 )",
+              "market": "Props",
+              "context": "Las Vegas Raiders at Cleveland Browns",
+              "event": {
+                "id": "401873086",
+                "startAt": "2026-11-30T01:20Z",
+                "state": "pre",
+                "teams": [
+                  "Browns",
+                  "Raiders"
+                ],
+                "matchup": "Las Vegas Raiders at Cleveland Browns",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Fernando Mendoza Over 17.5 Rushing Yards ( -109 )",
+              "market": "Props",
+              "context": "Las Vegas Raiders at Cleveland Browns",
+              "event": {
+                "id": "401873086",
+                "startAt": "2026-11-30T01:20Z",
+                "state": "pre",
+                "teams": [
+                  "Browns",
+                  "Raiders"
+                ],
+                "matchup": "Las Vegas Raiders at Cleveland Browns",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Browns",
+        "Raiders"
+      ]
+    },
+    {
+      "id": "8a6eaae3e5e55ae1",
+      "title": "NFL Sunday Night Football Anytime & First TD Scorers: Raiders vs. Browns",
+      "url": "https://www.bettingpros.com/articles/nfl-sunday-night-football-anytime-first-td-scorers-raiders-vs-browns/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Fanelli",
+      "publishedAt": "2026-11-29T12:15:24+00:00",
+      "picks": [
+        {
+          "selection": "Las Vegas Raiders First TD Scorer: Jack Bech ( +1000 )",
+          "market": "Props",
+          "context": "NFL Sunday Night Football Anytime & First TD Scorers: Raiders vs. Browns",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Jack Bech",
+            "team": "Raiders",
+            "athleteId": "4603186"
+          },
+          "event": {
+            "id": "401873086",
+            "startAt": "2026-11-30T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Cleveland Browns",
+            "week": 12,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cleveland Browns First TD Scorer: Harold Fannin Jr. ( +400 )",
+          "market": "Props",
+          "context": "NFL Sunday Night Football Anytime & First TD Scorers: Raiders vs. Browns",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Harold Fannin Jr.",
+            "team": "Browns",
+            "athleteId": "5083076"
+          },
+          "event": {
+            "id": "401873086",
+            "startAt": "2026-11-30T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Cleveland Browns",
+            "week": 12,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Browns",
+        "Raiders"
+      ]
+    },
+    {
+      "id": "5db26a5b3a7d904f",
+      "title": "NFL Anytime TD Scorers Picks & Predictions: Week 12 (2026)",
+      "url": "https://www.bettingpros.com/articles/nfl-anytime-td-scorers-picks-predictions-week-12-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mick Ciallela",
+      "publishedAt": "2026-11-29T12:15:20+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
+    {
+      "id": "e0d043ac81131bec",
+      "title": "NFL Same Game Parlays & Picks: Week 12 (2026)",
+      "url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-12-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Dan Servodidio",
+      "publishedAt": "2026-11-29T12:15:17+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 400,
+          "legs": [
+            {
+              "selection": "Mike Gesicki 25+ Receiving Yards ( -115 )",
+              "market": "Props",
+              "context": "New Orleans Saints at Cincinnati Bengals",
+              "event": {
+                "id": "401873087",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Saints"
+                ],
+                "matchup": "New Orleans Saints at Cincinnati Bengals",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Chase Brown 20+ Receiving Yards ( -192 )",
+              "market": "Props",
+              "context": "New Orleans Saints at Cincinnati Bengals",
+              "event": {
+                "id": "401873087",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Saints"
+                ],
+                "matchup": "New Orleans Saints at Cincinnati Bengals",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Tyler Shough 20+ Rushing Yards ( -122 )",
+              "market": "Props",
+              "context": "New Orleans Saints at Cincinnati Bengals",
+              "event": {
+                "id": "401873087",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Saints"
+                ],
+                "matchup": "New Orleans Saints at Cincinnati Bengals",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 415,
+          "legs": [
+            {
+              "selection": "Anthony Richardson 40+ Rushing Yards ( -106 )",
+              "market": "Props",
+              "context": "New York Giants at Indianapolis Colts",
+              "event": {
+                "id": "401873088",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Indianapolis Colts",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Anthony Gould 20+ Receiving Yards ( -106 )",
+              "market": "Props",
+              "context": "New York Giants at Indianapolis Colts",
+              "event": {
+                "id": "401873088",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Indianapolis Colts",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Cam Skattebo 60+ Rushing Yards ( -241 )",
+              "market": "Props",
+              "context": "New York Giants at Indianapolis Colts",
+              "event": {
+                "id": "401873088",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Indianapolis Colts",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 475,
+          "legs": [
+            {
+              "selection": "Ollie Gordon II Over 66.5 Rushing Yards ( -114 )",
+              "market": "Props",
+              "context": "New York Jets at Miami Dolphins",
+              "event": {
+                "id": "401873089",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Dolphins",
+                  "Jets"
+                ],
+                "matchup": "New York Jets at Miami Dolphins",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Kyle McCord Under 168.5 Passing Yards ( -111 )",
+              "market": "Props",
+              "context": "New York Jets at Miami Dolphins",
+              "event": {
+                "id": "401873089",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Dolphins",
+                  "Jets"
+                ],
+                "matchup": "New York Jets at Miami Dolphins",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Breece Hall 80+ Rushing + Receiving Yards ( -143 )",
+              "market": "Props",
+              "context": "New York Jets at Miami Dolphins",
+              "event": {
+                "id": "401873089",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Dolphins",
+                  "Jets"
+                ],
+                "matchup": "New York Jets at Miami Dolphins",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 405,
+          "legs": [
+            {
+              "selection": "Kirk Cousins 250+ Passing Yards ( +106 )",
+              "market": "Props",
+              "context": "Atlanta Falcons at Minnesota Vikings",
+              "event": {
+                "id": "401873084",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Falcons"
+                ],
+                "matchup": "Atlanta Falcons at Minnesota Vikings",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Justin Jefferson 6+ Receptions ( -212 )",
+              "market": "Props",
+              "context": "Atlanta Falcons at Minnesota Vikings",
+              "event": {
+                "id": "401873084",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Falcons"
+                ],
+                "matchup": "Atlanta Falcons at Minnesota Vikings",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Justin Jefferson 90+ Receiving Yards ( +111 )",
+              "market": "Props",
+              "context": "Atlanta Falcons at Minnesota Vikings",
+              "event": {
+                "id": "401873084",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Falcons"
+                ],
+                "matchup": "Atlanta Falcons at Minnesota Vikings",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Michael Penix Jr. Under 17.5 Completions ( -122 )",
+              "market": "Props",
+              "context": "Atlanta Falcons at Minnesota Vikings",
+              "event": {
+                "id": "401873084",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Falcons"
+                ],
+                "matchup": "Atlanta Falcons at Minnesota Vikings",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 485,
+          "legs": [
+            {
+              "selection": "Jakobi Meyers 70+ Receiving Yards ( -119 )",
+              "market": "Props",
+              "context": "Tennessee Titans at Jacksonville Jaguars",
+              "event": {
+                "id": "401873090",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Jaguars",
+                  "Titans"
+                ],
+                "matchup": "Tennessee Titans at Jacksonville Jaguars",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Josh Cameron 40+ Receiving Yards ( -134 )",
+              "market": "Props",
+              "context": "Tennessee Titans at Jacksonville Jaguars",
+              "event": {
+                "id": "401873090",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Jaguars",
+                  "Titans"
+                ],
+                "matchup": "Tennessee Titans at Jacksonville Jaguars",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Tony Pollard Under 53.5 Rushing Yards ( -109 )",
+              "market": "Props",
+              "context": "Tennessee Titans at Jacksonville Jaguars",
+              "event": {
+                "id": "401873090",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Jaguars",
+                  "Titans"
+                ],
+                "matchup": "Tennessee Titans at Jacksonville Jaguars",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 460,
+          "legs": [
+            {
+              "selection": "Zay Flowers 70+ Receiving Yards ( -129 )",
+              "market": "Props",
+              "context": "Baltimore Ravens at Houston Texans",
+              "event": {
+                "id": "401873085",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Texans",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Houston Texans",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Xavier Hutchinson 30+ Receiving Yards ( -138 )",
+              "market": "Props",
+              "context": "Baltimore Ravens at Houston Texans",
+              "event": {
+                "id": "401873085",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Texans",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Houston Texans",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Woody Marks 30+ Rushing Yards ( -110 )",
+              "market": "Props",
+              "context": "Baltimore Ravens at Houston Texans",
+              "event": {
+                "id": "401873085",
+                "startAt": "2026-11-29T18:00Z",
+                "state": "pre",
+                "teams": [
+                  "Texans",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Houston Texans",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 400,
+          "legs": [
+            {
+              "selection": "Patriots -2.5 ( -125 )",
+              "market": "Spread",
+              "context": "New England Patriots at Los Angeles Chargers",
+              "event": {
+                "id": "401873093",
+                "startAt": "2026-11-29T21:05Z",
+                "state": "pre",
+                "teams": [
+                  "Chargers",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Los Angeles Chargers",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Rhamondre Stevenson Over 68.5 Rushing + Receiving Yards ( -115 )",
+              "market": "Props",
+              "context": "New England Patriots at Los Angeles Chargers",
+              "event": {
+                "id": "401873093",
+                "startAt": "2026-11-29T21:05Z",
+                "state": "pre",
+                "teams": [
+                  "Chargers",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Los Angeles Chargers",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Ladd McConkey 35+ Receiving Yards ( -112 )",
+              "market": "Props",
+              "context": "New England Patriots at Los Angeles Chargers",
+              "event": {
+                "id": "401873093",
+                "startAt": "2026-11-29T21:05Z",
+                "state": "pre",
+                "teams": [
+                  "Chargers",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Los Angeles Chargers",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 475,
+          "legs": [
+            {
+              "selection": "Trey McBride 7+ Receptions ( -152 )",
+              "market": "Props",
+              "context": "Washington Commanders at Arizona Cardinals",
+              "event": {
+                "id": "401873092",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "Cardinals",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Arizona Cardinals",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Trey McBride 50+ Receiving Yards ( -209 )",
+              "market": "Props",
+              "context": "Washington Commanders at Arizona Cardinals",
+              "event": {
+                "id": "401873092",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "Cardinals",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Arizona Cardinals",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Antonio Williams 40+ Receiving Yards ( -117 )",
+              "market": "Props",
+              "context": "Washington Commanders at Arizona Cardinals",
+              "event": {
+                "id": "401873092",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "Cardinals",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Arizona Cardinals",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Stefon Diggs 40+ Receiving Yards ( -142 )",
+              "market": "Props",
+              "context": "Washington Commanders at Arizona Cardinals",
+              "event": {
+                "id": "401873092",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "Cardinals",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Arizona Cardinals",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        },
+        {
+          "label": "Expert parlay",
+          "americanOdds": 460,
+          "legs": [
+            {
+              "selection": "Jaxon Smith-Njigba 90+ Receiving Yards ( -134 )",
+              "market": "Props",
+              "context": "Seattle Seahawks at San Francisco 49ers",
+              "event": {
+                "id": "401873091",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "49ers",
+                  "Seahawks"
+                ],
+                "matchup": "Seattle Seahawks at San Francisco 49ers",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Jadarian Price 10+ Receiving Yards ( -120 )",
+              "market": "Props",
+              "context": "Seattle Seahawks at San Francisco 49ers",
+              "event": {
+                "id": "401873091",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "49ers",
+                  "Seahawks"
+                ],
+                "matchup": "Seattle Seahawks at San Francisco 49ers",
+                "week": 12,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "George Kittle Under 44.5 Receiving Yards ( -114 )",
+              "market": "Props",
+              "context": "Seattle Seahawks at San Francisco 49ers",
+              "event": {
+                "id": "401873091",
+                "startAt": "2026-11-29T21:25Z",
+                "state": "pre",
+                "teams": [
+                  "49ers",
+                  "Seahawks"
+                ],
+                "matchup": "Seattle Seahawks at San Francisco 49ers",
+                "week": 12,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": []
+    },
+    {
+      "id": "9c90828b8b0c6c1f",
+      "title": "Week 12 NFL Player Props Picks: Identifying the Best Prop Bet for Every Team",
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-12-nfl-player-props-picks-best-prop-bet-every-team/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Juan Pablo Aravena",
+      "publishedAt": "2026-11-29T12:15:00+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
     {
       "id": "ecb3802bcec5403a",
       "title": "Buccaneers vs Panthers Prediction 11/30/26 NFL Picks Today | Sports Chat Place",
@@ -1012,130 +1793,6 @@
       "parlays": [],
       "markets": [
         "Props"
-      ],
-      "teams": []
-    },
-    {
-      "id": "75e6b793eace377a",
-      "title": "NFL Picks Against the Spread for Week 12: Fading the Red-Hot 49ers",
-      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Zach Reger",
-      "publishedAt": "2026-11-27T16:49:11+00:00",
-      "picks": [
-        {
-          "selection": "Dolphins +5.5 vs Jets",
-          "market": "Spread",
-          "context": "NFL ATS Pick #1: Dolphins +5.5 vs Jets",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873089",
-            "startAt": "2026-11-29T18:00Z",
-            "state": "pre",
-            "teams": [
-              "Dolphins",
-              "Jets"
-            ],
-            "matchup": "New York Jets at Miami Dolphins",
-            "week": 12,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Seahawks +3 vs 49ers",
-          "market": "Spread",
-          "context": "NFL ATS Pick #2: Seahawks +3 vs 49ers",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873091",
-            "startAt": "2026-11-29T21:25Z",
-            "state": "pre",
-            "teams": [
-              "49ers",
-              "Seahawks"
-            ],
-            "matchup": "Seattle Seahawks at San Francisco 49ers",
-            "week": 12,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Cardinals +6.5 vs Commanders",
-          "market": "Spread",
-          "context": "NFL ATS Pick #3: Cardinals +6.5 vs Commanders",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873092",
-            "startAt": "2026-11-29T21:25Z",
-            "state": "pre",
-            "teams": [
-              "Cardinals",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Arizona Cardinals",
-            "week": 12,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "49ers",
-        "Cardinals",
-        "Commanders",
-        "Dolphins",
-        "Jets",
-        "Seahawks"
-      ]
-    },
-    {
-      "id": "66cad5bc9cd8296a",
-      "title": "12 NFL Betting Trends for Week 12: Tail the Broncos’ 8-2 ATS Streak",
-      "url": "https://www.sportsbettingdime.com/news/nfl/12-betting-trends-week-12-tail-broncos-8-2-ats-streak/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Chris Amberley",
-      "publishedAt": "2026-11-27T15:30:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Broncos"
-      ]
-    },
-    {
-      "id": "90b2c15466731e5a",
-      "title": "NFL Odds Movement for Week 12: Biggest Spread and Total Shifts",
-      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-odds-movement-week-12-biggest-spread-total-shifts/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Ryan Potts",
-      "publishedAt": "2026-11-27T14:43:16+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": []
-    },
-    {
-      "id": "aa9bf5b42d6f86f2",
-      "title": "6 Must-Bet NFL Player Trends to Bet in Week 12",
-      "url": "https://www.sportsbettingdime.com/news/nfl/6-must-bet-nfl-player-trends-to-bet-in-week-12/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Michael Harrison",
-      "publishedAt": "2026-11-27T14:07:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
       ],
       "teams": []
     },
@@ -2090,7 +2747,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2130,7 +2787,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2170,7 +2827,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2210,7 +2867,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2250,7 +2907,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2290,7 +2947,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2330,7 +2987,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2370,7 +3027,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2410,7 +3067,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2450,7 +3107,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2490,7 +3147,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2530,7 +3187,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2570,7 +3227,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2610,7 +3267,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2650,7 +3307,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2690,7 +3347,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2730,7 +3387,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2770,7 +3427,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2810,7 +3467,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2850,7 +3507,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2890,7 +3547,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2930,7 +3587,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3081,7 +3738,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3121,7 +3778,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3161,7 +3818,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3201,7 +3858,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3241,7 +3898,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3281,7 +3938,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3321,7 +3978,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3361,7 +4018,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3401,7 +4058,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3441,7 +4098,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3481,7 +4138,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3521,7 +4178,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3561,7 +4218,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3601,7 +4258,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3641,7 +4298,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3681,11 +4338,11 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "49ers +1.5",
+          "selection": "Seahawks -1.5",
           "market": "Spread",
           "context": "Seahawks vs 49ers",
           "eventDate": "2026-11-29",
@@ -3721,7 +4378,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3761,7 +4418,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3801,7 +4458,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3841,7 +4498,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3881,7 +4538,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3921,7 +4578,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4146,7 +4803,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4186,7 +4843,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4226,7 +4883,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4266,7 +4923,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4306,7 +4963,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4346,7 +5003,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4386,7 +5043,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4426,7 +5083,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4466,7 +5123,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4506,7 +5163,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4546,7 +5203,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4586,7 +5243,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4626,7 +5283,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4666,7 +5323,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4706,7 +5363,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4746,7 +5403,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4786,7 +5443,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4826,7 +5483,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4866,7 +5523,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4906,7 +5563,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4946,7 +5603,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4986,7 +5643,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5026,7 +5683,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5066,7 +5723,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5106,7 +5763,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5146,7 +5803,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5186,7 +5843,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5226,7 +5883,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5266,7 +5923,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5306,7 +5963,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5346,7 +6003,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5386,7 +6043,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5426,7 +6083,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-29T08:47:05.854909+00:00",
+      "observedAt": "2026-11-29T17:51:02.406563+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -7258,46 +7915,6 @@
         "Colts",
         "Texans"
       ]
-    },
-    {
-      "id": "7573b7075ebeba4d",
-      "title": "NFL Picks and Props for Week 10 Sunday Slate",
-      "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-10-sunday-slate-146560",
-      "publisher": "RotoWire",
-      "sourceId": "rotowire",
-      "author": "Daniel Dobish",
-      "publishedAt": "2026-11-15T10:11:00+00:00",
-      "picks": [
-        {
-          "selection": "Raiders QB Fernando Mendoza Under 188.5 Passing Yards (-115 BetMGM)",
-          "market": "Props",
-          "context": "Seattle Seahawks at Las Vegas Raiders Prop Plays",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Fernando Mendoza",
-            "team": "Raiders",
-            "athleteId": "4837248"
-          },
-          "event": null
-        },
-        {
-          "selection": "Raiders QB Fernando Mendoza Over 0.5 Passing Interceptions (-150 Bet365)",
-          "market": "Props",
-          "context": "Seattle Seahawks at Las Vegas Raiders Prop Plays",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Fernando Mendoza",
-            "team": "Raiders",
-            "athleteId": "4837248"
-          },
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
     }
   ],
   "refreshMinutes": 60,
@@ -7665,8 +8282,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-11-29T08:47:05.854909+00:00",
-    "lastSuccessAt": "2026-11-29T08:47:05.854909+00:00"
+    "checkedAt": "2026-11-29T17:51:02.406563+00:00",
+    "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
