@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-  "lastSuccessfulUpdate": "2026-11-30T22:35:20.199888+00:00",
+  "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+  "lastSuccessfulUpdate": "2026-12-01T11:50:55.836116+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-      "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
-      "count": 3,
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+      "lastSuccessAt": "2026-12-01T11:50:55.836116+00:00",
+      "count": 2,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-      "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+      "lastSuccessAt": "2026-12-01T11:50:55.836116+00:00",
       "count": 67,
       "message": "Feed retrieved successfully"
     },
@@ -34,11 +34,11 @@
       "feed": "https://www.cbssports.com/nfl/picks/experts/",
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
-      "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
       "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
       "count": 7,
-      "message": "Public expert selections retrieved"
+      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
       "id": "covers",
@@ -47,11 +47,11 @@
       "feed": "https://www.covers.com/nfl",
       "website": "https://www.covers.com/nfl",
       "enabled": true,
-      "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
       "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
       "count": 1,
-      "message": "Public expert selections retrieved"
+      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
       "id": "sportschat",
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-      "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+      "lastSuccessAt": "2026-12-01T11:50:55.836116+00:00",
       "count": 9,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
       "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,8 +104,8 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-      "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
+      "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+      "lastSuccessAt": "2026-12-01T11:50:55.836116+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
@@ -133,7 +133,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -156,7 +156,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -215,7 +215,7 @@
               "event": {
                 "id": "401873094",
                 "startAt": "2026-12-01T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Buccaneers",
                   "Panthers"
@@ -232,7 +232,7 @@
               "event": {
                 "id": "401873094",
                 "startAt": "2026-12-01T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Buccaneers",
                   "Panthers"
@@ -249,7 +249,7 @@
               "event": {
                 "id": "401873094",
                 "startAt": "2026-12-01T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Buccaneers",
                   "Panthers"
@@ -292,7 +292,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -315,7 +315,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -352,7 +352,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -375,7 +375,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -398,7 +398,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -626,7 +626,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -655,21 +655,6 @@
       "parlays": [],
       "markets": [
         "Totals"
-      ],
-      "teams": []
-    },
-    {
-      "id": "a190e6b50db7f14a",
-      "title": "Bet This NFL Player Prop Parlay in Week 12 for Shot at 15-1 Payout",
-      "url": "https://www.sportsbettingdime.com/news/nfl/player-prop-parlay-week-12-shot-at-15-1-payout/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Matt McEwan",
-      "publishedAt": "2026-11-29T15:30:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
       ],
       "teams": []
     },
@@ -1441,7 +1426,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -2997,7 +2982,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3037,7 +3022,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3188,7 +3173,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3228,7 +3213,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3453,7 +3438,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3493,7 +3478,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3533,7 +3518,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -3822,7 +3807,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -4131,7 +4116,7 @@
           "event": {
             "id": "401873094",
             "startAt": "2026-12-01T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Buccaneers",
               "Panthers"
@@ -5228,18 +5213,6 @@
   "refreshMinutes": 60,
   "games": [
     {
-      "id": "401873094",
-      "startAt": "2026-12-01T01:15Z",
-      "state": "pre",
-      "teams": [
-        "Buccaneers",
-        "Panthers"
-      ],
-      "matchup": "Carolina Panthers at Tampa Bay Buccaneers",
-      "week": 12,
-      "season": 2026
-    },
-    {
       "id": "401873079",
       "startAt": "2026-11-26T01:00Z",
       "state": "post",
@@ -5420,6 +5393,18 @@
       "season": 2026
     },
     {
+      "id": "401873094",
+      "startAt": "2026-12-01T01:15Z",
+      "state": "post",
+      "teams": [
+        "Buccaneers",
+        "Panthers"
+      ],
+      "matchup": "Carolina Panthers at Tampa Bay Buccaneers",
+      "week": 12,
+      "season": 2026
+    },
+    {
       "id": "401873096",
       "startAt": "2026-12-04T01:15Z",
       "state": "pre",
@@ -5590,8 +5575,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-11-30T22:35:20.199888+00:00",
-    "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00"
+    "checkedAt": "2026-12-01T11:50:55.836116+00:00",
+    "lastSuccessAt": "2026-12-01T11:50:55.836116+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
