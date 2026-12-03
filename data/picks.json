@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-  "lastSuccessfulUpdate": "2026-12-02T10:53:05.735460+00:00",
+  "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+  "lastSuccessfulUpdate": "2026-12-03T13:25:20.378700+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00",
-      "count": 5,
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
+      "count": 7,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00",
-      "count": 70,
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
+      "count": 72,
       "message": "Feed retrieved successfully"
     },
     {
@@ -34,11 +34,11 @@
       "feed": "https://www.cbssports.com/nfl/picks/experts/",
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
-      "status": "unavailable",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-11-30T22:35:20.199888+00:00",
-      "count": 7,
-      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
+      "status": "ok",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
+      "count": 56,
+      "message": "Public expert selections retrieved"
     },
     {
       "id": "covers",
@@ -48,8 +48,8 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
       "count": 1,
       "message": "Public expert selections retrieved"
     },
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
       "count": 10,
       "message": "Public expert selections retrieved"
     },
@@ -75,11 +75,11 @@
       "kind": "articles",
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
-      "status": "unavailable",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-11-29T17:51:02.406563+00:00",
+      "status": "ok",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
       "count": 1,
-      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
+      "message": "Public expert selections retrieved"
     },
     {
       "id": "sportingnews",
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,36 +104,39 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-      "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00",
+      "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+      "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
     {
-      "id": "78c70be0e4411645",
-      "title": "Vikings vs Panthers Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/minnesota-vikings-vs-carolina-panthers-prediction-12-6-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Andrew",
-      "publishedAt": "2026-12-02T00:22:01+00:00",
+      "id": "a4d7581f39b5e3af",
+      "title": "NFL Chiefs vs Rams expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
       "picks": [
         {
-          "selection": "Minnesota Vikings -6.5",
+          "selection": "Chiefs -2.5",
           "market": "Spread",
-          "context": "Carolina Panthers @ Minnesota Vikings Betting Trends: Week 13",
-          "method": "Explicit selection in publisher feed",
+          "context": "Chiefs vs Rams",
+          "eventDate": "2026-12-03",
+          "method": "Named analyst selection on public CBS board",
           "event": {
-            "id": "401873106",
-            "startAt": "2026-12-06T21:25Z",
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
             "state": "pre",
             "teams": [
-              "Vikings",
-              "Panthers"
+              "Rams",
+              "Chiefs"
             ],
-            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
             "week": 13,
             "season": 2026
           }
@@ -144,33 +147,156 @@
         "Spread"
       ],
       "teams": [
-        "Panthers",
-        "Vikings"
+        "Chiefs",
+        "Rams"
       ]
     },
     {
-      "id": "e506bcf962c046b6",
-      "title": "Giants vs 49ers Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/ny-giants-vs-san-francisco-49ers-prediction-12-6-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Andrew",
-      "publishedAt": "2026-12-02T00:18:31+00:00",
+      "id": "032b22d1b14878bc",
+      "title": "NFL Chiefs vs Rams expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
       "picks": [
         {
-          "selection": "New York Giants +6",
+          "selection": "Rams +2.5",
           "market": "Spread",
-          "context": "San Francisco 49ers @ New York Giants Betting Trends: Week 13",
-          "method": "Explicit selection in publisher feed",
+          "context": "Chiefs vs Rams",
+          "eventDate": "2026-12-03",
+          "method": "Named analyst selection on public CBS board",
           "event": {
-            "id": "401873095",
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "f6f0900e0f04622a",
+      "title": "NFL Chiefs vs Rams expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Rams +2.5",
+          "market": "Spread",
+          "context": "Chiefs vs Rams",
+          "eventDate": "2026-12-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "d2a614161332e5f7",
+      "title": "NFL Chiefs vs Rams expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Rams +2.5",
+          "market": "Spread",
+          "context": "Chiefs vs Rams",
+          "eventDate": "2026-12-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "b4ff343785f990f9",
+      "title": "NFL Bengals vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bengals -7",
+          "market": "Spread",
+          "context": "Bengals vs Browns",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873097",
             "startAt": "2026-12-06T18:00Z",
             "state": "pre",
             "teams": [
-              "Giants",
-              "49ers"
+              "Browns",
+              "Bengals"
             ],
-            "matchup": "San Francisco 49ers at New York Giants",
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
             "week": 13,
             "season": 2026
           }
@@ -181,24 +307,467 @@
         "Spread"
       ],
       "teams": [
-        "Giants",
-        "49ers"
+        "Bengals",
+        "Browns"
       ]
     },
     {
-      "id": "019bd8f9c4f8b259",
-      "title": "Bears vs Jaguars Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/chicago-bears-vs-jacksonville-jaguars-prediction-12-6-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Andrew",
-      "publishedAt": "2026-12-02T00:15:32+00:00",
+      "id": "0fbe901e61e6b7aa",
+      "title": "NFL Bengals vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
       "picks": [
         {
-          "selection": "Jacksonville Jaguars +3.5",
+          "selection": "Bengals -7",
           "market": "Spread",
-          "context": "Jacksonville Jaguars @ Chicago Bears Betting Trends: Week 13",
-          "method": "Explicit selection in publisher feed",
+          "context": "Bengals vs Browns",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873097",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bengals",
+        "Browns"
+      ]
+    },
+    {
+      "id": "67ed5f553b325c85",
+      "title": "NFL Bengals vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Browns +7",
+          "market": "Spread",
+          "context": "Bengals vs Browns",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873097",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bengals",
+        "Browns"
+      ]
+    },
+    {
+      "id": "a8101e7113566280",
+      "title": "NFL Bengals vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Browns +7",
+          "market": "Spread",
+          "context": "Bengals vs Browns",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873097",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bengals",
+        "Browns"
+      ]
+    },
+    {
+      "id": "7eb8fd881d428859",
+      "title": "NFL Lions vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Lions -5.5",
+          "market": "Spread",
+          "context": "Lions vs Falcons",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873098",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Atlanta Falcons",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Lions"
+      ]
+    },
+    {
+      "id": "c249ee0b3e7a6824",
+      "title": "NFL Lions vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Lions -5.5",
+          "market": "Spread",
+          "context": "Lions vs Falcons",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873098",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Atlanta Falcons",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Lions"
+      ]
+    },
+    {
+      "id": "227f5901876a9cd8",
+      "title": "NFL Lions vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Lions -5.5",
+          "market": "Spread",
+          "context": "Lions vs Falcons",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873098",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Atlanta Falcons",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Lions"
+      ]
+    },
+    {
+      "id": "ecfaf9e4dfd6d440",
+      "title": "NFL Lions vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Lions -5.5",
+          "market": "Spread",
+          "context": "Lions vs Falcons",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873098",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Atlanta Falcons",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Lions"
+      ]
+    },
+    {
+      "id": "bb70c4c1be1f49ae",
+      "title": "NFL Packers vs Saints expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Packers -7",
+          "market": "Spread",
+          "context": "Packers vs Saints",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873099",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Packers"
+            ],
+            "matchup": "Green Bay Packers at New Orleans Saints",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Saints"
+      ]
+    },
+    {
+      "id": "0a7cbcaf83f7f937",
+      "title": "NFL Packers vs Saints expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Packers -7",
+          "market": "Spread",
+          "context": "Packers vs Saints",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873099",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Packers"
+            ],
+            "matchup": "Green Bay Packers at New Orleans Saints",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Saints"
+      ]
+    },
+    {
+      "id": "af99647c615be02e",
+      "title": "NFL Packers vs Saints expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Packers -7",
+          "market": "Spread",
+          "context": "Packers vs Saints",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873099",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Packers"
+            ],
+            "matchup": "Green Bay Packers at New Orleans Saints",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Saints"
+      ]
+    },
+    {
+      "id": "c06583aeddcc0563",
+      "title": "NFL Packers vs Saints expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Packers -7",
+          "market": "Spread",
+          "context": "Packers vs Saints",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873099",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Packers"
+            ],
+            "matchup": "Green Bay Packers at New Orleans Saints",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Saints"
+      ]
+    },
+    {
+      "id": "96848ad05fef48b5",
+      "title": "NFL Jaguars vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Jaguars +3.5",
+          "market": "Spread",
+          "context": "Jaguars vs Bears",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
           "event": {
             "id": "401873100",
             "startAt": "2026-12-06T18:00Z",
@@ -223,34 +792,1844 @@
       ]
     },
     {
-      "id": "8c072527db64c6f8",
-      "title": "NFL Spread vs. Moneyline: Which Bet Is Better?",
-      "url": "https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/",
+      "id": "ec46e8d71002d6f0",
+      "title": "NFL Jaguars vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bears -3.5",
+          "market": "Spread",
+          "context": "Jaguars vs Bears",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Jaguars"
+      ]
+    },
+    {
+      "id": "153999352c070e8a",
+      "title": "NFL Jaguars vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bears -3.5",
+          "market": "Spread",
+          "context": "Jaguars vs Bears",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Jaguars"
+      ]
+    },
+    {
+      "id": "050a27c047097831",
+      "title": "NFL Jaguars vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bears -3.5",
+          "market": "Spread",
+          "context": "Jaguars vs Bears",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Jaguars"
+      ]
+    },
+    {
+      "id": "f1027bdbf378a509",
+      "title": "NFL Chargers vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Chargers +7",
+          "market": "Spread",
+          "context": "Chargers vs Buccaneers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873101",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chargers",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "07cabe02eba83707",
+      "title": "NFL Chargers vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Chargers +7",
+          "market": "Spread",
+          "context": "Chargers vs Buccaneers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873101",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chargers",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "2de353bae67f8303",
+      "title": "NFL Chargers vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Buccaneers -7",
+          "market": "Spread",
+          "context": "Chargers vs Buccaneers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873101",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chargers",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "5692e957a9db6a56",
+      "title": "NFL Chargers vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Buccaneers -7",
+          "market": "Spread",
+          "context": "Chargers vs Buccaneers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873101",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chargers",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "8d28ffec471b7e86",
+      "title": "NFL 49ers vs Giants expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "49ers -6.5",
+          "market": "Spread",
+          "context": "49ers vs Giants",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "49ers"
+      ]
+    },
+    {
+      "id": "5d84952ff2b85287",
+      "title": "NFL 49ers vs Giants expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Giants +6.5",
+          "market": "Spread",
+          "context": "49ers vs Giants",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "49ers"
+      ]
+    },
+    {
+      "id": "bd39698b50beb9e7",
+      "title": "NFL 49ers vs Giants expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Giants +6.5",
+          "market": "Spread",
+          "context": "49ers vs Giants",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "49ers"
+      ]
+    },
+    {
+      "id": "80765456f79792c9",
+      "title": "NFL 49ers vs Giants expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "49ers -6.5",
+          "market": "Spread",
+          "context": "49ers vs Giants",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "49ers"
+      ]
+    },
+    {
+      "id": "e3f7aff2c5fca0be",
+      "title": "NFL Commanders vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Titans +5.5",
+          "market": "Spread",
+          "context": "Commanders vs Titans",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873102",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Tennessee Titans",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Titans",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "eadd075ba2863673",
+      "title": "NFL Commanders vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Commanders -5.5",
+          "market": "Spread",
+          "context": "Commanders vs Titans",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873102",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Tennessee Titans",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Titans",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "c485db606b2b5140",
+      "title": "NFL Commanders vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Titans +5.5",
+          "market": "Spread",
+          "context": "Commanders vs Titans",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873102",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Tennessee Titans",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Titans",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "85c6a2c08a4b3d4d",
+      "title": "NFL Commanders vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Titans +5.5",
+          "market": "Spread",
+          "context": "Commanders vs Titans",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873102",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Tennessee Titans",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Titans",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "3c2a4ad089c04571",
+      "title": "NFL Dolphins vs Broncos expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Dolphins +15",
+          "market": "Spread",
+          "context": "Dolphins vs Broncos",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873103",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Broncos",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Denver Broncos",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "42119d73520ed4d9",
+      "title": "NFL Dolphins vs Broncos expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Dolphins +15",
+          "market": "Spread",
+          "context": "Dolphins vs Broncos",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873103",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Broncos",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Denver Broncos",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "fee4a4dc18957206",
+      "title": "NFL Dolphins vs Broncos expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Dolphins +15",
+          "market": "Spread",
+          "context": "Dolphins vs Broncos",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873103",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Broncos",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Denver Broncos",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "313474dba4afb468",
+      "title": "NFL Dolphins vs Broncos expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Broncos -15",
+          "market": "Spread",
+          "context": "Dolphins vs Broncos",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873103",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Broncos",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Denver Broncos",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "3f3d3e25292df4fa",
+      "title": "NFL Eagles vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Eagles -4.5",
+          "market": "Spread",
+          "context": "Eagles vs Cardinals",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873104",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at Arizona Cardinals",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Eagles"
+      ]
+    },
+    {
+      "id": "1e7f8ae767714a35",
+      "title": "NFL Eagles vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Eagles -4.5",
+          "market": "Spread",
+          "context": "Eagles vs Cardinals",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873104",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at Arizona Cardinals",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Eagles"
+      ]
+    },
+    {
+      "id": "1e51318478f0e592",
+      "title": "NFL Eagles vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Eagles -4.5",
+          "market": "Spread",
+          "context": "Eagles vs Cardinals",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873104",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at Arizona Cardinals",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Eagles"
+      ]
+    },
+    {
+      "id": "0d9e879912a1279e",
+      "title": "NFL Eagles vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Eagles -4.5",
+          "market": "Spread",
+          "context": "Eagles vs Cardinals",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873104",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at Arizona Cardinals",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Eagles"
+      ]
+    },
+    {
+      "id": "3ee57b45b69040a9",
+      "title": "NFL Bills vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bills -9.5",
+          "market": "Spread",
+          "context": "Bills vs Patriots",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873105",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at New England Patriots",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "b57fc13ccd1049d1",
+      "title": "NFL Bills vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Patriots +9.5",
+          "market": "Spread",
+          "context": "Bills vs Patriots",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873105",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at New England Patriots",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "1e5d3cb98439185f",
+      "title": "NFL Bills vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bills -9.5",
+          "market": "Spread",
+          "context": "Bills vs Patriots",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873105",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at New England Patriots",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "adc38b5b90898ebe",
+      "title": "NFL Bills vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Patriots +9.5",
+          "market": "Spread",
+          "context": "Bills vs Patriots",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873105",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at New England Patriots",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "ea3062dbcb1a1b90",
+      "title": "NFL Panthers vs Vikings expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Panthers +6.5",
+          "market": "Spread",
+          "context": "Panthers vs Vikings",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "40a47ddf4f05bbd7",
+      "title": "NFL Panthers vs Vikings expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Panthers +6.5",
+          "market": "Spread",
+          "context": "Panthers vs Vikings",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "2e2adb359eb741bf",
+      "title": "NFL Panthers vs Vikings expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Vikings -6.5",
+          "market": "Spread",
+          "context": "Panthers vs Vikings",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "42cd77bfba09036b",
+      "title": "NFL Panthers vs Vikings expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Vikings -6.5",
+          "market": "Spread",
+          "context": "Panthers vs Vikings",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "b5f4bfd080062ec6",
+      "title": "NFL Texans vs Steelers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Texans -2.5",
+          "market": "Spread",
+          "context": "Texans vs Steelers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Texans",
+        "Steelers"
+      ]
+    },
+    {
+      "id": "96c5a11ab0cba20c",
+      "title": "NFL Texans vs Steelers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Steelers +2.5",
+          "market": "Spread",
+          "context": "Texans vs Steelers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Texans",
+        "Steelers"
+      ]
+    },
+    {
+      "id": "5cbbe2644be96be1",
+      "title": "NFL Texans vs Steelers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Texans -2.5",
+          "market": "Spread",
+          "context": "Texans vs Steelers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Texans",
+        "Steelers"
+      ]
+    },
+    {
+      "id": "9b47217879828e07",
+      "title": "NFL Texans vs Steelers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Steelers +2.5",
+          "market": "Spread",
+          "context": "Texans vs Steelers",
+          "eventDate": "2026-12-06",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Texans",
+        "Steelers"
+      ]
+    },
+    {
+      "id": "5cebd3862523f0d6",
+      "title": "NFL Cowboys vs Seahawks expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jared Dubin",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Cowboys +6.5",
+          "market": "Spread",
+          "context": "Cowboys vs Seahawks",
+          "eventDate": "2026-12-07",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873108",
+            "startAt": "2026-12-08T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Seattle Seahawks",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "03c5c16bb63dc1f1",
+      "title": "NFL Cowboys vs Seahawks expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Ryan Wilson",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Seahawks -6.5",
+          "market": "Spread",
+          "context": "Cowboys vs Seahawks",
+          "eventDate": "2026-12-07",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873108",
+            "startAt": "2026-12-08T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Seattle Seahawks",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "db8acae8284e2c87",
+      "title": "NFL Cowboys vs Seahawks expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "John Breech",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Seahawks -6.5",
+          "market": "Spread",
+          "context": "Cowboys vs Seahawks",
+          "eventDate": "2026-12-07",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873108",
+            "startAt": "2026-12-08T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Seattle Seahawks",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "5832c04d48987c46",
+      "title": "NFL Cowboys vs Seahawks expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Tyler Sullivan",
+      "publishedAt": "2026-12-03T13:25:20.378700+00:00",
+      "observedAt": "2026-12-03T13:25:20.378700+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Seahawks -6.5",
+          "market": "Spread",
+          "context": "Cowboys vs Seahawks",
+          "eventDate": "2026-12-07",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873108",
+            "startAt": "2026-12-08T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Seattle Seahawks",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "20143e66a02d56d8",
+      "title": "NFL Thursday Night Football Player Props & Bets: Chiefs vs. Rams",
+      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-chiefs-vs-rams/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Steve Krebs",
+      "publishedAt": "2026-12-03T13:19:31+00:00",
+      "picks": [
+        {
+          "selection": "Kyren Williams Longest Reception Under 10.5 Yards ( -108 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football Player Props: Chiefs vs. Rams",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Kyren Williams",
+            "team": "Rams",
+            "athleteId": "4430737"
+          },
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Emmett Johnson 15+ Receiving Yards ( -128 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football Player Props: Chiefs vs. Rams",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Emmett Johnson",
+            "team": "Chiefs",
+            "athleteId": "4832955"
+          },
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "a9e7aa38c7abe33e",
+      "title": "NFL Thursday Night Football Same Game Parlay: Chiefs vs. Rams",
+      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-chiefs-vs-rams-week-13-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Richard Janvrin",
+      "publishedAt": "2026-12-03T11:59:47+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 224,
+          "legs": [
+            {
+              "selection": "Chiefs -2.5 ( -106 )",
+              "market": "Spread",
+              "context": "What is the best same game parlay for Kansas City Chiefs at Los Angeles Rams?",
+              "event": {
+                "id": "401873096",
+                "startAt": "2026-12-04T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Rams",
+                  "Chiefs"
+                ],
+                "matchup": "Kansas City Chiefs at Los Angeles Rams",
+                "week": 13,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Tyler Higbee Under 3.5 Receptions ( -141 )",
+              "market": "Props",
+              "context": "What is the best same game parlay for Kansas City Chiefs at Los Angeles Rams?",
+              "event": {
+                "id": "401873096",
+                "startAt": "2026-12-04T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Rams",
+                  "Chiefs"
+                ],
+                "matchup": "Kansas City Chiefs at Los Angeles Rams",
+                "week": 13,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Matthew Stafford Under 1.5 Passing Touchdowns ( -208 )",
+              "market": "Props",
+              "context": "What is the best same game parlay for Kansas City Chiefs at Los Angeles Rams?",
+              "event": {
+                "id": "401873096",
+                "startAt": "2026-12-04T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Rams",
+                  "Chiefs"
+                ],
+                "matchup": "Kansas City Chiefs at Los Angeles Rams",
+                "week": 13,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "1cb063937a87043c",
+      "title": "NFL Thursday Night Football TD Scorers Picks: Chiefs vs. Rams",
+      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-td-scorers-picks-chiefs-vs-rams-week-13-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Spector",
+      "publishedAt": "2026-12-03T11:59:43+00:00",
+      "picks": [
+        {
+          "selection": "Blake Corum First Touchdown Scorer ( +500 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football TD Scorers Picks: Chiefs vs. Rams",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Blake Corum",
+            "team": "Rams",
+            "athleteId": "4429096"
+          },
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Travis Kelce Anytime Touchdown Scorer ( +220 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football TD Scorers Picks: Chiefs vs. Rams",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Travis Kelce",
+            "team": "Chiefs",
+            "athleteId": "15847"
+          },
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
+    },
+    {
+      "id": "c2f2f81f5c2dde7d",
+      "title": "Best NFL Player Props: Thursday Night Football (Chiefs vs. Rams)",
+      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-thursday-night-football-chiefs-vs-rams-week-13-2026/",
       "publisher": "BettingPros",
       "sourceId": "bettingpros",
       "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T21:59:36+00:00",
+      "publishedAt": "2026-12-03T11:59:18+00:00",
       "picks": [],
       "parlays": [],
       "markets": [
-        "Moneyline"
+        "Props"
       ],
-      "teams": []
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
     },
     {
-      "id": "be736e76cfd7404d",
-      "title": "NFL Moneyline Picks – Straight-Up Predictions for All Week 13 Games from Model That’s +14.55 Units",
-      "url": "https://www.sportsbettingdime.com/news/nfl/moneyline-picks-straightup-predictions-best-bets-week13/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Sascha Paruk",
-      "publishedAt": "2026-12-01T20:20:36+00:00",
-      "picks": [],
+      "id": "b90f76f3eee069e0",
+      "title": "NFL Thursday Night Football Betting Primer: Chiefs vs Rams",
+      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-chiefs-vs-rams/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Andrew Erickson",
+      "publishedAt": "2026-12-03T09:00:57+00:00",
+      "picks": [
+        {
+          "selection": "Chiefs -2.5",
+          "market": "Spread",
+          "context": "NFL Thursday Night Football Betting Primer: Chiefs at Rams (Week 13)",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Who is the best anytime touchdown scorer bet for Chiefs vs. Rams?",
+          "market": "Props",
+          "context": "Who is the best anytime touchdown scorer bet for Chiefs vs. Rams?",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
       "parlays": [],
       "markets": [
-        "Moneyline"
+        "Props",
+        "Spread"
       ],
-      "teams": []
+      "teams": [
+        "Chiefs",
+        "Rams"
+      ]
     },
     {
       "id": "54122bc99535a357",
@@ -259,7 +2638,7 @@
       "publisher": "Covers",
       "sourceId": "covers",
       "author": "Trevor Knapp",
-      "publishedAt": "2026-12-01T19:03:00+00:00",
+      "publishedAt": "2026-12-03T00:34:00+00:00",
       "picks": [
         {
           "selection": "Rams Moneyline",
@@ -514,6 +2893,547 @@
           }
         }
       ],
+      "parlays": [],
+      "markets": [
+        "Moneyline"
+      ],
+      "teams": []
+    },
+    {
+      "id": "a3d69defd793b50f",
+      "title": "NFL Week 13 Anytime Touchdown Scorer Picks & Best Bets",
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-13-anytime-touchdown-scorer-picks/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Daniel Destler",
+      "publishedAt": "2026-12-02T16:35:00+00:00",
+      "picks": [
+        {
+          "selection": "Kyren Williams Anytime TD (+155) vs. Kansas City Chiefs",
+          "market": "Other",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Ja’Marr Chase Anytime TD (+100) at Cleveland Browns",
+          "market": "Other",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873097",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Browns",
+        "Chiefs"
+      ]
+    },
+    {
+      "id": "bbfbdb224dcb4e17",
+      "title": "NFL Upset Predictions – 3 Best Underdogs Picks for Week 13",
+      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-upset-predictions-3-best-underdogs-picks-for-week-13/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Sascha Paruk",
+      "publishedAt": "2026-12-02T16:04:48+00:00",
+      "picks": [
+        {
+          "selection": "Upset Pick 1: Steelers (+122) over Texans",
+          "market": "Totals",
+          "context": "Upset Pick 1: Steelers (+122) over Texans",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Upset Pick 2: Giants (+245) over 49ers",
+          "market": "Totals",
+          "context": "Upset Pick 2: Giants (+245) over 49ers",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Upset Pick 3: Jaguars (+170) over Bears",
+          "market": "Totals",
+          "context": "Upset Pick 3: Jaguars (+170) over Bears",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Totals"
+      ],
+      "teams": [
+        "49ers",
+        "Bears",
+        "Giants",
+        "Jaguars",
+        "Steelers",
+        "Texans"
+      ]
+    },
+    {
+      "id": "9cc08e24f8a22ee8",
+      "title": "NFL Picks Against the Spread Week 13: ATS Predictions for Every Game",
+      "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-13-2026/",
+      "publisher": "Sportsbook Review",
+      "sourceId": "sbr",
+      "author": "Gary Pearson",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "picks": [
+        {
+          "selection": "Broncos -15",
+          "market": "Spread",
+          "context": "Dolphins vs. Broncos (-15)",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873103",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Broncos",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Denver Broncos",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bears -3.5",
+          "market": "Spread",
+          "context": "Jaguars vs. Bears (-3.5)",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Lions -4.5",
+          "market": "Spread",
+          "context": "Lions (-4.5) vs. Falcons",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873098",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Atlanta Falcons",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bills -9.5",
+          "market": "Spread",
+          "context": "Bills (-9.5) vs. Patriots",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873105",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at New England Patriots",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Rams +2.5",
+          "market": "Spread",
+          "context": "Chiefs (-2.5) vs. Rams",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873096",
+            "startAt": "2026-12-04T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Rams",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Seahawks -6.5",
+          "market": "Spread",
+          "context": "Cowboys vs. Seahawks (-6.5)",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873108",
+            "startAt": "2026-12-08T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Seattle Seahawks",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bengals -7",
+          "market": "Spread",
+          "context": "Bengals (-7) vs. Browns",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873097",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Cleveland Browns",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Commanders -5.5",
+          "market": "Spread",
+          "context": "Commanders (-5.5) vs. Titans",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873102",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Tennessee Titans",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Chargers +6.5",
+          "market": "Spread",
+          "context": "Chargers vs. Buccaneers (-6.5)",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873101",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Saints +7",
+          "market": "Spread",
+          "context": "Packers (-7) vs. Saints",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873099",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Packers"
+            ],
+            "matchup": "Green Bay Packers at New Orleans Saints",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Giants +6",
+          "market": "Spread",
+          "context": "49ers (-6) vs. Giants",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Eagles -4.5",
+          "market": "Spread",
+          "context": "Eagles (-4.5) vs. Cardinals",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873104",
+            "startAt": "2026-12-06T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at Arizona Cardinals",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Vikings -6.5",
+          "market": "Spread",
+          "context": "Panthers vs. Vikings (-6.5)",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Steelers +2.5",
+          "market": "Spread",
+          "context": "Texans (-2.5) vs. Steelers",
+          "method": "Explicit publisher pick table",
+          "event": {
+            "id": "401873107",
+            "startAt": "2026-12-07T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Pittsburgh Steelers",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": []
+    },
+    {
+      "id": "78c70be0e4411645",
+      "title": "Vikings vs Panthers Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/minnesota-vikings-vs-carolina-panthers-prediction-12-6-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-02T00:22:01+00:00",
+      "picks": [
+        {
+          "selection": "Minnesota Vikings -6.5",
+          "market": "Spread",
+          "context": "Carolina Panthers @ Minnesota Vikings Betting Trends: Week 13",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873106",
+            "startAt": "2026-12-06T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Minnesota Vikings",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "e506bcf962c046b6",
+      "title": "Giants vs 49ers Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/ny-giants-vs-san-francisco-49ers-prediction-12-6-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-02T00:18:31+00:00",
+      "picks": [
+        {
+          "selection": "New York Giants +6",
+          "market": "Spread",
+          "context": "San Francisco 49ers @ New York Giants Betting Trends: Week 13",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873095",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at New York Giants",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "49ers"
+      ]
+    },
+    {
+      "id": "019bd8f9c4f8b259",
+      "title": "Bears vs Jaguars Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/chicago-bears-vs-jacksonville-jaguars-prediction-12-6-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-02T00:15:32+00:00",
+      "picks": [
+        {
+          "selection": "Jacksonville Jaguars +3.5",
+          "market": "Spread",
+          "context": "Jacksonville Jaguars @ Chicago Bears Betting Trends: Week 13",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873100",
+            "startAt": "2026-12-06T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Chicago Bears",
+            "week": 13,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Jaguars"
+      ]
+    },
+    {
+      "id": "8c072527db64c6f8",
+      "title": "NFL Spread vs. Moneyline: Which Bet Is Better?",
+      "url": "https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "BettingPros Staff",
+      "publishedAt": "2026-12-01T21:59:36+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Moneyline"
+      ],
+      "teams": []
+    },
+    {
+      "id": "be736e76cfd7404d",
+      "title": "NFL Moneyline Picks – Straight-Up Predictions for All Week 13 Games from Model That’s +14.55 Units",
+      "url": "https://www.sportsbettingdime.com/news/nfl/moneyline-picks-straightup-predictions-best-bets-week13/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Sascha Paruk",
+      "publishedAt": "2026-12-01T20:20:36+00:00",
+      "picks": [],
       "parlays": [],
       "markets": [
         "Moneyline"
@@ -2354,64 +5274,6 @@
       ]
     },
     {
-      "id": "1eb7e1fa4cb64ae2",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "John Breech",
-      "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
-      "id": "ae15679a4f0834b4",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Jamey Eisenberg",
-      "publishedAt": "2026-11-25T22:32:17.504901+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
       "id": "450753d4fec2ff1c",
       "title": "Cardinals vs Commanders Prediction 11/29/26 NFL Picks Today | Sports Chat Place",
       "url": "https://sportschatplace.com/nfl-picks/arizona-cardinals-vs-washington-commanders-prediction-11-29-26-nfl-picks-today/",
@@ -2487,64 +5349,6 @@
       "teams": [
         "Colts",
         "Giants"
-      ]
-    },
-    {
-      "id": "947c6754d7883a5c",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Pete Prisco",
-      "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
-      "id": "b677dac9e362305a",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Dave Richard",
-      "publishedAt": "2026-11-25T12:55:01.215439+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
       ]
     },
     {
@@ -2649,93 +5453,6 @@
       "teams": [
         "Packers",
         "Rams"
-      ]
-    },
-    {
-      "id": "f914b362867b94ed",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Jared Dubin",
-      "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
-      "id": "12b915b915cd7cfd",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Ryan Wilson",
-      "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Panthers +3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
-      "id": "81e773d047ebd178",
-      "title": "NFL Panthers vs Buccaneers expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Tyler Sullivan",
-      "publishedAt": "2026-11-25T02:28:38.979486+00:00",
-      "observedAt": "2026-11-30T22:35:20.199888+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Buccaneers -3",
-          "market": "Spread",
-          "context": "Panthers vs Buccaneers",
-          "eventDate": "2026-11-30",
-          "method": "Named analyst selection on public CBS board",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
       ]
     },
     {
@@ -2863,134 +5580,6 @@
         "49ers",
         "Seahawks"
       ]
-    },
-    {
-      "id": "1bbb1cf80639d9ef",
-      "title": "NFL Picks Against the Spread Week 12: ATS Predictions for Every Game on Thanksgiving Week",
-      "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-12-2026/",
-      "publisher": "Sportsbook Review",
-      "sourceId": "sbr",
-      "author": "Gary Pearson",
-      "publishedAt": "2026-11-24T11:34:00+00:00",
-      "picks": [
-        {
-          "selection": "Lions +2.5",
-          "market": "Spread",
-          "context": "Bears (-2.5) vs. Lions",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Broncos -2.5",
-          "market": "Spread",
-          "context": "Broncos (-2.5) vs. Steelers",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Commanders -7",
-          "market": "Spread",
-          "context": "Commanders (-7) vs. Cardinals",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Texans -6.5",
-          "market": "Spread",
-          "context": "Ravens vs. Texans (-6.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Bengals -10.5",
-          "market": "Spread",
-          "context": "Saints vs. Bengals (-10.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Jaguars -14.5",
-          "market": "Spread",
-          "context": "Titans vs. Jaguars (-14.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Vikings -6.5",
-          "market": "Spread",
-          "context": "Falcons vs. Vikings (-6.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Seahawks +3",
-          "market": "Spread",
-          "context": "Seahawks vs. 49ers (-3)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Rams -2.5",
-          "market": "Spread",
-          "context": "Packers vs. Rams (-2.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Cowboys -8.5",
-          "market": "Spread",
-          "context": "Eagles vs. Cowboys (-8.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Chiefs +3",
-          "market": "Spread",
-          "context": "Chiefs vs. Bills (-3)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Giants -6.5",
-          "market": "Spread",
-          "context": "Giants (-6.5) vs. Colts",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Jets -3.5",
-          "market": "Spread",
-          "context": "Jets (-3.5) vs. Dolphins",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Chargers -1.5",
-          "market": "Spread",
-          "context": "Patriots vs. Chargers (-1.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Browns -4.5",
-          "market": "Spread",
-          "context": "Raiders vs. Browns (-4.5)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Panthers +3",
-          "market": "Spread",
-          "context": "Panthers vs. Buccaneers (-3)",
-          "method": "Explicit publisher pick table",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": []
     },
     {
       "id": "b257359522483ccb",
@@ -3695,320 +6284,6 @@
         "Lions",
         "Buccaneers"
       ]
-    },
-    {
-      "id": "d7c5fe8065b45f98",
-      "title": "NFL Anytime TD Scorers Picks & Predictions: Week 11 (2026)",
-      "url": "https://www.bettingpros.com/articles/nfl-anytime-td-scorers-picks-predictions-week-11-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Mick Ciallela",
-      "publishedAt": "2026-11-21T12:17:42+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
-    },
-    {
-      "id": "c9fbf53582937a6b",
-      "title": "NFL Same Game Parlays & Picks: Week 11 (2026)",
-      "url": "https://www.bettingpros.com/articles/nfl-same-game-parlays-picks-week-11-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Dan Servodidio",
-      "publishedAt": "2026-11-21T12:17:36+00:00",
-      "picks": [],
-      "parlays": [
-        {
-          "label": "Expert parlay",
-          "americanOdds": 440,
-          "legs": [
-            {
-              "selection": "Jaylen Warren Over 66.5 Rushing Yards ( -115 )",
-              "market": "Props",
-              "context": "Pittsburgh Steelers at Philadelphia Eagles",
-              "event": null
-            },
-            {
-              "selection": "Saquon Barkley 10+ Receiving Yards ( -121 )",
-              "market": "Props",
-              "context": "Pittsburgh Steelers at Philadelphia Eagles",
-              "event": null
-            },
-            {
-              "selection": "Joe Milton 30+ Rushing Yards ( -145 )",
-              "market": "Props",
-              "context": "Pittsburgh Steelers at Philadelphia Eagles",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 415,
-          "legs": [
-            {
-              "selection": "James Cook 90+ Rushing Yards ( -120 )",
-              "market": "Props",
-              "context": "Miami Dolphins at Buffalo Bills",
-              "event": null
-            },
-            {
-              "selection": "Kyle McCord 190+ Passing Yards ( +106 )",
-              "market": "Props",
-              "context": "Miami Dolphins at Buffalo Bills",
-              "event": null
-            },
-            {
-              "selection": "Caleb Douglas 50+ Receiving Yards ( -106 )",
-              "market": "Props",
-              "context": "Miami Dolphins at Buffalo Bills",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 450,
-          "legs": [
-            {
-              "selection": "D’Andre Swift 60+ Rushing Yards ( -154 )",
-              "market": "Props",
-              "context": "New Orleans Saints at Chicago Bears",
-              "event": null
-            },
-            {
-              "selection": "D’Andre Swift 15+ Receiving Yards ( -127 )",
-              "market": "Props",
-              "context": "New Orleans Saints at Chicago Bears",
-              "event": null
-            },
-            {
-              "selection": "Colston Loveland 50+ Receiving Yards ( -111 )",
-              "market": "Props",
-              "context": "New Orleans Saints at Chicago Bears",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 410,
-          "legs": [
-            {
-              "selection": "Tony Pollard Over 85.5 Rushing + Receiving Yards ( -113 )",
-              "market": "Props",
-              "context": "Tennessee Titans at Dallas Cowboys",
-              "event": null
-            },
-            {
-              "selection": "CeeDee Lamb 7+ Receptions ( -203 )",
-              "market": "Props",
-              "context": "Tennessee Titans at Dallas Cowboys",
-              "event": null
-            },
-            {
-              "selection": "Ryan Flournoy Over 41.5 Receiving Yards ( -110 )",
-              "market": "Props",
-              "context": "Tennessee Titans at Dallas Cowboys",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 410,
-          "legs": [
-            {
-              "selection": "Cade Otton 30+ Receiving Yards ( -106 )",
-              "market": "Props",
-              "context": "Tampa Bay Buccaneers at Detroit Lions",
-              "event": null
-            },
-            {
-              "selection": "Bucky Irving Over 16.5 Rushing Attempts ( -116 )",
-              "market": "Props",
-              "context": "Tampa Bay Buccaneers at Detroit Lions",
-              "event": null
-            },
-            {
-              "selection": "Jahmyr Gibbs Under 85.5 Rushing Yards ( -111 )",
-              "market": "Props",
-              "context": "Tampa Bay Buccaneers at Detroit Lions",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 410,
-          "legs": [
-            {
-              "selection": "Emmett Johnson 80+ Rushing Yards ( -162 )",
-              "market": "Props",
-              "context": "Arizona Cardinals at Kansas City Chiefs",
-              "event": null
-            },
-            {
-              "selection": "Emmett Johnson 25+ Receiving Yards ( -148 )",
-              "market": "Props",
-              "context": "Arizona Cardinals at Kansas City Chiefs",
-              "event": null
-            },
-            {
-              "selection": "Trey McBride 50+ Receiving Yards ( -116 )",
-              "market": "Props",
-              "context": "Arizona Cardinals at Kansas City Chiefs",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 470,
-          "legs": [
-            {
-              "selection": "Jacoby Brissett Over 34.5 Passing Attempts ( -118 )",
-              "market": "Props",
-              "context": "Baltimore Ravens at Carolina Panthers",
-              "event": null
-            },
-            {
-              "selection": "Ja’Kobi Lane Over 35.5 Receiving Yards ( -114 )",
-              "market": "Props",
-              "context": "Baltimore Ravens at Carolina Panthers",
-              "event": null
-            },
-            {
-              "selection": "Chuba Hubbard Under 72.5 Rushing Yards ( -114 )",
-              "market": "Props",
-              "context": "Baltimore Ravens at Carolina Panthers",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 470,
-          "legs": [
-            {
-              "selection": "Omarion Hampton 60+ Rushing Yards ( -150 )",
-              "market": "Props",
-              "context": "New York Jets at Los Angeles Chargers",
-              "event": null
-            },
-            {
-              "selection": "Justin Herbert Under 202.5 Passing Yards ( -113 )",
-              "market": "Props",
-              "context": "New York Jets at Los Angeles Chargers",
-              "event": null
-            },
-            {
-              "selection": "Garrett Wilson 70+ Receiving Yards ( +109 )",
-              "market": "Props",
-              "context": "New York Jets at Los Angeles Chargers",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 440,
-          "legs": [
-            {
-              "selection": "Jonah Coleman 60+ Rushing Yards ( -199 )",
-              "market": "Props",
-              "context": "Las Vegas Raiders at Denver Broncos",
-              "event": null
-            },
-            {
-              "selection": "Ashton Jeanty 30+ Receiving Yards ( -108 )",
-              "market": "Props",
-              "context": "Las Vegas Raiders at Denver Broncos",
-              "event": null
-            },
-            {
-              "selection": "Courtland Sutton Over 35.5 Receiving Yards ( -111 )",
-              "market": "Props",
-              "context": "Las Vegas Raiders at Denver Broncos",
-              "event": null
-            }
-          ]
-        },
-        {
-          "label": "Expert parlay",
-          "americanOdds": 445,
-          "legs": [
-            {
-              "selection": "Cam Skattebo Under 54.5 Rushing Yards ( -111 )",
-              "market": "Props",
-              "context": "Jacksonville Jaguars at New York Giants",
-              "event": null
-            },
-            {
-              "selection": "Isaiah Likely Under 49.5 Receiving Yards ( -110 )",
-              "market": "Props",
-              "context": "Jacksonville Jaguars at New York Giants",
-              "event": null
-            },
-            {
-              "selection": "Malik Nabers 60+ Receiving Yards ( -152 )",
-              "market": "Props",
-              "context": "Jacksonville Jaguars at New York Giants",
-              "event": null
-            }
-          ]
-        }
-      ],
-      "markets": [
-        "Other"
-      ],
-      "teams": []
-    },
-    {
-      "id": "35a27aaaf2b0ba4a",
-      "title": "NFL Betting Primer, Picks & Predictions: Week 11",
-      "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-11-2/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Andrew Erickson",
-      "publishedAt": "2026-11-21T11:00:37+00:00",
-      "picks": [
-        {
-          "selection": "Cardinals-Chiefs Under 40.5",
-          "market": "Totals",
-          "context": "Erickson’s Pick: Cardinals-Chiefs Under 40.5",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        },
-        {
-          "selection": "Tampa Bay Buccaneers +10.5 and Over 37.5",
-          "market": "Totals",
-          "context": "Tampa Bay Buccaneers at Detroit Lions",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        },
-        {
-          "selection": "Tennessee Titans +7.5",
-          "market": "Spread",
-          "context": "Tennessee Titans at Dallas Cowboys",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread",
-        "Totals"
-      ],
-      "teams": [
-        "Buccaneers",
-        "Cardinals",
-        "Chiefs",
-        "Titans"
-      ]
     }
   ],
   "refreshMinutes": 60,
@@ -4364,8 +6639,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-02T10:53:05.735460+00:00",
-    "lastSuccessAt": "2026-12-02T10:53:05.735460+00:00"
+    "checkedAt": "2026-12-03T13:25:20.378700+00:00",
+    "lastSuccessAt": "2026-12-03T13:25:20.378700+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -4585,6 +6860,13 @@
         "athleteId": "4432668"
       }
     ],
+    "zacharycarter": [
+      {
+        "name": "Zachary Carter",
+        "team": "Cardinals",
+        "athleteId": "4240619"
+      }
+    ],
     "keitrelclark": [
       {
         "name": "Kei'Trel Clark",
@@ -4802,13 +7084,6 @@
         "athleteId": "4428996"
       }
     ],
-    "zacharycarter": [
-      {
-        "name": "Zachary Carter",
-        "team": "Cardinals",
-        "athleteId": "4240619"
-      }
-    ],
     "jamesconner": [
       {
         "name": "James Conner",
@@ -4912,6 +7187,13 @@
         "name": "Demontrey Jacobs",
         "team": "Cardinals",
         "athleteId": "4250935"
+      }
+    ],
+    "jermarjefferson": [
+      {
+        "name": "Jermar Jefferson",
+        "team": "Cardinals",
+        "athleteId": "4374033"
       }
     ],
     "kobeking": [
@@ -6587,6 +8869,13 @@
         "athleteId": "4682749"
       }
     ],
+    "jonathonbrooks": [
+      {
+        "name": "Jonathon Brooks",
+        "team": "Panthers",
+        "athleteId": "4678008"
+      }
+    ],
     "coreybullock": [
       {
         "name": "Corey Bullock",
@@ -6669,13 +8958,6 @@
         "name": "Haynes King",
         "team": "Panthers",
         "athleteId": "4428993"
-      }
-    ],
-    "xavierlegette": [
-      {
-        "name": "Xavier Legette",
-        "team": "Panthers",
-        "athleteId": "4430034"
       }
     ],
     "damienlewis": [
@@ -6993,13 +9275,6 @@
         "athleteId": "5091739"
       }
     ],
-    "jonathonbrooks": [
-      {
-        "name": "Jonathon Brooks",
-        "team": "Panthers",
-        "athleteId": "4678008"
-      }
-    ],
     "bradychristensen": [
       {
         "name": "Brady Christensen",
@@ -7033,6 +9308,13 @@
         "name": "Cam Jackson",
         "team": "Panthers",
         "athleteId": "4687513"
+      }
+    ],
+    "xavierlegette": [
+      {
+        "name": "Xavier Legette",
+        "team": "Panthers",
+        "athleteId": "4430034"
       }
     ],
     "taylormoton": [
@@ -7164,6 +9446,13 @@
         "name": "Casey Washington",
         "team": "Panthers",
         "athleteId": "4428796"
+      }
+    ],
+    "salvonahmed": [
+      {
+        "name": "Salvon Ahmed",
+        "team": "Bears",
+        "athleteId": "4243315"
       }
     ],
     "tysonbagent": [
@@ -7626,13 +9915,6 @@
         "name": "Kentavius Street",
         "team": "Bears",
         "athleteId": "3116726"
-      }
-    ],
-    "salvonahmed": [
-      {
-        "name": "Salvon Ahmed",
-        "team": "Bears",
-        "athleteId": "4243315"
       }
     ],
     "cadenbarnett": [
@@ -8879,6 +11161,13 @@
         "athleteId": "4428990"
       }
     ],
+    "elijahklein": [
+      {
+        "name": "Elijah Klein",
+        "team": "Cowboys",
+        "athleteId": "4362066"
+      }
+    ],
     "ceedeelamb": [
       {
         "name": "CeeDee Lamb",
@@ -9334,6 +11623,13 @@
         "athleteId": "4594749"
       }
     ],
+    "marquezvaldesscantling": [
+      {
+        "name": "Marquez Valdes-Scantling",
+        "team": "Cowboys",
+        "athleteId": "3051738"
+      }
+    ],
     "nateadkins": [
       {
         "name": "Nate Adkins",
@@ -9374,13 +11670,6 @@
         "name": "Jonah Coleman",
         "team": "Broncos",
         "athleteId": "4702555"
-      }
-    ],
-    "jkdobbins": [
-      {
-        "name": "J.K. Dobbins",
-        "team": "Broncos",
-        "athleteId": "4241985"
       }
     ],
     "samehlinger": [
@@ -10440,11 +12729,11 @@
         "athleteId": "5089453"
       }
     ],
-    "elijahklein": [
+    "tyquanlewis": [
       {
-        "name": "Elijah Klein",
+        "name": "Tyquan Lewis",
         "team": "Lions",
-        "athleteId": "4362066"
+        "athleteId": "3040513"
       }
     ],
     "dominiclovett": [
@@ -10482,6 +12771,13 @@
         "athleteId": "4693332"
       }
     ],
+    "jimmymorrissey": [
+      {
+        "name": "Jimmy Morrissey",
+        "team": "Lions",
+        "athleteId": "4046165"
+      }
+    ],
     "owenpappoe": [
       {
         "name": "Owen Pappoe",
@@ -10501,6 +12797,13 @@
         "name": "Taki Taimani",
         "team": "Lions",
         "athleteId": "4361114"
+      }
+    ],
+    "bobbywagner": [
+      {
+        "name": "Bobby Wagner",
+        "team": "Lions",
+        "athleteId": "14979"
       }
     ],
     "aaronbanks": [
@@ -11588,6 +13891,13 @@
         "athleteId": "4575558"
       }
     ],
+    "jesseluketa": [
+      {
+        "name": "Jesse Luketa",
+        "team": "Texans",
+        "athleteId": "4361419"
+      }
+    ],
     "chadmuma": [
       {
         "name": "Chad Muma",
@@ -11602,6 +13912,13 @@
         "athleteId": "5081880"
       }
     ],
+    "dareogunbowale": [
+      {
+        "name": "Dare Ogunbowale",
+        "team": "Texans",
+        "athleteId": "2983509"
+      }
+    ],
     "bryceoliver": [
       {
         "name": "Bryce Oliver",
@@ -11614,13 +13931,6 @@
         "name": "Max Pircher",
         "team": "Texans",
         "athleteId": "4844640"
-      }
-    ],
-    "joshpitsenberger": [
-      {
-        "name": "Josh Pitsenberger",
-        "team": "Texans",
-        "athleteId": "5094042"
       }
     ],
     "treyvhonsaunders": [
@@ -12545,6 +14855,13 @@
         "athleteId": "4430271"
       }
     ],
+    "calebransaw": [
+      {
+        "name": "Caleb Ransaw",
+        "team": "Jaguars",
+        "athleteId": "4683347"
+      }
+    ],
     "albertregis": [
       {
         "name": "Albert Regis",
@@ -12690,13 +15007,6 @@
         "name": "Sam Mustipher",
         "team": "Jaguars",
         "athleteId": "3129307"
-      }
-    ],
-    "calebransaw": [
-      {
-        "name": "Caleb Ransaw",
-        "team": "Jaguars",
-        "athleteId": "4683347"
       }
     ],
     "brendenbates": [
@@ -12846,6 +15156,13 @@
         "athleteId": "4362887"
       }
     ],
+    "johnfitzpatrick": [
+      {
+        "name": "John FitzPatrick",
+        "team": "Chiefs",
+        "athleteId": "4379401"
+      }
+    ],
     "noahgray": [
       {
         "name": "Noah Gray",
@@ -12928,13 +15245,6 @@
         "name": "Rashee Rice",
         "team": "Chiefs",
         "athleteId": "4428331"
-      }
-    ],
-    "jalenroyals": [
-      {
-        "name": "Jalen Royals",
-        "team": "Chiefs",
-        "athleteId": "5082630"
       }
     ],
     "treysmith": [
@@ -13201,6 +15511,13 @@
         "athleteId": "4431142"
       }
     ],
+    "jalenroyals": [
+      {
+        "name": "Jalen Royals",
+        "team": "Chiefs",
+        "athleteId": "5082630"
+      }
+    ],
     "joshsimmons": [
       {
         "name": "Josh Simmons",
@@ -13283,13 +15600,6 @@
         "name": "Aiden Fisher",
         "team": "Chiefs",
         "athleteId": "4912338"
-      }
-    ],
-    "johnfitzpatrick": [
-      {
-        "name": "John FitzPatrick",
-        "team": "Chiefs",
-        "athleteId": "4379401"
       }
     ],
     "michaelheldman": [
@@ -16104,6 +18414,13 @@
         "athleteId": "4043016"
       }
     ],
+    "cjhanson": [
+      {
+        "name": "C.J. Hanson",
+        "team": "Vikings",
+        "athleteId": "4571810"
+      }
+    ],
     "bangallykamara": [
       {
         "name": "Bangally Kamara",
@@ -16144,6 +18461,13 @@
         "name": "Jahvaree Ritzie",
         "team": "Vikings",
         "athleteId": "4431584"
+      }
+    ],
+    "daytonwade": [
+      {
+        "name": "Dayton Wade",
+        "team": "Vikings",
+        "athleteId": "4428763"
       }
     ],
     "jihadward": [
@@ -17434,13 +19758,6 @@
         "athleteId": "4259566"
       }
     ],
-    "tyronetracyjr": [
-      {
-        "name": "Tyrone Tracy Jr.",
-        "team": "Giants",
-        "athleteId": "4360516"
-      }
-    ],
     "jameiswinston": [
       {
         "name": "Jameis Winston",
@@ -17560,6 +19877,13 @@
         "athleteId": "4371961"
       }
     ],
+    "vonmiller": [
+      {
+        "name": "Von Miller",
+        "team": "Giants",
+        "athleteId": "13976"
+      }
+    ],
     "tylernubin": [
       {
         "name": "Tyler Nubin",
@@ -17607,13 +19931,6 @@
         "name": "Kayvon Thibodeaux",
         "team": "Giants",
         "athleteId": "4426326"
-      }
-    ],
-    "tavierrethomas": [
-      {
-        "name": "Tavierre Thomas",
-        "team": "Giants",
-        "athleteId": "4334405"
       }
     ],
     "ardariuswashington": [
@@ -17754,6 +20071,20 @@
         "name": "Roy Robertson-Harris",
         "team": "Giants",
         "athleteId": "2574891"
+      }
+    ],
+    "tavierrethomas": [
+      {
+        "name": "Tavierre Thomas",
+        "team": "Giants",
+        "athleteId": "4334405"
+      }
+    ],
+    "tyronetracyjr": [
+      {
+        "name": "Tyrone Tracy Jr.",
+        "team": "Giants",
+        "athleteId": "4360516"
       }
     ],
     "grantfinley": [
@@ -18414,13 +20745,6 @@
         "athleteId": "5219831"
       }
     ],
-    "tankbigsby": [
-      {
-        "name": "Tank Bigsby",
-        "team": "Eagles",
-        "athleteId": "4429013"
-      }
-    ],
     "grantcalcaterra": [
       {
         "name": "Grant Calcaterra",
@@ -18722,6 +21046,13 @@
         "athleteId": "4432777"
       }
     ],
+    "colewisniewski": [
+      {
+        "name": "Cole Wisniewski",
+        "team": "Eagles",
+        "athleteId": "4693345"
+      }
+    ],
     "riqwoolen": [
       {
         "name": "Riq Woolen",
@@ -18755,6 +21086,13 @@
         "name": "Zack Baun",
         "team": "Eagles",
         "athleteId": "3917657"
+      }
+    ],
+    "tankbigsby": [
+      {
+        "name": "Tank Bigsby",
+        "team": "Eagles",
+        "athleteId": "4429013"
       }
     ],
     "tariqcastrofields": [
@@ -18820,6 +21158,20 @@
         "athleteId": "4257580"
       }
     ],
+    "deanclark": [
+      {
+        "name": "Dean Clark",
+        "team": "Eagles",
+        "athleteId": "4426921"
+      }
+    ],
+    "ajdillon": [
+      {
+        "name": "AJ Dillon",
+        "team": "Eagles",
+        "athleteId": "4239934"
+      }
+    ],
     "erikezukanma": [
       {
         "name": "Erik Ezukanma",
@@ -18876,6 +21228,13 @@
         "athleteId": "4428396"
       }
     ],
+    "justinshorter": [
+      {
+        "name": "Justin Shorter",
+        "team": "Eagles",
+        "athleteId": "4361426"
+      }
+    ],
     "quentinskinner": [
       {
         "name": "Quentin Skinner",
@@ -18895,13 +21254,6 @@
         "name": "Zion Wilson",
         "team": "Eagles",
         "athleteId": "4872850"
-      }
-    ],
-    "colewisniewski": [
-      {
-        "name": "Cole Wisniewski",
-        "team": "Eagles",
-        "athleteId": "4693345"
       }
     ],
     "drewallar": [
@@ -19380,6 +21732,13 @@
         "athleteId": "4427190"
       }
     ],
+    "bishopfitzgerald": [
+      {
+        "name": "Bishop Fitzgerald",
+        "team": "Steelers",
+        "athleteId": "5151810"
+      }
+    ],
     "kyontehamilton": [
       {
         "name": "Kyonte Hamilton",
@@ -19446,13 +21805,6 @@
         "name": "Brandon Smith",
         "team": "Steelers",
         "athleteId": "4240577"
-      }
-    ],
-    "marquezvaldesscantling": [
-      {
-        "name": "Marquez Valdes-Scantling",
-        "team": "Steelers",
-        "athleteId": "3051738"
       }
     ],
     "carlinvigers": [
@@ -20519,6 +22871,13 @@
         "athleteId": "4432525"
       }
     ],
+    "jacobbobenmoyer": [
+      {
+        "name": "Jacob Bobenmoyer",
+        "team": "Seahawks",
+        "athleteId": "3925443"
+      }
+    ],
     "loganbrown": [
       {
         "name": "Logan Brown",
@@ -20685,13 +23044,6 @@
         "name": "Dan Feeney",
         "team": "Buccaneers",
         "athleteId": "2979482"
-      }
-    ],
-    "kennygainwell": [
-      {
-        "name": "Kenny Gainwell",
-        "team": "Buccaneers",
-        "athleteId": "4371733"
       }
     ],
     "chrisgodwinjr": [
@@ -21030,6 +23382,13 @@
         "athleteId": "3150744"
       }
     ],
+    "kennygainwell": [
+      {
+        "name": "Kenny Gainwell",
+        "team": "Buccaneers",
+        "athleteId": "4371733"
+      }
+    ],
     "joshhayes": [
       {
         "name": "Josh Hayes",
@@ -21098,6 +23457,13 @@
         "name": "Dean Patterson",
         "team": "Buccaneers",
         "athleteId": "4875613"
+      }
+    ],
+    "craigreynolds": [
+      {
+        "name": "Craig Reynolds",
+        "team": "Buccaneers",
+        "athleteId": "4421446"
       }
     ],
     "ericriversjr": [
@@ -21716,6 +24082,13 @@
         "athleteId": "4683111"
       }
     ],
+    "dyamibrown": [
+      {
+        "name": "Dyami Brown",
+        "team": "Commanders",
+        "athleteId": "4361577"
+      }
+    ],
     "treylonburks": [
       {
         "name": "Treylon Burks",
@@ -21798,6 +24171,13 @@
         "name": "Athan Kaliakmanis",
         "team": "Commanders",
         "athleteId": "4432722"
+      }
+    ],
+    "billykilmer": [
+      {
+        "name": "Billy Kilmer",
+        "team": "Commanders",
+        "athleteId": "2548591"
       }
     ],
     "jaylinlane": [
@@ -22087,13 +24467,6 @@
         "athleteId": "16166"
       }
     ],
-    "dyamibrown": [
-      {
-        "name": "Dyami Brown",
-        "team": "Commanders",
-        "athleteId": "4361577"
-      }
-    ],
     "leochenal": [
       {
         "name": "Leo Chenal",
@@ -22249,6 +24622,6 @@
       }
     ]
   },
-  "rostersCheckedAt": "2026-12-02T10:53:05.735460+00:00",
+  "rostersCheckedAt": "2026-12-03T13:25:20.378700+00:00",
   "rosterStatus": "ok"
 }
