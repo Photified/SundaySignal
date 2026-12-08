@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-  "lastSuccessfulUpdate": "2026-12-08T07:42:24.421853+00:00",
+  "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+  "lastSuccessfulUpdate": "2026-12-08T20:26:46.710705+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
-      "count": 5,
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+      "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00",
+      "count": 7,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
-      "count": 70,
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+      "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00",
+      "count": 67,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,7 +35,7 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
       "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
       "count": 7,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -47,11 +47,11 @@
       "feed": "https://www.covers.com/nfl",
       "website": "https://www.covers.com/nfl",
       "enabled": true,
-      "status": "unavailable",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-      "lastSuccessAt": "2026-12-06T17:09:06.793702+00:00",
+      "status": "ok",
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+      "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00",
       "count": 1,
-      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
+      "message": "Public expert selections retrieved"
     },
     {
       "id": "sportschat",
@@ -62,9 +62,9 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
-      "count": 9,
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+      "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00",
+      "count": 10,
       "message": "Public expert selections retrieved"
     },
     {
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
       "lastSuccessAt": "2026-12-06T17:09:06.793702+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,9 +90,9 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
-      "count": 1,
+      "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
@@ -104,13 +104,471 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
+      "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+      "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "1cd7c86c23b00f77",
+      "title": "Bengals vs Chiefs Prediction 12/13/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/cincinnati-bengals-vs-kansas-city-chiefs-prediction-12-13-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-08T19:56:08+00:00",
+      "picks": [
+        {
+          "selection": "Cincinnati Bengals +3",
+          "market": "Spread",
+          "context": "Bengals vs Chiefs Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873119",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Cincinnati Bengals",
+            "week": 14,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bengals",
+        "Chiefs"
+      ]
+    },
+    {
+      "id": "4d078ad7d72ddb5e",
+      "title": "Commanders vs Texans Prediction 12/13/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/washington-commanders-vs-houston-texans-prediction-12-13-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-08T19:30:56+00:00",
+      "picks": [
+        {
+          "selection": "Washington Commanders +2.5",
+          "market": "Spread",
+          "context": "Commanders vs Texans Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873113",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Commanders",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Washington Commanders",
+            "week": 14,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Texans",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "39f5e9e4ca68f91b",
+      "title": "Ravens vs Buccaneers Prediction 12/13/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/baltimore-ravens-vs-tampa-bay-buccaneers-prediction-12-13-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-08T19:30:33+00:00",
+      "picks": [
+        {
+          "selection": "Baltimore Ravens -2.5",
+          "market": "Spread",
+          "context": "Ravens vs Buccaneers Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873116",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Ravens",
+              "Buccaneers"
+            ],
+            "matchup": "Tampa Bay Buccaneers at Baltimore Ravens",
+            "week": 14,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Ravens",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "acd4a4ea47628108",
+      "title": "NFL Moneyline Picks for Every Week 14 Game",
+      "url": "https://www.covers.com/nfl/moneyline-picks-week-14-2026",
+      "publisher": "Covers",
+      "sourceId": "covers",
+      "author": "Trevor Knapp",
+      "publishedAt": "2026-12-08T17:26:00+00:00",
+      "picks": [
+        {
+          "selection": "Vikings Moneyline",
+          "market": "Moneyline",
+          "context": "Vikings vs Patriots",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873109",
+            "startAt": "2026-12-11T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New England Patriots",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Browns Moneyline",
+          "market": "Moneyline",
+          "context": "Falcons vs Browns",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873110",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Falcons"
+            ],
+            "matchup": "Atlanta Falcons at Cleveland Browns",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Lions Moneyline",
+          "market": "Moneyline",
+          "context": "Titans vs Lions",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873117",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Titans"
+            ],
+            "matchup": "Tennessee Titans at Detroit Lions",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bears Moneyline",
+          "market": "Moneyline",
+          "context": "Bears vs Dolphins",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873111",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Dolphins",
+              "Bears"
+            ],
+            "matchup": "Chicago Bears at Miami Dolphins",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Broncos Moneyline",
+          "market": "Moneyline",
+          "context": "Broncos vs Jets",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873112",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Jets",
+              "Broncos"
+            ],
+            "matchup": "Denver Broncos at New York Jets",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Eagles Moneyline",
+          "market": "Moneyline",
+          "context": "Colts vs Eagles",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873114",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Eagles",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Philadelphia Eagles",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Texans Moneyline",
+          "market": "Moneyline",
+          "context": "Texans vs Commanders",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873113",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Commanders",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Washington Commanders",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Panthers Moneyline",
+          "market": "Moneyline",
+          "context": "Saints vs Panthers",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873115",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Panthers",
+              "Saints"
+            ],
+            "matchup": "New Orleans Saints at Carolina Panthers",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Buccaneers Moneyline",
+          "market": "Moneyline",
+          "context": "Buccaneers vs Ravens",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873116",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Ravens",
+              "Buccaneers"
+            ],
+            "matchup": "Tampa Bay Buccaneers at Baltimore Ravens",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Raiders Moneyline",
+          "market": "Moneyline",
+          "context": "Chargers vs Raiders",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873118",
+            "startAt": "2026-12-13T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Raiders",
+              "Chargers"
+            ],
+            "matchup": "Los Angeles Chargers at Las Vegas Raiders",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Chiefs Moneyline",
+          "market": "Moneyline",
+          "context": "Chiefs vs Bengals",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873119",
+            "startAt": "2026-12-13T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Cincinnati Bengals",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "49ers Moneyline",
+          "market": "Moneyline",
+          "context": "Rams vs 49ers",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873120",
+            "startAt": "2026-12-13T21:25Z",
+            "state": "pre",
+            "teams": [
+              "49ers",
+              "Rams"
+            ],
+            "matchup": "Los Angeles Rams at San Francisco 49ers",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Giants Moneyline",
+          "market": "Moneyline",
+          "context": "Giants vs Seahawks",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873121",
+            "startAt": "2026-12-13T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Seahawks",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Seattle Seahawks",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Packers Moneyline",
+          "market": "Moneyline",
+          "context": "Bills vs Packers",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873122",
+            "startAt": "2026-12-14T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Packers",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at Green Bay Packers",
+            "week": 14,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Jaguars Moneyline",
+          "market": "Moneyline",
+          "context": "Steelers vs Jaguars",
+          "method": "Explicit team logo and selection in publisher pick table",
+          "event": {
+            "id": "401873123",
+            "startAt": "2026-12-15T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Jaguars",
+              "Steelers"
+            ],
+            "matchup": "Pittsburgh Steelers at Jacksonville Jaguars",
+            "week": 14,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Moneyline"
+      ],
+      "teams": []
+    },
+    {
+      "id": "8d5940cd26cf02ce",
+      "title": "Latest NFL MVP Odds – Who’s Favored: Brock Purdy, Joe Burrow, or Josh Allen?",
+      "url": "https://www.sportsbettingdime.com/news/nfl/latest-mvp-odds-update-week13-brock-purdy-dominates-the-market/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Sascha Paruk",
+      "publishedAt": "2026-12-08T17:10:44+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": []
+    },
+    {
+      "id": "692a4228de3dcb42",
+      "title": "Early NFL Player Props for Week 14: Justin Jefferson, Rhamondre Stevenson & More",
+      "url": "https://www.sportsbettingdime.com/news/nfl/early-player-props-week-14-justin-jefferson-rhamondre-stevenson-2026/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Brady Trettenero",
+      "publishedAt": "2026-12-08T14:00:00+00:00",
+      "picks": [
+        {
+          "selection": "Justin Jefferson over 6.5 receptions (-140 at theScore Bet )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "event": null
+        },
+        {
+          "selection": "Rhamondre Stevenson over 2.5 receptions (58 cents at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Rhamondre Stevenson",
+            "team": "Patriots",
+            "athleteId": "4569173"
+          },
+          "event": {
+            "id": "401873109",
+            "startAt": "2026-12-11T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New England Patriots",
+            "week": 14,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
     {
       "id": "37d3ad9adb7b2a03",
       "title": "Tracking NFL MVP Odds on Prediction Markets",
@@ -576,263 +1034,6 @@
         "Steelers",
         "Texans"
       ]
-    },
-    {
-      "id": "54122bc99535a357",
-      "title": "NFL Moneyline Picks for Every Week 13 Game Today",
-      "url": "https://www.covers.com/nfl/moneyline-picks-week-13-2026",
-      "publisher": "Covers",
-      "sourceId": "covers",
-      "author": "Trevor Knapp",
-      "publishedAt": "2026-12-06T13:41:00+00:00",
-      "picks": [
-        {
-          "selection": "Rams Moneyline",
-          "market": "Moneyline",
-          "context": "Chiefs vs Rams",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": null
-        },
-        {
-          "selection": "Lions Moneyline",
-          "market": "Moneyline",
-          "context": "Lions vs Falcons",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873098",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Falcons",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Atlanta Falcons",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bears Moneyline",
-          "market": "Moneyline",
-          "context": "Jaguars vs Bears",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873100",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Chicago Bears",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bengals Moneyline",
-          "market": "Moneyline",
-          "context": "Bengals vs Browns",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873097",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Browns",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Cleveland Browns",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Commanders Moneyline",
-          "market": "Moneyline",
-          "context": "Commanders vs Titans",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873102",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Titans",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Tennessee Titans",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Packers Moneyline",
-          "market": "Moneyline",
-          "context": "Packers vs Saints",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873099",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Saints",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at New Orleans Saints",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "49ers Moneyline",
-          "market": "Moneyline",
-          "context": "49ers vs Giants",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873095",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Giants",
-              "49ers"
-            ],
-            "matchup": "San Francisco 49ers at New York Giants",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Buccaneers Moneyline",
-          "market": "Moneyline",
-          "context": "Chargers vs Buccaneers",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873101",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Buccaneers",
-              "Chargers"
-            ],
-            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Broncos Moneyline",
-          "market": "Moneyline",
-          "context": "Dolphins vs Broncos",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873103",
-            "startAt": "2026-12-06T21:05Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Dolphins"
-            ],
-            "matchup": "Miami Dolphins at Denver Broncos",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Eagles Moneyline",
-          "market": "Moneyline",
-          "context": "Eagles vs Cardinals",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873104",
-            "startAt": "2026-12-06T21:05Z",
-            "state": "post",
-            "teams": [
-              "Cardinals",
-              "Eagles"
-            ],
-            "matchup": "Philadelphia Eagles at Arizona Cardinals",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bills Moneyline",
-          "market": "Moneyline",
-          "context": "Bills vs Patriots",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873105",
-            "startAt": "2026-12-06T21:25Z",
-            "state": "post",
-            "teams": [
-              "Patriots",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at New England Patriots",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Vikings Moneyline",
-          "market": "Moneyline",
-          "context": "Panthers vs Vikings",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873106",
-            "startAt": "2026-12-06T21:25Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Minnesota Vikings",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Steelers Moneyline",
-          "market": "Moneyline",
-          "context": "Texans vs Steelers",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873107",
-            "startAt": "2026-12-07T01:20Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Pittsburgh Steelers",
-            "week": 13,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Seahawks Moneyline",
-          "market": "Moneyline",
-          "context": "Cowboys vs Seahawks",
-          "method": "Explicit team logo and selection in publisher pick table",
-          "event": {
-            "id": "401873108",
-            "startAt": "2026-12-08T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Cowboys"
-            ],
-            "matchup": "Dallas Cowboys at Seattle Seahawks",
-            "week": 13,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Moneyline"
-      ],
-      "teams": []
     },
     {
       "id": "62f98b87d4245e5c",
@@ -2189,43 +2390,6 @@
       "teams": [
         "Bills",
         "Patriots"
-      ]
-    },
-    {
-      "id": "597fcaa98c6de936",
-      "title": "Buccaneers vs Chargers Prediction 12/6/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/buccaneers-vs-chargers-prediction-12-6-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-05T18:53:39+00:00",
-      "picks": [
-        {
-          "selection": "LA Chargers +6",
-          "market": "Spread",
-          "context": "Buccaneers vs Chargers Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873101",
-            "startAt": "2026-12-06T18:00Z",
-            "state": "post",
-            "teams": [
-              "Buccaneers",
-              "Chargers"
-            ],
-            "matchup": "Los Angeles Chargers at Tampa Bay Buccaneers",
-            "week": 13,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Chargers",
-        "Buccaneers"
       ]
     },
     {
@@ -3971,32 +4135,6 @@
       "teams": []
     },
     {
-      "id": "ecb3802bcec5403a",
-      "title": "Buccaneers vs Panthers Prediction 11/30/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/buccaneers-vs-panthers-prediction-11-30-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-11-29T08:26:02+00:00",
-      "picks": [
-        {
-          "selection": "Carolina Panthers +3",
-          "market": "Spread",
-          "context": "Buccaneers vs Panthers Prediction",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Buccaneers"
-      ]
-    },
-    {
       "id": "9cf4950e5e8290c1",
       "title": "Best NFL Player Props & Picks: Commanders vs. Cardinals (Week 12)",
       "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-commanders-vs-cardinals-week-12-2026/",
@@ -4791,239 +4929,6 @@
         "Bears",
         "Lions"
       ]
-    },
-    {
-      "id": "392362c6050a1c1b",
-      "title": "NFL Thanksgiving Day Picks & Predictions: Eagles vs. Cowboys",
-      "url": "https://www.bettingpros.com/articles/nfl-thanksgiving-day-picks-predictions-eagles-vs-cowboys/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Steve Krebs",
-      "publishedAt": "2026-11-26T12:19:31+00:00",
-      "picks": [
-        {
-          "selection": "Eagles Team Total 21+ Points ( +118 )",
-          "market": "Totals",
-          "context": "NFL Thanksgiving Day Picks & Predictions: Eagles vs. Cowboys",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        },
-        {
-          "selection": "George Pickens Anytime Touchdown Scorer ( -115 )",
-          "market": "Props",
-          "context": "NFL Thanksgiving Day Picks & Predictions: Eagles vs. Cowboys",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "George Pickens",
-            "team": "Cowboys",
-            "athleteId": "4426354"
-          },
-          "event": null
-        },
-        {
-          "selection": "Over 47.5 Points ( -120 )",
-          "market": "Totals",
-          "context": "NFL Thanksgiving Day Picks & Predictions: Eagles vs. Cowboys",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props",
-        "Totals"
-      ],
-      "teams": [
-        "Cowboys",
-        "Eagles"
-      ]
-    },
-    {
-      "id": "9f2096db81f08b5e",
-      "title": "NFL Thanksgiving Day Picks & Predictions: Chiefs vs. Bills",
-      "url": "https://www.bettingpros.com/articles/nfl-thanksgiving-day-picks-predictions-chiefs-vs-bills/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Josh Shepardson",
-      "publishedAt": "2026-11-26T12:19:30+00:00",
-      "picks": [
-        {
-          "selection": "Josh Allen Over 37.5 Rushing Yards ( -110 )",
-          "market": "Props",
-          "context": "",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Josh Allen",
-            "team": "Bills",
-            "athleteId": "3918298"
-          },
-          "event": null
-        },
-        {
-          "selection": "Rashee Rice Over 5.5 1st Quarter Receiving Yards ( -118 )",
-          "market": "Props",
-          "context": "",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Rashee Rice",
-            "team": "Chiefs",
-            "athleteId": "4428331"
-          },
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Bills",
-        "Chiefs"
-      ]
-    },
-    {
-      "id": "822a9db37fe1f6aa",
-      "title": "Best NFL Player Props: Thanksgiving Football (Bears vs. Lions)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-thanksgiving-football-bears-vs-lions-week-12-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-11-26T12:19:28+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Bears",
-        "Lions"
-      ]
-    },
-    {
-      "id": "1fb6b530836d0a52",
-      "title": "NFL picks, predictions against the spread Week 12: 49ers rock Seahawks, Raiders upset Browns",
-      "url": "https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-12/652a6bcd5db3399f7c3f3288",
-      "publisher": "Sporting News",
-      "sourceId": "sportingnews",
-      "author": "Vinnie Iyer",
-      "publishedAt": "2026-11-24T13:27:37+00:00",
-      "picks": [
-        {
-          "selection": "Bills -2.5",
-          "market": "Spread",
-          "context": "Game of Thanksgiving Day: Chiefs at Bills (-2.5, 50.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Bears -2.5",
-          "market": "Spread",
-          "context": "Bears (-2.5, 55.5 o/u) at Lions",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Eagles -8.5",
-          "market": "Spread",
-          "context": "Cowboys over Eagles (-8.5, 47.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Broncos -2.5",
-          "market": "Spread",
-          "context": "Game of Midweek: Broncos (-2.5, 37.5 o/u) at Steelers",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "49ers -3.5",
-          "market": "Spread",
-          "context": "Game of the Week: Seahawks at 49ers (-3.5, 47.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Vikings -6.5",
-          "market": "Spread",
-          "context": "Lock of the Week: Vikings (-6.5, 41.5 o/u) over Falcons",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Raiders +4.5",
-          "market": "Spread",
-          "context": "Upset of the Week: Raiders (+4.5, 40.5 o/u) over Browns",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Bengals -10.5",
-          "market": "Spread",
-          "context": "Saints at Bengals (-10.5, 51.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Giants -6.5",
-          "market": "Spread",
-          "context": "Giants (-6.5, 42.5 o/u) at Colts",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Jets -3.5",
-          "market": "Spread",
-          "context": "Jets (-3.5, 41.5 o/u) at Dolphins",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Jaguars -14.5",
-          "market": "Spread",
-          "context": "Titans at Jaguars (-14.5, 47.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Texans -6.5",
-          "market": "Spread",
-          "context": "Ravens at Texans (-6.5, 46.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Chargers -1.5",
-          "market": "Spread",
-          "context": "Patriots at Chargers (-1.5, 36.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Commanders -7.5",
-          "market": "Spread",
-          "context": "Commanders (-7.5, 40.5 o/u) at Cardinals",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        },
-        {
-          "selection": "Buccaneers -2.5",
-          "market": "Spread",
-          "context": "Panthers at Buccaneers (-2.5, 43.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Browns",
-        "Raiders",
-        "49ers",
-        "Seahawks"
-      ]
     }
   ],
   "refreshMinutes": 60,
@@ -5379,8 +5284,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-08T07:42:24.421853+00:00",
-    "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00"
+    "checkedAt": "2026-12-08T20:26:46.710705+00:00",
+    "lastSuccessAt": "2026-12-08T20:26:46.710705+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
