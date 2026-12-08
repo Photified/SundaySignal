@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-  "lastSuccessfulUpdate": "2026-12-07T21:53:49.132433+00:00",
+  "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+  "lastSuccessfulUpdate": "2026-12-08T07:42:24.421853+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-      "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
-      "count": 6,
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
+      "count": 5,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-      "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
       "count": 70,
       "message": "Feed retrieved successfully"
     },
@@ -34,11 +34,11 @@
       "feed": "https://www.cbssports.com/nfl/picks/experts/",
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
-      "status": "ok",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
       "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
       "count": 7,
-      "message": "Public expert selections retrieved"
+      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
       "id": "covers",
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
       "lastSuccessAt": "2026-12-06T17:09:06.793702+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-      "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
       "count": 9,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
       "lastSuccessAt": "2026-12-06T17:09:06.793702+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,8 +104,8 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-      "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00",
+      "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+      "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
@@ -148,7 +148,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -171,7 +171,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -212,7 +212,7 @@
               "event": {
                 "id": "401873108",
                 "startAt": "2026-12-08T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Seahawks",
                   "Cowboys"
@@ -229,7 +229,7 @@
               "event": {
                 "id": "401873108",
                 "startAt": "2026-12-08T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Seahawks",
                   "Cowboys"
@@ -246,7 +246,7 @@
               "event": {
                 "id": "401873108",
                 "startAt": "2026-12-08T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Seahawks",
                   "Cowboys"
@@ -263,7 +263,7 @@
               "event": {
                 "id": "401873108",
                 "startAt": "2026-12-08T01:15Z",
-                "state": "pre",
+                "state": "post",
                 "teams": [
                   "Seahawks",
                   "Cowboys"
@@ -306,7 +306,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -329,7 +329,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -366,7 +366,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -389,7 +389,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -524,7 +524,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -576,21 +576,6 @@
         "Steelers",
         "Texans"
       ]
-    },
-    {
-      "id": "5500b9ddd1456060",
-      "title": "This Week 13 NFL Player Prop Parlay Comes with Big 13-1 Potential Payout",
-      "url": "https://www.sportsbettingdime.com/news/nfl/week-13-player-prop-parlay-big-potential-payout/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Matt McEwan",
-      "publishedAt": "2026-12-06T15:15:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
     },
     {
       "id": "54122bc99535a357",
@@ -832,7 +817,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2149,7 +2134,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2412,7 +2397,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2452,7 +2437,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2492,7 +2477,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2547,7 +2532,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2587,7 +2572,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2627,7 +2612,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -2667,7 +2652,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -3074,7 +3059,7 @@
           "event": {
             "id": "401873108",
             "startAt": "2026-12-08T01:15Z",
-            "state": "pre",
+            "state": "post",
             "teams": [
               "Seahawks",
               "Cowboys"
@@ -5044,18 +5029,6 @@
   "refreshMinutes": 60,
   "games": [
     {
-      "id": "401873108",
-      "startAt": "2026-12-08T01:15Z",
-      "state": "pre",
-      "teams": [
-        "Seahawks",
-        "Cowboys"
-      ],
-      "matchup": "Dallas Cowboys at Seattle Seahawks",
-      "week": 13,
-      "season": 2026
-    },
-    {
       "id": "401873096",
       "startAt": "2026-12-04T01:15Z",
       "state": "post",
@@ -5208,6 +5181,18 @@
         "Texans"
       ],
       "matchup": "Houston Texans at Pittsburgh Steelers",
+      "week": 13,
+      "season": 2026
+    },
+    {
+      "id": "401873108",
+      "startAt": "2026-12-08T01:15Z",
+      "state": "post",
+      "teams": [
+        "Seahawks",
+        "Cowboys"
+      ],
+      "matchup": "Dallas Cowboys at Seattle Seahawks",
       "week": 13,
       "season": 2026
     },
@@ -5394,8 +5379,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-07T21:53:49.132433+00:00",
-    "lastSuccessAt": "2026-12-07T21:53:49.132433+00:00"
+    "checkedAt": "2026-12-08T07:42:24.421853+00:00",
+    "lastSuccessAt": "2026-12-08T07:42:24.421853+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -5916,11 +5901,11 @@
         "athleteId": "4366910"
       }
     ],
-    "elliottbrown": [
+    "kingsleyeguakun": [
       {
-        "name": "Elliott Brown",
+        "name": "Kingsley Eguakun",
         "team": "Cardinals",
-        "athleteId": "4240826"
+        "athleteId": "4567410"
       }
     ],
     "demontreyjacobs": [
@@ -5928,13 +5913,6 @@
         "name": "Demontrey Jacobs",
         "team": "Cardinals",
         "athleteId": "4250935"
-      }
-    ],
-    "jermarjefferson": [
-      {
-        "name": "Jermar Jefferson",
-        "team": "Cardinals",
-        "athleteId": "4374033"
       }
     ],
     "zayjones": [
@@ -7057,6 +7035,13 @@
         "athleteId": "4432661"
       }
     ],
+    "devinduvernay": [
+      {
+        "name": "Devin Duvernay",
+        "team": "Ravens",
+        "athleteId": "4039050"
+      }
+    ],
     "carljones": [
       {
         "name": "Carl Jones",
@@ -7090,6 +7075,13 @@
         "name": "Ty Pezza",
         "team": "Ravens",
         "athleteId": "5084402"
+      }
+    ],
+    "austinreed": [
+      {
+        "name": "Austin Reed",
+        "team": "Ravens",
+        "athleteId": "4368343"
       }
     ],
     "kaimonrucker": [
@@ -9860,13 +9852,6 @@
         "athleteId": "4362895"
       }
     ],
-    "tjbass": [
-      {
-        "name": "T.J. Bass",
-        "team": "Cowboys",
-        "athleteId": "4685120"
-      }
-    ],
     "cooperbeebe": [
       {
         "name": "Cooper Beebe",
@@ -9951,6 +9936,13 @@
         "athleteId": "4383396"
       }
     ],
+    "kendremiller": [
+      {
+        "name": "Kendre Miller",
+        "team": "Cowboys",
+        "athleteId": "4599739"
+      }
+    ],
     "jonathanmingo": [
       {
         "name": "Jonathan Mingo",
@@ -10019,6 +10011,13 @@
         "name": "KaVontae Turpin",
         "team": "Cowboys",
         "athleteId": "3676833"
+      }
+    ],
+    "marquezvaldesscantling": [
+      {
+        "name": "Marquez Valdes-Scantling",
+        "team": "Cowboys",
+        "athleteId": "3051738"
       }
     ],
     "javontewilliams": [
@@ -10126,6 +10125,13 @@
         "athleteId": "4685400"
       }
     ],
+    "malachilawrence": [
+      {
+        "name": "Malachi Lawrence",
+        "team": "Cowboys",
+        "athleteId": "4710067"
+      }
+    ],
     "maristliufau": [
       {
         "name": "Marist Liufau",
@@ -10159,13 +10165,6 @@
         "name": "DeMarvion Overshown",
         "team": "Cowboys",
         "athleteId": "4362088"
-      }
-    ],
-    "ltoverton": [
-      {
-        "name": "LT Overton",
-        "team": "Cowboys",
-        "athleteId": "4870960"
       }
     ],
     "joeyporterjr": [
@@ -10231,6 +10230,13 @@
         "athleteId": "3052357"
       }
     ],
+    "tjbass": [
+      {
+        "name": "T.J. Bass",
+        "team": "Cowboys",
+        "athleteId": "4685120"
+      }
+    ],
     "daronbland": [
       {
         "name": "DaRon Bland",
@@ -10273,11 +10279,11 @@
         "athleteId": "4044138"
       }
     ],
-    "malachilawrence": [
+    "ltoverton": [
       {
-        "name": "Malachi Lawrence",
+        "name": "LT Overton",
         "team": "Cowboys",
-        "athleteId": "4710067"
+        "athleteId": "4870960"
       }
     ],
     "israelabanikanda": [
@@ -10343,13 +10349,6 @@
         "athleteId": "4574551"
       }
     ],
-    "kendremiller": [
-      {
-        "name": "Kendre Miller",
-        "team": "Cowboys",
-        "athleteId": "4599739"
-      }
-    ],
     "adedayoodeleye": [
       {
         "name": "Adedayo Odeleye",
@@ -10390,13 +10389,6 @@
         "name": "Michael Trigg",
         "team": "Cowboys",
         "athleteId": "4594749"
-      }
-    ],
-    "marquezvaldesscantling": [
-      {
-        "name": "Marquez Valdes-Scantling",
-        "team": "Cowboys",
-        "athleteId": "3051738"
       }
     ],
     "nateadkins": [
@@ -13339,6 +13331,13 @@
         "athleteId": "4426981"
       }
     ],
+    "jkdobbins": [
+      {
+        "name": "J.K. Dobbins",
+        "team": "Jaguars",
+        "athleteId": "4241985"
+      }
+    ],
     "quinnewers": [
       {
         "name": "Quinn Ewers",
@@ -13505,13 +13504,6 @@
         "name": "Jordan Davis",
         "team": "Jaguars",
         "athleteId": "4381558"
-      }
-    ],
-    "mattdickerson": [
-      {
-        "name": "Matt Dickerson",
-        "team": "Jaguars",
-        "athleteId": "3134316"
       }
     ],
     "dennisgardeck": [
@@ -13706,6 +13698,13 @@
         "name": "Jared Bartlett",
         "team": "Jaguars",
         "athleteId": "4426646"
+      }
+    ],
+    "mattdickerson": [
+      {
+        "name": "Matt Dickerson",
+        "team": "Jaguars",
+        "athleteId": "3134316"
       }
     ],
     "garrettdigiorgio": [
@@ -14427,11 +14426,25 @@
         "athleteId": "4569001"
       }
     ],
+    "devinsingletary": [
+      {
+        "name": "Devin Singletary",
+        "team": "Chiefs",
+        "athleteId": "4040761"
+      }
+    ],
     "deshonsingleton": [
       {
         "name": "DeShon Singleton",
         "team": "Chiefs",
         "athleteId": "5081093"
+      }
+    ],
+    "jrsingleton": [
+      {
+        "name": "J.R. Singleton",
+        "team": "Chiefs",
+        "athleteId": "4686447"
       }
     ],
     "tyrekesmith": [
@@ -17883,13 +17896,6 @@
         "athleteId": "3054850"
       }
     ],
-    "eastonkilty": [
-      {
-        "name": "Easton Kilty",
-        "team": "Saints",
-        "athleteId": "4696488"
-      }
-    ],
     "brycelance": [
       {
         "name": "Bryce Lance",
@@ -18028,6 +18034,13 @@
         "name": "Khristian Boyd",
         "team": "Saints",
         "athleteId": "4384595"
+      }
+    ],
+    "christianbraswell": [
+      {
+        "name": "Christian Braswell",
+        "team": "Saints",
+        "athleteId": "4257580"
       }
     ],
     "vernonbroughton": [
@@ -18497,13 +18510,6 @@
         "name": "Josh Sills",
         "team": "Giants",
         "athleteId": "4039243"
-      }
-    ],
-    "devinsingletary": [
-      {
-        "name": "Devin Singletary",
-        "team": "Giants",
-        "athleteId": "4040761"
       }
     ],
     "camskattebo": [
@@ -19360,13 +19366,6 @@
         "athleteId": "4430185"
       }
     ],
-    "marcelinomccraryball": [
-      {
-        "name": "Marcelino McCrary-Ball",
-        "team": "Jets",
-        "athleteId": "4045299"
-      }
-    ],
     "braidenmcgregor": [
       {
         "name": "Braiden McGregor",
@@ -19939,20 +19938,6 @@
         "name": "Uar Bernard",
         "team": "Eagles",
         "athleteId": "5344966"
-      }
-    ],
-    "jaydonblue": [
-      {
-        "name": "Jaydon Blue",
-        "team": "Eagles",
-        "athleteId": "4685279"
-      }
-    ],
-    "christianbraswell": [
-      {
-        "name": "Christian Braswell",
-        "team": "Eagles",
-        "athleteId": "4257580"
       }
     ],
     "deanclark": [
@@ -21584,6 +21569,13 @@
         "athleteId": "4575431"
       }
     ],
+    "jacobbobenmoyer": [
+      {
+        "name": "Jacob Bobenmoyer",
+        "team": "Seahawks",
+        "athleteId": "3925443"
+      }
+    ],
     "michaeldickson": [
       {
         "name": "Michael Dickson",
@@ -21659,13 +21651,6 @@
         "name": "Chris Stoll",
         "team": "Seahawks",
         "athleteId": "4259606"
-      }
-    ],
-    "jacobbobenmoyer": [
-      {
-        "name": "Jacob Bobenmoyer",
-        "team": "Seahawks",
-        "athleteId": "3925443"
       }
     ],
     "loganbrown": [
@@ -22011,6 +21996,13 @@
         "athleteId": "4890885"
       }
     ],
+    "joshhayes": [
+      {
+        "name": "Josh Hayes",
+        "team": "Buccaneers",
+        "athleteId": "4248533"
+      }
+    ],
     "calijahkancey": [
       {
         "name": "Calijah Kancey",
@@ -22079,13 +22071,6 @@
         "name": "Elijah Roberts",
         "team": "Buccaneers",
         "athleteId": "4690795"
-      }
-    ],
-    "jjroberts": [
-      {
-        "name": "JJ Roberts",
-        "team": "Buccaneers",
-        "athleteId": "4566165"
       }
     ],
     "ashawnrobinson": [
@@ -22177,13 +22162,6 @@
         "name": "Kenny Gainwell",
         "team": "Buccaneers",
         "athleteId": "4371733"
-      }
-    ],
-    "joshhayes": [
-      {
-        "name": "Josh Hayes",
-        "team": "Buccaneers",
-        "athleteId": "4248533"
       }
     ],
     "benjaminmorrison": [
@@ -23068,13 +23046,6 @@
         "athleteId": "3928979"
       }
     ],
-    "rickybarber": [
-      {
-        "name": "Ricky Barber",
-        "team": "Commanders",
-        "athleteId": "4428343"
-      }
-    ],
     "percybutler": [
       {
         "name": "Percy Butler",
@@ -23398,6 +23369,6 @@
       }
     ]
   },
-  "rostersCheckedAt": "2026-12-06T23:22:22.237244+00:00",
+  "rostersCheckedAt": "2026-12-08T07:42:24.421853+00:00",
   "rosterStatus": "ok"
 }
