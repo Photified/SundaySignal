@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-  "lastSuccessfulUpdate": "2026-12-15T05:07:02.615266+00:00",
+  "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+  "lastSuccessfulUpdate": "2026-12-16T01:11:16.010399+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-      "lastSuccessAt": "2026-12-15T05:07:02.615266+00:00",
-      "count": 5,
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+      "lastSuccessAt": "2026-12-16T01:11:16.010399+00:00",
+      "count": 6,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-      "lastSuccessAt": "2026-12-15T05:07:02.615266+00:00",
-      "count": 62,
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+      "lastSuccessAt": "2026-12-16T01:11:16.010399+00:00",
+      "count": 57,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,7 +35,7 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
       "lastSuccessAt": "2026-12-14T07:53:48.102148+00:00",
       "count": 7,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,9 +62,9 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-      "lastSuccessAt": "2026-12-15T05:07:02.615266+00:00",
-      "count": 9,
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+      "lastSuccessAt": "2026-12-16T01:11:16.010399+00:00",
+      "count": 11,
       "message": "Public expert selections retrieved"
     },
     {
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,186 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-      "lastSuccessAt": "2026-12-15T05:07:02.615266+00:00",
+      "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+      "lastSuccessAt": "2026-12-16T01:11:16.010399+00:00",
       "count": 4,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "444454de90da9e3a",
+      "title": "Raiders vs Broncos Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/las-vegas-raiders-vs-denver-broncos-prediction-12-20-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-15T21:32:03+00:00",
+      "picks": [
+        {
+          "selection": "Denver Broncos -6.5",
+          "market": "Spread",
+          "context": "Raiders vs Broncos Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873137",
+            "startAt": "2026-12-20T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Raiders",
+              "Broncos"
+            ],
+            "matchup": "Denver Broncos at Las Vegas Raiders",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Raiders"
+      ]
+    },
+    {
+      "id": "d3d7dca17eb3a54b",
+      "title": "Commanders vs Falcons Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/washington-commanders-vs-atlanta-falcons-prediction-12-20-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-15T21:29:11+00:00",
+      "picks": [
+        {
+          "selection": "Washington Commanders -5.5",
+          "market": "Spread",
+          "context": "Commanders vs Falcons Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873127",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Commanders",
+              "Falcons"
+            ],
+            "matchup": "Atlanta Falcons at Washington Commanders",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "c5506cecaedb5c84",
+      "title": "Packers vs Dolphins Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/green-bay-packers-vs-miami-dolphins-prediction-12-20-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-15T21:25:13+00:00",
+      "picks": [
+        {
+          "selection": "Green Bay Packers -13.5",
+          "market": "Other",
+          "context": "Packers vs Dolphins Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873133",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Packers",
+              "Dolphins"
+            ],
+            "matchup": "Miami Dolphins at Green Bay Packers",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Packers",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "a3ac1d543ca5fb46",
+      "title": "Early NFL Player Props for Week 15 – Ladd McConkey, Amon-Ra St. Brown & More",
+      "url": "https://www.sportsbettingdime.com/news/nfl/early-nfl-player-props-week-15-ladd-mcconkey-amon-ra-st-brown-2026/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Brady Trettenero",
+      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "picks": [
+        {
+          "selection": "Ladd McConkey over 4.5 receptions (42.5 cents at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Ladd McConkey",
+            "team": "Chargers",
+            "athleteId": "4612826"
+          },
+          "event": {
+            "id": "401873124",
+            "startAt": "2026-12-18T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chargers",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at Los Angeles Chargers",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "George Kittle under 3.5 receptions (53 cents at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "George Kittle",
+            "team": "49ers",
+            "athleteId": "3040151"
+          },
+          "event": {
+            "id": "401873124",
+            "startAt": "2026-12-18T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chargers",
+              "49ers"
+            ],
+            "matchup": "San Francisco 49ers at Los Angeles Chargers",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
     {
       "id": "925a5876cdca1bb4",
       "title": "Polymarket NFL Playoff Odds: Biggest Movers in Week 14",
@@ -2122,7 +2295,7 @@
         {
           "selection": "Under 41 (-110 Hard Rock)",
           "market": "Totals",
-          "context": "Bears at Dolphins Best Bet: Under 41 (-110 Hard Rock)",
+          "context": "Bears at Dolphins: Betting Odds, Picks, and Predictions for Week 14",
           "method": "Explicit selection in publisher feed",
           "event": {
             "id": "401873111",
@@ -3364,43 +3537,6 @@
       "teams": []
     },
     {
-      "id": "8e10a57deb672b6e",
-      "title": "Patriots vs Vikings Prediction 12/10/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/patriots-vs-vikings-prediction-12-10-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-08T20:14:08+00:00",
-      "picks": [
-        {
-          "selection": "New England Patriots +4.5",
-          "market": "Spread",
-          "context": "Patriots vs Vikings Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873109",
-            "startAt": "2026-12-11T01:15Z",
-            "state": "post",
-            "teams": [
-              "Patriots",
-              "Vikings"
-            ],
-            "matchup": "Minnesota Vikings at New England Patriots",
-            "week": 14,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Vikings",
-        "Patriots"
-      ]
-    },
-    {
       "id": "1cd7c86c23b00f77",
       "title": "Bengals vs Chiefs Prediction 12/13/26 NFL Picks Today | Sports Chat Place",
       "url": "https://sportschatplace.com/nfl-picks/cincinnati-bengals-vs-kansas-city-chiefs-prediction-12-13-26-nfl-picks-today/",
@@ -4382,7 +4518,7 @@
         {
           "selection": "Over 43.5 (-115 FanDuel)",
           "market": "Totals",
-          "context": "Bears vs. Jaguars Best Bet: Over 43.5 (-115 FanDuel)",
+          "context": "Bears vs Jaguars: Betting Odds, Picks, and Predictions for Week 13",
           "method": "Explicit selection in publisher feed",
           "event": null
         }
@@ -4673,81 +4809,6 @@
         "Chiefs",
         "Rams"
       ]
-    },
-    {
-      "id": "8c072527db64c6f8",
-      "title": "NFL Spread vs. Moneyline: Which Bet Is Better?",
-      "url": "https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T21:59:36+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Moneyline"
-      ],
-      "teams": []
-    },
-    {
-      "id": "8d96d6e7fb4a75f9",
-      "title": "Which NFL Betting Trends Should You Trust? (Stats That Matter)",
-      "url": "https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T17:59:36+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
-      ],
-      "teams": []
-    },
-    {
-      "id": "b2b04095b61c3b56",
-      "title": "NFL Bet Types Explained: 5 Bets Every Beginner Should Know",
-      "url": "https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T13:39:06+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
-      ],
-      "teams": []
-    },
-    {
-      "id": "1502dbd850d9f145",
-      "title": "When Should You Place Your NFL Bets? Pregame vs. Live Betting",
-      "url": "https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T12:17:41+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
-      ],
-      "teams": []
-    },
-    {
-      "id": "74db5d40bb7fa79a",
-      "title": "NFL Futures Betting Guide: How to Bet NFL Futures and Find Value",
-      "url": "https://www.bettingpros.com/articles/nfl-futures-betting-guide/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-01T11:34:54+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
-      ],
-      "teams": []
     }
   ],
   "refreshMinutes": 60,
@@ -5127,8 +5188,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-15T05:07:02.615266+00:00",
-    "lastSuccessAt": "2026-12-15T05:07:02.615266+00:00"
+    "checkedAt": "2026-12-16T01:11:16.010399+00:00",
+    "lastSuccessAt": "2026-12-16T01:11:16.010399+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
