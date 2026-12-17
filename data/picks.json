@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-  "lastSuccessfulUpdate": "2026-12-16T21:43:52.107424+00:00",
+  "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+  "lastSuccessfulUpdate": "2026-12-17T02:25:01.898928+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-      "lastSuccessAt": "2026-12-16T21:43:52.107424+00:00",
-      "count": 7,
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+      "lastSuccessAt": "2026-12-17T02:25:01.898928+00:00",
+      "count": 8,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-      "lastSuccessAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+      "lastSuccessAt": "2026-12-17T02:25:01.898928+00:00",
       "count": 56,
       "message": "Feed retrieved successfully"
     },
@@ -35,7 +35,7 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
       "lastSuccessAt": "2026-12-14T07:53:48.102148+00:00",
       "count": 7,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-      "lastSuccessAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+      "lastSuccessAt": "2026-12-17T02:25:01.898928+00:00",
       "count": 11,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,90 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-      "lastSuccessAt": "2026-12-16T21:43:52.107424+00:00",
+      "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+      "lastSuccessAt": "2026-12-17T02:25:01.898928+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "a5b1e7c348572d32",
+      "title": "NFL Week 15 Upset Picks: the 3 Best Moneyline Underdog Predictions",
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-15-upset-picks-best-moneyline-underdog-predictions/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Sascha Paruk",
+      "publishedAt": "2026-12-16T23:14:24+00:00",
+      "picks": [
+        {
+          "selection": "Jaguars (+133) over Texans",
+          "market": "Totals",
+          "context": "Upset Pick #1: Jaguars (+133) over Texans",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873132",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Texans",
+              "Jaguars"
+            ],
+            "matchup": "Jacksonville Jaguars at Houston Texans",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Browns (+144) over Giants",
+          "market": "Totals",
+          "context": "Upset Pick #2: Browns (+144) over Giants",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873130",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "Browns"
+            ],
+            "matchup": "Cleveland Browns at New York Giants",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Titans (+108) over Colts",
+          "market": "Totals",
+          "context": "Upset Pick #3: Titans (+108) over Colts",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873131",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Tennessee Titans",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Totals"
+      ],
+      "teams": [
+        "Browns",
+        "Colts",
+        "Giants",
+        "Jaguars",
+        "Texans",
+        "Titans"
+      ]
+    },
     {
       "id": "58275aca2b8ca58a",
       "title": "NFL Offensive Player of the Year Odds: Can Gibbs Catch JSN?",
@@ -3827,8 +3904,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-16T21:43:52.107424+00:00",
-    "lastSuccessAt": "2026-12-16T21:43:52.107424+00:00"
+    "checkedAt": "2026-12-17T02:25:01.898928+00:00",
+    "lastSuccessAt": "2026-12-17T02:25:01.898928+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
