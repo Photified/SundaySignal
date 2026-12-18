@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-  "lastSuccessfulUpdate": "2026-12-18T18:54:16.179205+00:00",
+  "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+  "lastSuccessfulUpdate": "2026-12-18T22:47:21.234755+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,8 +10,8 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-      "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+      "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00",
       "count": 9,
       "message": "Feed retrieved successfully"
     },
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-      "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+      "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00",
       "count": 51,
       "message": "Feed retrieved successfully"
     },
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-      "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+      "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00",
       "count": 105,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-      "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+      "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00",
       "count": 11,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,90 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-      "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00",
+      "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+      "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "d67e215a77a7cf27",
+      "title": "NFL Picks Against the Spread for Week 15: Bet on these AFC North Teams",
+      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-15-2026/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Zach Reger",
+      "publishedAt": "2026-12-18T18:58:48+00:00",
+      "picks": [
+        {
+          "selection": "Browns +3 vs Giants",
+          "market": "Spread",
+          "context": "NFL ATS Pick #1: Browns +3 vs Giants",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873130",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Giants",
+              "Browns"
+            ],
+            "matchup": "Cleveland Browns at New York Giants",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Steelers -2.5 vs Ravens",
+          "market": "Spread",
+          "context": "NFL ATS Pick #2: Steelers -2.5 vs Ravens",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873128",
+            "startAt": "2026-12-20T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Pittsburgh Steelers",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cowboys +3.5 vs Rams",
+          "market": "Spread",
+          "context": "NFL ATS Pick #3: Cowboys +3.5 vs Rams",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873136",
+            "startAt": "2026-12-20T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Rams",
+              "Cowboys"
+            ],
+            "matchup": "Dallas Cowboys at Los Angeles Rams",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Browns",
+        "Cowboys",
+        "Giants",
+        "Rams",
+        "Ravens",
+        "Steelers"
+      ]
+    },
     {
       "id": "40e10bc54ad61c4d",
       "title": "NFL Player Props Line Movement: Biggest Week 15 Betting Shifts",
@@ -213,7 +290,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -253,7 +330,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -293,7 +370,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -333,7 +410,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -373,7 +450,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -413,7 +490,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -453,7 +530,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -493,7 +570,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -533,7 +610,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -573,7 +650,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -613,7 +690,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -653,7 +730,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -693,7 +770,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -733,7 +810,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -773,7 +850,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -813,7 +890,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -853,7 +930,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -893,7 +970,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -933,7 +1010,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -973,7 +1050,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1013,7 +1090,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1053,7 +1130,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1093,7 +1170,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1133,7 +1210,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1173,7 +1250,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1213,7 +1290,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1253,7 +1330,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1293,7 +1370,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1333,7 +1410,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1373,7 +1450,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1428,7 +1505,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1468,7 +1545,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1508,7 +1585,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1548,7 +1625,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1588,7 +1665,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1628,7 +1705,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1668,7 +1745,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1708,7 +1785,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1748,7 +1825,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1788,7 +1865,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1828,7 +1905,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1868,7 +1945,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1908,7 +1985,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1948,7 +2025,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1988,7 +2065,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2028,7 +2105,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2068,7 +2145,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2108,7 +2185,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2148,7 +2225,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2188,7 +2265,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2228,7 +2305,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2268,7 +2345,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2308,7 +2385,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2348,7 +2425,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2388,7 +2465,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2428,7 +2505,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2468,7 +2545,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2508,7 +2585,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2548,7 +2625,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2588,7 +2665,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2628,7 +2705,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2668,7 +2745,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2708,7 +2785,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2748,7 +2825,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2788,7 +2865,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2828,7 +2905,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2868,7 +2945,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2908,7 +2985,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2948,7 +3025,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2988,7 +3065,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3028,7 +3105,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3068,7 +3145,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3108,7 +3185,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3148,7 +3225,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3188,7 +3265,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3228,7 +3305,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3268,7 +3345,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3308,7 +3385,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3348,7 +3425,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3388,7 +3465,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3428,7 +3505,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3468,7 +3545,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3508,7 +3585,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3548,7 +3625,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3588,7 +3665,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3628,7 +3705,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3668,7 +3745,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3708,7 +3785,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3748,7 +3825,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3788,7 +3865,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3828,7 +3905,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3868,7 +3945,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3908,7 +3985,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3948,7 +4025,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3988,7 +4065,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4028,7 +4105,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4068,7 +4145,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4108,7 +4185,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4148,7 +4225,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4188,7 +4265,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4228,7 +4305,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4268,7 +4345,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4308,7 +4385,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4348,7 +4425,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4388,7 +4465,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-18T18:54:16.179205+00:00",
+      "observedAt": "2026-12-18T22:47:21.234755+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5051,21 +5128,6 @@
       "parlays": [],
       "markets": [
         "Props"
-      ],
-      "teams": []
-    },
-    {
-      "id": "925a5876cdca1bb4",
-      "title": "Polymarket NFL Playoff Odds: Biggest Movers in Week 14",
-      "url": "https://www.sportsbettingdime.com/news/nfl/polymarket-nfl-playoff-odds-biggest-movers-week-14/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Paul Lebowitz",
-      "publishedAt": "2026-12-14T19:30:42+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
       ],
       "teams": []
     },
@@ -7837,8 +7899,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-18T18:54:16.179205+00:00",
-    "lastSuccessAt": "2026-12-18T18:54:16.179205+00:00"
+    "checkedAt": "2026-12-18T22:47:21.234755+00:00",
+    "lastSuccessAt": "2026-12-18T22:47:21.234755+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
