@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-  "lastSuccessfulUpdate": "2026-12-21T02:04:49.767793+00:00",
+  "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+  "lastSuccessfulUpdate": "2026-12-21T08:54:04.543952+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,8 +10,8 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-      "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
       "count": 4,
       "message": "Feed retrieved successfully"
     },
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-      "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
       "count": 55,
       "message": "Feed retrieved successfully"
     },
@@ -35,9 +35,9 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-      "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00",
-      "count": 14,
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
+      "count": 7,
       "message": "Public expert selections retrieved"
     },
     {
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-      "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
       "count": 12,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,28 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-      "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00",
+      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "1d416d6b5abcea67",
+      "title": "Week 16 NFL AI Picks Against the Spread",
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-16-nfl-ai-picks-against-the-spread/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Sascha Paruk",
+      "publishedAt": "2026-12-21T02:36:06+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": []
+    },
     {
       "id": "64f7de971992eadb",
       "title": "Closing Odds & Last-Minute Picks for Lions vs Vikings (Sunday Night Football)",
@@ -128,7 +143,7 @@
           "event": {
             "id": "401873138",
             "startAt": "2026-12-21T01:20Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Vikings",
               "Lions"
@@ -931,7 +946,7 @@
           "event": {
             "id": "401873138",
             "startAt": "2026-12-21T01:20Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Vikings",
               "Lions"
@@ -949,7 +964,7 @@
           "event": {
             "id": "401873138",
             "startAt": "2026-12-21T01:20Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Vikings",
               "Lions"
@@ -972,7 +987,7 @@
           "event": {
             "id": "401873138",
             "startAt": "2026-12-21T01:20Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Vikings",
               "Lions"
@@ -1013,7 +1028,7 @@
               "event": {
                 "id": "401873138",
                 "startAt": "2026-12-21T01:20Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Vikings",
                   "Lions"
@@ -1030,7 +1045,7 @@
               "event": {
                 "id": "401873138",
                 "startAt": "2026-12-21T01:20Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Vikings",
                   "Lions"
@@ -1047,7 +1062,7 @@
               "event": {
                 "id": "401873138",
                 "startAt": "2026-12-21T01:20Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Vikings",
                   "Lions"
@@ -1098,21 +1113,6 @@
       "parlays": [],
       "markets": [
         "Props"
-      ],
-      "teams": []
-    },
-    {
-      "id": "26b280460c977a60",
-      "title": "NFL Weather Reports for Sunday: Forecasts to Know Before Betting on Dec 20",
-      "url": "https://www.sportsbettingdime.com/news/nfl/weather-reports-sunday-forecasts-before-betting-dec-20/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Chris Amberley",
-      "publishedAt": "2026-12-20T11:30:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Other"
       ],
       "teams": []
     },
@@ -2278,86 +2278,6 @@
       ]
     },
     {
-      "id": "13a82a58ef7e1c99",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Dave Richard",
-      "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Vikings -4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
-      "id": "09247f1c319717b3",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Jamey Eisenberg",
-      "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Vikings -4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
       "id": "0e45ed0da4eec549",
       "title": "NFL Patriots vs Chiefs expert spread pick",
       "url": "https://www.cbssports.com/nfl/picks/experts/",
@@ -2365,7 +2285,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2405,7 +2325,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2438,206 +2358,6 @@
       ]
     },
     {
-      "id": "37a16d227979de03",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Pete Prisco",
-      "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Vikings -4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
-      "id": "5d538b8f9829b891",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Jared Dubin",
-      "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Lions +4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
-      "id": "481e98bee62d116e",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Ryan Wilson",
-      "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Lions +4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
-      "id": "5565187e5148d326",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "John Breech",
-      "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Lions +4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
-      "id": "328c4f821c692e0d",
-      "title": "NFL Lions vs Vikings expert spread pick",
-      "url": "https://www.cbssports.com/nfl/picks/experts/",
-      "publisher": "CBS Sports",
-      "sourceId": "cbs",
-      "author": "Tyler Sullivan",
-      "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
-      "timestampType": "observed",
-      "picks": [
-        {
-          "selection": "Vikings -4.5",
-          "market": "Spread",
-          "context": "Lions vs Vikings",
-          "eventDate": "2026-12-20",
-          "method": "Named analyst selection on public CBS board",
-          "event": {
-            "id": "401873138",
-            "startAt": "2026-12-21T01:20Z",
-            "state": "in",
-            "teams": [
-              "Vikings",
-              "Lions"
-            ],
-            "matchup": "Detroit Lions at Minnesota Vikings",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Lions",
-        "Vikings"
-      ]
-    },
-    {
       "id": "b8df8b471b44cb0f",
       "title": "NFL Patriots vs Chiefs expert spread pick",
       "url": "https://www.cbssports.com/nfl/picks/experts/",
@@ -2645,7 +2365,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2685,7 +2405,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2725,7 +2445,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2765,7 +2485,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2805,7 +2525,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T02:04:49.767793+00:00",
+      "observedAt": "2026-12-21T08:54:04.543952+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4464,14 +4184,50 @@
   "refreshMinutes": 60,
   "games": [
     {
-      "id": "401873138",
-      "startAt": "2026-12-21T01:20Z",
-      "state": "in",
+      "id": "401873139",
+      "startAt": "2026-12-22T01:15Z",
+      "state": "pre",
       "teams": [
-        "Vikings",
-        "Lions"
+        "Chiefs",
+        "Patriots"
       ],
-      "matchup": "Detroit Lions at Minnesota Vikings",
+      "matchup": "New England Patriots at Kansas City Chiefs",
+      "week": 15,
+      "season": 2026
+    },
+    {
+      "id": "401873124",
+      "startAt": "2026-12-18T01:15Z",
+      "state": "post",
+      "teams": [
+        "Chargers",
+        "49ers"
+      ],
+      "matchup": "San Francisco 49ers at Los Angeles Chargers",
+      "week": 15,
+      "season": 2026
+    },
+    {
+      "id": "401873125",
+      "startAt": "2026-12-19T22:00Z",
+      "state": "post",
+      "teams": [
+        "Eagles",
+        "Seahawks"
+      ],
+      "matchup": "Seattle Seahawks at Philadelphia Eagles",
+      "week": 15,
+      "season": 2026
+    },
+    {
+      "id": "401873126",
+      "startAt": "2026-12-20T01:20Z",
+      "state": "post",
+      "teams": [
+        "Bills",
+        "Bears"
+      ],
+      "matchup": "Chicago Bears at Buffalo Bills",
       "week": 15,
       "season": 2026
     },
@@ -4608,50 +4364,14 @@
       "season": 2026
     },
     {
-      "id": "401873124",
-      "startAt": "2026-12-18T01:15Z",
+      "id": "401873138",
+      "startAt": "2026-12-21T01:20Z",
       "state": "post",
       "teams": [
-        "Chargers",
-        "49ers"
+        "Vikings",
+        "Lions"
       ],
-      "matchup": "San Francisco 49ers at Los Angeles Chargers",
-      "week": 15,
-      "season": 2026
-    },
-    {
-      "id": "401873125",
-      "startAt": "2026-12-19T22:00Z",
-      "state": "post",
-      "teams": [
-        "Eagles",
-        "Seahawks"
-      ],
-      "matchup": "Seattle Seahawks at Philadelphia Eagles",
-      "week": 15,
-      "season": 2026
-    },
-    {
-      "id": "401873126",
-      "startAt": "2026-12-20T01:20Z",
-      "state": "post",
-      "teams": [
-        "Bills",
-        "Bears"
-      ],
-      "matchup": "Chicago Bears at Buffalo Bills",
-      "week": 15,
-      "season": 2026
-    },
-    {
-      "id": "401873139",
-      "startAt": "2026-12-22T01:15Z",
-      "state": "pre",
-      "teams": [
-        "Chiefs",
-        "Patriots"
-      ],
-      "matchup": "New England Patriots at Kansas City Chiefs",
+      "matchup": "Detroit Lions at Minnesota Vikings",
       "week": 15,
       "season": 2026
     },
@@ -4850,8 +4570,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-21T02:04:49.767793+00:00",
-    "lastSuccessAt": "2026-12-21T02:04:49.767793+00:00"
+    "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+    "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
