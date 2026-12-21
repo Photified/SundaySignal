@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-  "lastSuccessfulUpdate": "2026-12-21T08:54:04.543952+00:00",
+  "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+  "lastSuccessfulUpdate": "2026-12-21T18:57:07.970337+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
-      "count": 4,
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+      "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00",
+      "count": 3,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
-      "count": 55,
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+      "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00",
+      "count": 52,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+      "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00",
       "count": 7,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+      "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00",
       "count": 12,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,237 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-      "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00",
+      "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+      "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "f174dca0c31aba70",
+      "title": "Patriots vs. Chiefs: NFL Monday Night Football Player Props & Predictions",
+      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-player-props-predictions-week-15-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Matt MacKay",
+      "publishedAt": "2026-12-21T17:22:53+00:00",
+      "picks": [
+        {
+          "selection": "DeMario Douglas 20+ Receiving Yards ( -150 )",
+          "market": "Props",
+          "context": "Best NFL Monday Night Football Player Prop Bets – Week 15: Patriots vs. Chiefs",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "DeMario Douglas",
+            "team": "Patriots",
+            "athleteId": "4427095"
+          },
+          "event": {
+            "id": "401873139",
+            "startAt": "2026-12-22T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chiefs",
+              "Patriots"
+            ],
+            "matchup": "New England Patriots at Kansas City Chiefs",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Rhamondre Stevenson 50+ Rushing Yards ( -118 )",
+          "market": "Props",
+          "context": "Best NFL Monday Night Football Player Prop Bets – Week 15: Patriots vs. Chiefs",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Rhamondre Stevenson",
+            "team": "Patriots",
+            "athleteId": "4569173"
+          },
+          "event": {
+            "id": "401873139",
+            "startAt": "2026-12-22T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chiefs",
+              "Patriots"
+            ],
+            "matchup": "New England Patriots at Kansas City Chiefs",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Chiefs",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "c86c25e63dae9e55",
+      "title": "Patriots vs. Chiefs: NFL Monday Night Football Anytime & First TD Scorers",
+      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Fanelli",
+      "publishedAt": "2026-12-21T12:15:13+00:00",
+      "picks": [
+        {
+          "selection": "New England Patriots First TD Scorer: Eli Raridon (+1200)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Eli Raridon",
+            "team": "Patriots",
+            "athleteId": "4831959"
+          },
+          "event": {
+            "id": "401873139",
+            "startAt": "2026-12-22T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chiefs",
+              "Patriots"
+            ],
+            "matchup": "New England Patriots at Kansas City Chiefs",
+            "week": 15,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Kansas City Chiefs First TD Scorer: Kenneth Walker III (+190)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Kenneth Walker III",
+            "team": "Chiefs",
+            "athleteId": "4567048"
+          },
+          "event": {
+            "id": "401873139",
+            "startAt": "2026-12-22T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Chiefs",
+              "Patriots"
+            ],
+            "matchup": "New England Patriots at Kansas City Chiefs",
+            "week": 15,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Chiefs",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "5e84b2449700f40a",
+      "title": "Patriots vs. Chiefs: NFL Monday Night Football Same Game Parlay",
+      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-same-game-parlay-week-15-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Dan Servodidio",
+      "publishedAt": "2026-12-21T12:15:06+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 500,
+          "legs": [
+            {
+              "selection": "Josh Downs 40+ Receiving Yards (-120)",
+              "market": "Props",
+              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
+              "event": {
+                "id": "401873139",
+                "startAt": "2026-12-22T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Chiefs",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Kansas City Chiefs",
+                "week": 15,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Hunter Henry 30+ Receiving Yards (+111)",
+              "market": "Props",
+              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
+              "event": {
+                "id": "401873139",
+                "startAt": "2026-12-22T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Chiefs",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Kansas City Chiefs",
+                "week": 15,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Rhamondre Stevenson Over 2.5 Receptions (-169)",
+              "market": "Props",
+              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
+              "event": {
+                "id": "401873139",
+                "startAt": "2026-12-22T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Chiefs",
+                  "Patriots"
+                ],
+                "matchup": "New England Patriots at Kansas City Chiefs",
+                "week": 15,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Chiefs",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "984abfff0526f759",
+      "title": "Best NFL Player Props: Monday Night Football (Patriots vs. Chiefs)",
+      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-patriots-vs-chiefs-week-15-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "BettingPros Staff",
+      "publishedAt": "2026-12-21T10:15:03+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Chiefs",
+        "Patriots"
+      ]
+    },
     {
       "id": "1d416d6b5abcea67",
       "title": "Week 16 NFL AI Picks Against the Spread",
@@ -1100,21 +1324,6 @@
         "Lions",
         "Vikings"
       ]
-    },
-    {
-      "id": "cff4a69224a12f9f",
-      "title": "NFL Week 15 Player Props Picks: Best Bets For Every Team",
-      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-15-player-props-picks-best-bets-every-team/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Juan Pablo Aravena",
-      "publishedAt": "2026-12-20T12:15:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
     },
     {
       "id": "d71f5e4b672a9b3d",
@@ -2285,7 +2494,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2325,7 +2534,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-17T21:13:19.984723+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2365,7 +2574,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2405,7 +2614,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2445,7 +2654,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2485,7 +2694,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2525,7 +2734,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-17T16:34:19.537004+00:00",
-      "observedAt": "2026-12-21T08:54:04.543952+00:00",
+      "observedAt": "2026-12-21T18:57:07.970337+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3714,172 +3923,6 @@
       ]
     },
     {
-      "id": "028f958a91dfb84b",
-      "title": "Best NFL Player Props & Picks: Texans vs. Commanders (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-texans-vs-commanders-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:23:01+00:00",
-      "picks": [
-        {
-          "selection": "Over 44.5 (-106)",
-          "market": "Totals",
-          "context": "Texans vs. Commanders Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Commanders",
-        "Texans"
-      ]
-    },
-    {
-      "id": "950f777882bce83a",
-      "title": "Best NFL Player Props & Picks: Colts vs. Eagles (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-colts-vs-eagles-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:23:00+00:00",
-      "picks": [
-        {
-          "selection": "Over 41.5 (-104)",
-          "market": "Totals",
-          "context": "Colts vs. Eagles Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Colts",
-        "Eagles"
-      ]
-    },
-    {
-      "id": "0663e3ad0274e86e",
-      "title": "Best NFL Player Props & Picks: Broncos vs. Jets (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-broncos-vs-jets-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:22:58+00:00",
-      "picks": [
-        {
-          "selection": "Broncos -2.5 (-108)",
-          "market": "Spread",
-          "context": "Broncos vs. Jets Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Broncos",
-        "Jets"
-      ]
-    },
-    {
-      "id": "b67fde2f3ea0c6fe",
-      "title": "Best NFL Player Props & Picks: Bears vs. Dolphins (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-bears-vs-dolphins-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:22:56+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Bears",
-        "Dolphins"
-      ]
-    },
-    {
-      "id": "82523ce83cbad109",
-      "title": "Best NFL Player Props & Picks: Titans vs. Lions (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-titans-vs-lions-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:22:54+00:00",
-      "picks": [
-        {
-          "selection": "Over 53.5 and Titans +9.5",
-          "market": "Totals",
-          "context": "Titans vs. Lions Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Lions",
-        "Titans"
-      ]
-    },
-    {
-      "id": "2e61b605e6c72841",
-      "title": "Best NFL Player Props & Picks: Falcons vs. Browns (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-falcons-vs-browns-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:22:53+00:00",
-      "picks": [
-        {
-          "selection": "Falcons +3",
-          "market": "Spread",
-          "context": "Falcons vs. Browns Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Browns",
-        "Falcons"
-      ]
-    },
-    {
-      "id": "cfaa3bd4c74fcf0c",
-      "title": "Best NFL Player Props & Picks: Chiefs vs. Bengals (Week 14)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-chiefs-vs-bengals-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-13T08:22:51+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Bengals",
-        "Chiefs"
-      ]
-    },
-    {
       "id": "879fa3d4e43e5db1",
       "title": "NFL Picks and Props for Week 14 Sunday Slate",
       "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-14-sunday-slate-151354",
@@ -4570,8 +4613,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-21T08:54:04.543952+00:00",
-    "lastSuccessAt": "2026-12-21T08:54:04.543952+00:00"
+    "checkedAt": "2026-12-21T18:57:07.970337+00:00",
+    "lastSuccessAt": "2026-12-21T18:57:07.970337+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
