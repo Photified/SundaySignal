@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-  "lastSuccessfulUpdate": "2026-12-22T16:45:31.434236+00:00",
+  "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+  "lastSuccessfulUpdate": "2026-12-22T21:57:25.938028+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-      "lastSuccessAt": "2026-12-22T16:45:31.434236+00:00",
-      "count": 4,
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "count": 5,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-      "lastSuccessAt": "2026-12-22T16:45:31.434236+00:00",
-      "count": 45,
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "count": 44,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,7 +35,7 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
       "lastSuccessAt": "2026-12-22T01:25:04.609407+00:00",
       "count": 7,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-      "lastSuccessAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
       "count": 12,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,59 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-      "lastSuccessAt": "2026-12-22T16:45:31.434236+00:00",
+      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "c11ee5e5106eaaff",
+      "title": "Early NFL Player Props for Week 16: Bo Nix, Tetairoa McMillan & More",
+      "url": "https://www.sportsbettingdime.com/news/nfl/early-nfl-player-props-week-16-bo-nix-tetairoa-mcmillan-2026/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Brady Trettenero",
+      "publishedAt": "2026-12-22T14:00:00+00:00",
+      "picks": [
+        {
+          "selection": "Bo Nix over 237.5 passing yards (53.5 cents at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "event": null
+        },
+        {
+          "selection": "Tetairoa McMillan over 67.5 receiving yards (51 cents at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Tetairoa McMillan",
+            "team": "Panthers",
+            "athleteId": "4685472"
+          },
+          "event": {
+            "id": "401873144",
+            "startAt": "2026-12-27T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Steelers",
+              "Panthers"
+            ],
+            "matchup": "Carolina Panthers at Pittsburgh Steelers",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
     {
       "id": "2c432241cc0efa6c",
       "title": "NFL Picks – Moneyline Predictions for All Week 16 Games from Model That’s +13.87 Units",
@@ -3714,49 +3760,6 @@
       "teams": []
     },
     {
-      "id": "d68eb4740baeaa0a",
-      "title": "NFL Sunday Night Football Anytime & First TD Scorers: Bills vs. Packers",
-      "url": "https://www.bettingpros.com/articles/nfl-sunday-night-football-anytime-first-td-scorers-bills-vs-packers-week-14-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Mike Fanelli",
-      "publishedAt": "2026-12-13T12:09:18+00:00",
-      "picks": [
-        {
-          "selection": "Buffalo Bills First TD Scorer: Josh Allen ( +240 )",
-          "market": "Props",
-          "context": "NFL Sunday Night Football Anytime & First TD Scorers: Bills vs. Packers",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Josh Allen",
-            "team": "Bills",
-            "athleteId": "3918298"
-          },
-          "event": null
-        },
-        {
-          "selection": "Green Bay Packers First TD Scorer: Josh Jacobs ( +230 )",
-          "market": "Props",
-          "context": "NFL Sunday Night Football Anytime & First TD Scorers: Bills vs. Packers",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Josh Jacobs",
-            "team": "Packers",
-            "athleteId": "4047365"
-          },
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Bills",
-        "Packers"
-      ]
-    },
-    {
       "id": "879fa3d4e43e5db1",
       "title": "NFL Picks and Props for Week 14 Sunday Slate",
       "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-14-sunday-slate-151354",
@@ -4447,8 +4450,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-22T16:45:31.434236+00:00",
-    "lastSuccessAt": "2026-12-22T16:45:31.434236+00:00"
+    "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+    "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
