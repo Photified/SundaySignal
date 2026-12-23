@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-  "lastSuccessfulUpdate": "2026-12-22T21:57:25.938028+00:00",
+  "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+  "lastSuccessfulUpdate": "2026-12-23T02:20:13.983889+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,8 +10,8 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+      "lastSuccessAt": "2026-12-23T02:20:13.983889+00:00",
       "count": 5,
       "message": "Feed retrieved successfully"
     },
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+      "lastSuccessAt": "2026-12-23T02:20:13.983889+00:00",
       "count": 44,
       "message": "Feed retrieved successfully"
     },
@@ -35,7 +35,7 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
       "lastSuccessAt": "2026-12-22T01:25:04.609407+00:00",
       "count": 7,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+      "lastSuccessAt": "2026-12-23T02:20:13.983889+00:00",
       "count": 12,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
       "lastSuccessAt": "2026-11-25T02:28:38.979486+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,124 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-      "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00",
+      "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+      "lastSuccessAt": "2026-12-23T02:20:13.983889+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "aa435feb23d06d89",
+      "title": "Las Vegas Raiders vs Tennessee Titans Prediction 12/27/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/las-vegas-raiders-vs-tennessee-titans-prediction-12-27-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-23T00:51:15+00:00",
+      "picks": [
+        {
+          "selection": "Las Vegas Raiders -2.5",
+          "market": "Spread",
+          "context": "Tennessee Titans @ Las Vegas Raiders Betting Trends: Week 16",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873152",
+            "startAt": "2026-12-27T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Raiders",
+              "Titans"
+            ],
+            "matchup": "Tennessee Titans at Las Vegas Raiders",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Raiders",
+        "Titans"
+      ]
+    },
+    {
+      "id": "203addb4792bd1cc",
+      "title": "New Orleans Saints vs Arizona Cardinals Prediction 12/27/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/new-orleans-saints-vs-arizona-cardinals-prediction-12-27-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-23T00:48:25+00:00",
+      "picks": [
+        {
+          "selection": "New Orleans Saints -6",
+          "market": "Spread",
+          "context": "Arizona Cardinals @ New Orleans Saints Betting Trends: Week 16",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873148",
+            "startAt": "2026-12-27T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Saints",
+              "Cardinals"
+            ],
+            "matchup": "Arizona Cardinals at New Orleans Saints",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Saints"
+      ]
+    },
+    {
+      "id": "24fe540e35d8dcdf",
+      "title": "Atlanta Falcons vs Tampa Bay Buccaneers Prediction 12/27/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/atlanta-falcons-vs-tampa-bay-buccaneers-prediction-12-27-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-23T00:41:11+00:00",
+      "picks": [
+        {
+          "selection": "Tampa Bay Buccaneers -3",
+          "market": "Spread",
+          "context": "Tampa Bay Buccaneers @ Atlanta Falcons Betting Trends: Week 16",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873146",
+            "startAt": "2026-12-27T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Buccaneers"
+            ],
+            "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Buccaneers"
+      ]
+    },
     {
       "id": "c11ee5e5106eaaff",
       "title": "Early NFL Player Props for Week 16: Bo Nix, Tetairoa McMillan & More",
@@ -1770,43 +1881,6 @@
       "teams": []
     },
     {
-      "id": "f59a337aab5c0eb2",
-      "title": "Steelers vs Ravens Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/steelers-vs-ravens-prediction-12-20-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-19T22:24:39+00:00",
-      "picks": [
-        {
-          "selection": "Baltimore Ravens +2.5",
-          "market": "Spread",
-          "context": "Steelers vs Ravens Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873128",
-            "startAt": "2026-12-20T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Ravens"
-            ],
-            "matchup": "Baltimore Ravens at Pittsburgh Steelers",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Ravens",
-        "Steelers"
-      ]
-    },
-    {
       "id": "c3fe78f109c0dbec",
       "title": "Cardinals vs Jets Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
       "url": "https://sportschatplace.com/nfl-picks/cardinals-vs-jets-prediction-12-20-26-nfl-picks-today/",
@@ -1878,43 +1952,6 @@
       "teams": [
         "Cowboys",
         "Rams"
-      ]
-    },
-    {
-      "id": "a72dd56159a1deab",
-      "title": "Houston Texans vs Jacksonville Jaguars Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/houston-texans-vs-jacksonville-jaguars-prediction-12-20-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Chris Ruffolo",
-      "publishedAt": "2026-12-19T12:50:40+00:00",
-      "picks": [
-        {
-          "selection": "Houston Texans -3.5",
-          "market": "Spread",
-          "context": "Houston Texans vs Jacksonville Jaguars Prediction 12/20/26 NFL Picks Today | Sports Chat Place",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873132",
-            "startAt": "2026-12-20T18:00Z",
-            "state": "post",
-            "teams": [
-              "Texans",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Houston Texans",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Texans",
-        "Jaguars"
       ]
     },
     {
@@ -2508,43 +2545,6 @@
       "teams": [
         "Browns",
         "Giants"
-      ]
-    },
-    {
-      "id": "3e3b82facd1a3f65",
-      "title": "Eagles vs Seahawks Prediction 12/19/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/eagles-vs-seahawks-prediction-12-19-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-19T00:31:23+00:00",
-      "picks": [
-        {
-          "selection": "Philadelphia Eagles +11.5",
-          "market": "Other",
-          "context": "Eagles vs Seahawks Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873125",
-            "startAt": "2026-12-19T22:00Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Seahawks"
-            ],
-            "matchup": "Seattle Seahawks at Philadelphia Eagles",
-            "week": 15,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Other"
-      ],
-      "teams": [
-        "Eagles",
-        "Seahawks"
       ]
     },
     {
@@ -4450,8 +4450,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-22T21:57:25.938028+00:00",
-    "lastSuccessAt": "2026-12-22T21:57:25.938028+00:00"
+    "checkedAt": "2026-12-23T02:20:13.983889+00:00",
+    "lastSuccessAt": "2026-12-23T02:20:13.983889+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -4564,13 +4564,6 @@
         "name": "Trey McBride",
         "team": "Cardinals",
         "athleteId": "4361307"
-      }
-    ],
-    "teaganquitoriano": [
-      {
-        "name": "Teagan Quitoriano",
-        "team": "Cardinals",
-        "athleteId": "4374045"
       }
     ],
     "isaacseumalo": [
@@ -4923,6 +4916,13 @@
         "athleteId": "5084514"
       }
     ],
+    "teaganquitoriano": [
+      {
+        "name": "Teagan Quitoriano",
+        "team": "Cardinals",
+        "athleteId": "4374045"
+      }
+    ],
     "tipreiman": [
       {
         "name": "Tip Reiman",
@@ -4984,6 +4984,13 @@
         "name": "Kingsley Eguakun",
         "team": "Cardinals",
         "athleteId": "4567410"
+      }
+    ],
+    "camhorsley": [
+      {
+        "name": "Cam Horsley",
+        "team": "Cardinals",
+        "athleteId": "4431147"
       }
     ],
     "demontreyjacobs": [
@@ -5581,13 +5588,6 @@
         "athleteId": "4431448"
       }
     ],
-    "zacchpickens": [
-      {
-        "name": "Zacch Pickens",
-        "team": "Falcons",
-        "athleteId": "4426332"
-      }
-    ],
     "terellsmith": [
       {
         "name": "Terell Smith",
@@ -6015,13 +6015,6 @@
         "athleteId": "3915184"
       }
     ],
-    "rileypatterson": [
-      {
-        "name": "Riley Patterson",
-        "team": "Ravens",
-        "athleteId": "4243371"
-      }
-    ],
     "treyhendrickson": [
       {
         "name": "Trey Hendrickson",
@@ -6106,6 +6099,13 @@
         "athleteId": "4432661"
       }
     ],
+    "camgill": [
+      {
+        "name": "Cam Gill",
+        "team": "Ravens",
+        "athleteId": "4034496"
+      }
+    ],
     "carljones": [
       {
         "name": "Carl Jones",
@@ -6120,11 +6120,25 @@
         "athleteId": "4040622"
       }
     ],
+    "gagelarvadain": [
+      {
+        "name": "Gage Larvadain",
+        "team": "Ravens",
+        "athleteId": "4877203"
+      }
+    ],
     "harrisonmevis": [
       {
         "name": "Harrison Mevis",
         "team": "Ravens",
         "athleteId": "4574716"
+      }
+    ],
+    "jeremiahmoon": [
+      {
+        "name": "Jeremiah Moon",
+        "team": "Ravens",
+        "athleteId": "4034959"
       }
     ],
     "amanioruwariye": [
@@ -6988,13 +7002,6 @@
         "athleteId": "4362487"
       }
     ],
-    "jeremiahmoon": [
-      {
-        "name": "Jeremiah Moon",
-        "team": "Panthers",
-        "athleteId": "4034959"
-      }
-    ],
     "bobbyokereke": [
       {
         "name": "Bobby Okereke",
@@ -7219,11 +7226,18 @@
         "athleteId": "5279357"
       }
     ],
-    "cjravenell": [
+    "parkerpetersen": [
       {
-        "name": "C.J. Ravenell",
+        "name": "Parker Petersen",
         "team": "Panthers",
-        "athleteId": "4700676"
+        "athleteId": "4875848"
+      }
+    ],
+    "parkerpeterson": [
+      {
+        "name": "Parker Peterson",
+        "team": "Panthers",
+        "athleteId": "5091835"
       }
     ],
     "albertreeseiv": [
@@ -7397,6 +7411,13 @@
         "name": "Sam Roush",
         "team": "Bears",
         "athleteId": "4685504"
+      }
+    ],
+    "zavierscott": [
+      {
+        "name": "Zavier Scott",
+        "team": "Bears",
+        "athleteId": "4257364"
       }
     ],
     "dandreswift": [
@@ -7735,13 +7756,6 @@
         "athleteId": "4242659"
       }
     ],
-    "zavierscott": [
-      {
-        "name": "Zavier Scott",
-        "team": "Bears",
-        "athleteId": "4257364"
-      }
-    ],
     "nephisewell": [
       {
         "name": "Nephi Sewell",
@@ -7866,6 +7880,13 @@
         "name": "JP Richardson",
         "team": "Bears",
         "athleteId": "4685183"
+      }
+    ],
+    "jacobrizy": [
+      {
+        "name": "Jacob Rizy",
+        "team": "Bears",
+        "athleteId": "4695758"
       }
     ],
     "keidronsmith": [
@@ -8853,13 +8874,6 @@
         "athleteId": "4035817"
       }
     ],
-    "ulyssesbentleyiv": [
-      {
-        "name": "Ulysses Bentley IV",
-        "team": "Browns",
-        "athleteId": "4426689"
-      }
-    ],
     "michaelcoatsjr": [
       {
         "name": "Michael Coats Jr.",
@@ -8895,6 +8909,13 @@
         "athleteId": "4372071"
       }
     ],
+    "isaiahjohnson": [
+      {
+        "name": "Isaiah Johnson",
+        "team": "Browns",
+        "athleteId": "4367699"
+      }
+    ],
     "ktleveston": [
       {
         "name": "KT Leveston",
@@ -8914,6 +8935,13 @@
         "name": "Germaine Pratt",
         "team": "Browns",
         "athleteId": "3116724"
+      }
+    ],
+    "jayviarsuggs": [
+      {
+        "name": "Jay'viar Suggs",
+        "team": "Browns",
+        "athleteId": "5213029"
       }
     ],
     "khordaesydnor": [
@@ -9264,6 +9292,13 @@
         "name": "DeMarvion Overshown",
         "team": "Cowboys",
         "athleteId": "4362088"
+      }
+    ],
+    "zacchpickens": [
+      {
+        "name": "Zacch Pickens",
+        "team": "Cowboys",
+        "athleteId": "4426332"
       }
     ],
     "joeyporterjr": [
@@ -9959,6 +9994,13 @@
         "athleteId": "4034704"
       }
     ],
+    "jackdingle": [
+      {
+        "name": "Jack Dingle",
+        "team": "Broncos",
+        "athleteId": "4683128"
+      }
+    ],
     "jahfariharvey": [
       {
         "name": "Jahfari Harvey",
@@ -10608,6 +10650,13 @@
         "name": "Jeffrey M'ba",
         "team": "Lions",
         "athleteId": "5081056"
+      }
+    ],
+    "sethmclaughlin": [
+      {
+        "name": "Seth McLaughlin",
+        "team": "Lions",
+        "athleteId": "4429187"
       }
     ],
     "jacksonmeeks": [
@@ -11457,6 +11506,13 @@
         "athleteId": "16734"
       }
     ],
+    "jadencrumedy": [
+      {
+        "name": "Jaden Crumedy",
+        "team": "Texans",
+        "athleteId": "4362910"
+      }
+    ],
     "brycehall": [
       {
         "name": "Bryce Hall",
@@ -12038,13 +12094,6 @@
         "athleteId": "4374171"
       }
     ],
-    "cjallen": [
-      {
-        "name": "CJ Allen",
-        "team": "Colts",
-        "athleteId": "4870598"
-      }
-    ],
     "bryceboettcher": [
       {
         "name": "Bryce Boettcher",
@@ -12122,6 +12171,13 @@
         "athleteId": "4426473"
       }
     ],
+    "zionlogue": [
+      {
+        "name": "Zion Logue",
+        "team": "Colts",
+        "athleteId": "4427826"
+      }
+    ],
     "jonathanowens": [
       {
         "name": "Jonathan Owens",
@@ -12129,18 +12185,18 @@
         "athleteId": "4331768"
       }
     ],
+    "cjravenell": [
+      {
+        "name": "C.J. Ravenell",
+        "team": "Colts",
+        "athleteId": "4700676"
+      }
+    ],
     "timsmith": [
       {
         "name": "Tim Smith",
         "team": "Colts",
         "athleteId": "4692033"
-      }
-    ],
-    "groverstewart": [
-      {
-        "name": "Grover Stewart",
-        "team": "Colts",
-        "athleteId": "4058825"
       }
     ],
     "camtaylorbritt": [
@@ -12227,6 +12283,13 @@
         "athleteId": "2998565"
       }
     ],
+    "cjallen": [
+      {
+        "name": "CJ Allen",
+        "team": "Colts",
+        "athleteId": "4870598"
+      }
+    ],
     "jayloncarlies": [
       {
         "name": "Jaylon Carlies",
@@ -12276,6 +12339,13 @@
         "athleteId": "4360078"
       }
     ],
+    "groverstewart": [
+      {
+        "name": "Grover Stewart",
+        "team": "Colts",
+        "athleteId": "4058825"
+      }
+    ],
     "carsontowt": [
       {
         "name": "Carson Towt",
@@ -12309,13 +12379,6 @@
         "name": "Davon Booth",
         "team": "Colts",
         "athleteId": "5153650"
-      }
-    ],
-    "ericgray": [
-      {
-        "name": "Eric Gray",
-        "team": "Colts",
-        "athleteId": "4570561"
       }
     ],
     "mecolehardmanjr": [
@@ -12393,6 +12456,13 @@
         "name": "Samori Toure",
         "team": "Colts",
         "athleteId": "4027873"
+      }
+    ],
+    "jaytufele": [
+      {
+        "name": "Jay Tufele",
+        "team": "Colts",
+        "athleteId": "4259647"
       }
     ],
     "nickwestbrookikhine": [
@@ -12561,13 +12631,6 @@
         "name": "Bhayshul Tuten",
         "team": "Jaguars",
         "athleteId": "4882093"
-      }
-    ],
-    "colevanlanen": [
-      {
-        "name": "Cole Van Lanen",
-        "team": "Jaguars",
-        "athleteId": "4035791"
       }
     ],
     "parkerwashington": [
@@ -12897,6 +12960,13 @@
         "athleteId": "3129307"
       }
     ],
+    "colevanlanen": [
+      {
+        "name": "Cole Van Lanen",
+        "team": "Jaguars",
+        "athleteId": "4035791"
+      }
+    ],
     "brendenbates": [
       {
         "name": "Brenden Bates",
@@ -12986,6 +13056,13 @@
         "name": "Austin Trammell",
         "team": "Jaguars",
         "athleteId": "4244856"
+      }
+    ],
+    "olisaemekaudoh": [
+      {
+        "name": "Olisaemeka Udoh",
+        "team": "Jaguars",
+        "athleteId": "3120502"
       }
     ],
     "michaelwortham": [
@@ -13530,13 +13607,6 @@
         "name": "Emmanuel Ogbah",
         "team": "Chiefs",
         "athleteId": "2977740"
-      }
-    ],
-    "jackpyburn": [
-      {
-        "name": "Jack Pyburn",
-        "team": "Chiefs",
-        "athleteId": "4837252"
       }
     ],
     "cameronross": [
@@ -15488,13 +15558,6 @@
         "athleteId": "4682745"
       }
     ],
-    "liamanderson": [
-      {
-        "name": "Liam Anderson",
-        "team": "Dolphins",
-        "athleteId": "4368056"
-      }
-    ],
     "zayneanderson": [
       {
         "name": "Zayne Anderson",
@@ -15829,13 +15892,6 @@
         "name": "AJ Henning",
         "team": "Dolphins",
         "athleteId": "4429053"
-      }
-    ],
-    "jamonjohnson": [
-      {
-        "name": "Jamon Johnson",
-        "team": "Dolphins",
-        "athleteId": "4569680"
       }
     ],
     "willsheppard": [
@@ -16426,11 +16482,11 @@
         "athleteId": "4431584"
       }
     ],
-    "daytonwade": [
+    "dariusslayton": [
       {
-        "name": "Dayton Wade",
+        "name": "Darius Slayton",
         "team": "Vikings",
-        "athleteId": "4428763"
+        "athleteId": "3916945"
       }
     ],
     "benbrown": [
@@ -17035,6 +17091,13 @@
         "athleteId": "4606711"
       }
     ],
+    "alanherron": [
+      {
+        "name": "Alan Herron",
+        "team": "Saints",
+        "athleteId": "5164879"
+      }
+    ],
     "juwanjohnson": [
       {
         "name": "Juwan Johnson",
@@ -17455,11 +17518,11 @@
         "athleteId": "4429073"
       }
     ],
-    "alanherron": [
+    "jalenhunt": [
       {
-        "name": "Alan Herron",
+        "name": "Jalen Hunt",
         "team": "Saints",
-        "athleteId": "5164879"
+        "athleteId": "4577189"
       }
     ],
     "jalenmorenocropper": [
@@ -17502,13 +17565,6 @@
         "name": "Jackson Sirmon",
         "team": "Saints",
         "athleteId": "4361101"
-      }
-    ],
-    "jayviarsuggs": [
-      {
-        "name": "Jay'viar Suggs",
-        "team": "Saints",
-        "athleteId": "5213029"
       }
     ],
     "evansvoboda": [
@@ -18041,13 +18097,6 @@
         "name": "Roy Robertson-Harris",
         "team": "Giants",
         "athleteId": "2574891"
-      }
-    ],
-    "tavierrethomas": [
-      {
-        "name": "Tavierre Thomas",
-        "team": "Giants",
-        "athleteId": "4334405"
       }
     ],
     "jarvisbrownleejr": [
@@ -19751,13 +19800,6 @@
         "athleteId": "4373830"
       }
     ],
-    "martemapu": [
-      {
-        "name": "Marte Mapu",
-        "team": "Steelers",
-        "athleteId": "4248899"
-      }
-    ],
     "lakemcree": [
       {
         "name": "Lake McRee",
@@ -20386,13 +20428,6 @@
         "name": "Jack Jones",
         "team": "49ers",
         "athleteId": "4035686"
-      }
-    ],
-    "sinceremccormick": [
-      {
-        "name": "Sincere McCormick",
-        "team": "49ers",
-        "athleteId": "4430104"
       }
     ],
     "drakenugent": [
@@ -21284,6 +21319,13 @@
         "athleteId": "4912847"
       }
     ],
+    "jackpyburn": [
+      {
+        "name": "Jack Pyburn",
+        "team": "Buccaneers",
+        "athleteId": "4837252"
+      }
+    ],
     "elijahroberts": [
       {
         "name": "Elijah Roberts",
@@ -21949,11 +21991,11 @@
         "athleteId": "4431613"
       }
     ],
-    "derrickcanteen": [
+    "garrettdellinger": [
       {
-        "name": "Derrick Canteen",
+        "name": "Garrett Dellinger",
         "team": "Titans",
-        "athleteId": "4429366"
+        "athleteId": "4431252"
       }
     ],
     "camerondorner": [
@@ -21968,6 +22010,13 @@
         "name": "Mario Goodrich III",
         "team": "Titans",
         "athleteId": "4360318"
+      }
+    ],
+    "erickhallettii": [
+      {
+        "name": "Erick Hallett II",
+        "team": "Titans",
+        "athleteId": "4373320"
       }
     ],
     "jalynholmes": [
@@ -22031,13 +22080,6 @@
         "name": "Jakob Robinson",
         "team": "Titans",
         "athleteId": "4612272"
-      }
-    ],
-    "chrissmith": [
-      {
-        "name": "Chris Smith",
-        "team": "Titans",
-        "athleteId": "4367835"
       }
     ],
     "lakitasi": [
@@ -22439,6 +22481,13 @@
         "athleteId": "17378"
       }
     ],
+    "rileypatterson": [
+      {
+        "name": "Riley Patterson",
+        "team": "Commanders",
+        "athleteId": "4243371"
+      }
+    ],
     "tressway": [
       {
         "name": "Tress Way",
@@ -22607,6 +22656,13 @@
         "athleteId": "3123303"
       }
     ],
+    "malikspencer": [
+      {
+        "name": "Malik Spencer",
+        "team": "Commanders",
+        "athleteId": "4782664"
+      }
+    ],
     "ambrythomas": [
       {
         "name": "Ambry Thomas",
@@ -22622,6 +22678,6 @@
       }
     ]
   },
-  "rostersCheckedAt": "2026-12-22T01:25:04.609407+00:00",
+  "rostersCheckedAt": "2026-12-23T02:20:13.983889+00:00",
   "rosterStatus": "ok"
 }
