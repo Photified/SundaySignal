@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-  "lastSuccessfulUpdate": "2026-12-26T09:58:11.354413+00:00",
+  "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+  "lastSuccessfulUpdate": "2026-12-26T16:24:37.847231+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
-      "count": 6,
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
+      "count": 5,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
-      "count": 53,
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
+      "count": 60,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
       "count": 84,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
       "count": 11,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,8 +90,8 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
       "count": 1,
       "message": "Public expert selections retrieved"
     },
@@ -104,13 +104,498 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-      "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00",
+      "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+      "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "5af9dbb5f07e25f7",
+      "title": "NFL Betting Primer, Picks & Predictions: Week 16 (Saturday)",
+      "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-16-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Andrew Erickson",
+      "publishedAt": "2026-12-26T12:29:12+00:00",
+      "picks": [
+        {
+          "selection": "Why bet Anthony Richardson over 46.5 rushing yards against the Bengals?",
+          "market": "Props",
+          "context": "Washington Commanders at Minnesota Vikings",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873147",
+            "startAt": "2026-12-27T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Minnesota Vikings",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Why bet Chig Okonkwo under 3.5 receptions against the Vikings?",
+          "market": "Props",
+          "context": "Washington Commanders at Minnesota Vikings",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Chig Okonkwo",
+            "team": "Commanders",
+            "athleteId": "4360635"
+          },
+          "event": {
+            "id": "401873147",
+            "startAt": "2026-12-27T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Minnesota Vikings",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Bengals",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "e828f26630d94f2f",
+      "title": "NFL Week 16 Player Props & Picks: Saturday (12/26)",
+      "url": "https://www.bettingpros.com/articles/nfl-week-16-player-props-picks-saturday-12-26-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Dan Servodidio",
+      "publishedAt": "2026-12-26T12:29:10+00:00",
+      "picks": [
+        {
+          "selection": "Anthony Richardson 50+ Rushing Yards (-110)",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "event": null
+        },
+        {
+          "selection": "Tyler Warren 40+ Receiving Yards (-133)",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Tyler Warren",
+            "team": "Colts",
+            "athleteId": "4431459"
+          },
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "T.J. Hockenson Over 47.5 Receiving Yards (-115)",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "T.J. Hockenson",
+            "team": "Vikings",
+            "athleteId": "4036133"
+          },
+          "event": {
+            "id": "401873147",
+            "startAt": "2026-12-27T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Minnesota Vikings",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
+    },
+    {
+      "id": "3fda435a586890a9",
+      "title": "Commanders vs. Vikings: NFL Week 16 Player Props & Picks (Saturday)",
+      "url": "https://www.bettingpros.com/articles/commanders-vs-vikings-nfl-week-16-player-props-picks-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mick Ciallela",
+      "publishedAt": "2026-12-26T12:29:07+00:00",
+      "picks": [
+        {
+          "selection": "Stefon Diggs Over 4.5 Receptions (+142 at FanDuel)",
+          "market": "Props",
+          "context": "NFL Saturday Night Player Props: Commanders vs. Vikings",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Stefon Diggs",
+            "team": "Commanders",
+            "athleteId": "2976212"
+          },
+          "event": {
+            "id": "401873147",
+            "startAt": "2026-12-27T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Minnesota Vikings",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Jayden Daniels Over 29.5 Pass Attempts (-108 at FanDuel)",
+          "market": "Props",
+          "context": "NFL Saturday Night Player Props: Commanders vs. Vikings",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Jayden Daniels",
+            "team": "Commanders",
+            "athleteId": "4426348"
+          },
+          "event": {
+            "id": "401873147",
+            "startAt": "2026-12-27T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Vikings",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Minnesota Vikings",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Commanders",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "3fc8ad45757c01ff",
+      "title": "Commanders vs. Vikings: NFL Week 16 Same Game Parlays (Saturday)",
+      "url": "https://www.bettingpros.com/articles/commanders-vs-vikings-nfl-week-16-same-game-parlays-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Josh Shepardson",
+      "publishedAt": "2026-12-26T12:29:04+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 445,
+          "legs": [
+            {
+              "selection": "Stefon Diggs Over 41.5 Receiving Yards (-114)",
+              "market": "Props",
+              "context": "Washington Commanders at Minnesota Vikings",
+              "event": {
+                "id": "401873147",
+                "startAt": "2026-12-27T01:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Minnesota Vikings",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Antonio Williams 40+ Receiving Yards (-137)",
+              "market": "Props",
+              "context": "Washington Commanders at Minnesota Vikings",
+              "event": {
+                "id": "401873147",
+                "startAt": "2026-12-27T01:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Minnesota Vikings",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Chigoziem Okonkwo Under 29.5 Receiving Yards (-110)",
+              "market": "Props",
+              "context": "Washington Commanders at Minnesota Vikings",
+              "event": {
+                "id": "401873147",
+                "startAt": "2026-12-27T01:00Z",
+                "state": "pre",
+                "teams": [
+                  "Vikings",
+                  "Commanders"
+                ],
+                "matchup": "Washington Commanders at Minnesota Vikings",
+                "week": 16,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Commanders",
+        "Vikings"
+      ]
+    },
+    {
+      "id": "b4986d52f12d09fb",
+      "title": "Bengals vs. Colts Best Bets: NFL Week 16 Picks & Predictions (Saturday)",
+      "url": "https://www.bettingpros.com/articles/bengals-vs-colts-best-bets-nfl-week-16-picks-predictions-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mick Ciallela",
+      "publishedAt": "2026-12-26T12:29:02+00:00",
+      "picks": [
+        {
+          "selection": "Indianapolis Colts Team Total Under 21.5 Points (-108 at FanDuel)",
+          "market": "Totals",
+          "context": "NFL Saturday Picks & Player Props: Bengals vs. Colts",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cincinnati Bengals -7.5 (-115 at FanDuel)",
+          "market": "Spread",
+          "context": "NFL Saturday Picks & Player Props: Bengals vs. Colts",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread",
+        "Totals"
+      ],
+      "teams": [
+        "Bengals",
+        "Colts"
+      ]
+    },
+    {
+      "id": "d225bfd2fbb423b8",
+      "title": "Bengals vs. Colts: NFL Week 16 Anytime TD Scorers Predictions (Saturday)",
+      "url": "https://www.bettingpros.com/articles/bengals-vs-colts-nfl-week-16-anytime-td-scorers-predictions-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Travis Pulver",
+      "publishedAt": "2026-12-26T12:28:18+00:00",
+      "picks": [
+        {
+          "selection": "Ja’Marr Chase First-Half Touchdown Scorer (+120)",
+          "market": "Props",
+          "context": "NFL Saturday Touchdown Scorer Picks: Bengals vs. Colts",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Ja'Marr Chase",
+            "team": "Bengals",
+            "athleteId": "4362628"
+          },
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Tee Higgins Anytime Touchdown Scorer (-130)",
+          "market": "Props",
+          "context": "NFL Saturday Touchdown Scorer Picks: Bengals vs. Colts",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Tee Higgins",
+            "team": "Bengals",
+            "athleteId": "4239993"
+          },
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Anthony Richardson Anytime Touchdown Scorer (+150)",
+          "market": "Props",
+          "context": "NFL Saturday Touchdown Scorer Picks: Bengals vs. Colts",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873145",
+            "startAt": "2026-12-26T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Colts",
+              "Bengals"
+            ],
+            "matchup": "Cincinnati Bengals at Indianapolis Colts",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Bengals",
+        "Colts"
+      ]
+    },
+    {
+      "id": "85e724af0e3a30ac",
+      "title": "Bengals vs. Colts: NFL Week 16 Same Game Parlays (Saturday)",
+      "url": "https://www.bettingpros.com/articles/bengals-vs-colts-nfl-week-16-same-game-parlays-saturday/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Trent Conner",
+      "publishedAt": "2026-12-26T12:27:39+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 495,
+          "legs": [
+            {
+              "selection": "Anthony Richardson Over 50.5 Rushing Yards (-111)",
+              "market": "Props",
+              "context": "Best Same Game Parlay for Bengals vs. Colts",
+              "event": {
+                "id": "401873145",
+                "startAt": "2026-12-26T21:30Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Bengals"
+                ],
+                "matchup": "Cincinnati Bengals at Indianapolis Colts",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Tyler Warren Over 43.5 Receiving Yards (-111)",
+              "market": "Props",
+              "context": "Best Same Game Parlay for Bengals vs. Colts",
+              "event": {
+                "id": "401873145",
+                "startAt": "2026-12-26T21:30Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Bengals"
+                ],
+                "matchup": "Cincinnati Bengals at Indianapolis Colts",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Colts +8.5 (-110)",
+              "market": "Spread",
+              "context": "Best Same Game Parlay for Bengals vs. Colts",
+              "event": {
+                "id": "401873145",
+                "startAt": "2026-12-26T21:30Z",
+                "state": "pre",
+                "teams": [
+                  "Colts",
+                  "Bengals"
+                ],
+                "matchup": "Cincinnati Bengals at Indianapolis Colts",
+                "week": 16,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Bengals",
+        "Colts"
+      ]
+    },
     {
       "id": "763f7d28a74521d2",
       "title": "Bengals vs. Colts Saturday Football Best NFL Player Props (12/26)",
@@ -1183,21 +1668,6 @@
       ]
     },
     {
-      "id": "6d7e44366196570e",
-      "title": "4 Bulletproof NFL Player Prop Trends You Need to Tail for Week 16",
-      "url": "https://www.sportsbettingdime.com/news/nfl/4-bulletproof-nfl-player-prop-trends-you-need-to-tail-for-week-16/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Michael Harrison",
-      "publishedAt": "2026-12-24T21:33:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
-    },
-    {
       "id": "1ef92c88db079b23",
       "title": "NFL Bengals vs Colts expert spread pick",
       "url": "https://www.cbssports.com/nfl/picks/experts/",
@@ -1205,7 +1675,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1245,7 +1715,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1285,7 +1755,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1325,7 +1795,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1365,7 +1835,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1405,7 +1875,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1445,7 +1915,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1485,7 +1955,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1525,7 +1995,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1565,7 +2035,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1605,7 +2075,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1645,7 +2115,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2229,7 +2699,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2269,7 +2739,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2309,7 +2779,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2349,7 +2819,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2389,7 +2859,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2429,7 +2899,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2469,7 +2939,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2509,7 +2979,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2549,7 +3019,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2589,7 +3059,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2629,7 +3099,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2669,7 +3139,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2709,7 +3179,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2749,7 +3219,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2789,7 +3259,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2829,7 +3299,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2869,7 +3339,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2909,7 +3379,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2949,7 +3419,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2989,7 +3459,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3029,7 +3499,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3069,7 +3539,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3109,7 +3579,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3149,7 +3619,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3189,7 +3659,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3229,7 +3699,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3269,7 +3739,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3309,7 +3779,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3349,7 +3819,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3389,7 +3859,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3429,7 +3899,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3469,7 +3939,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3509,7 +3979,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3549,7 +4019,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3589,7 +4059,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3629,7 +4099,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3669,7 +4139,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3709,7 +4179,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3749,7 +4219,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3789,7 +4259,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3829,7 +4299,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3869,7 +4339,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3909,7 +4379,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3949,7 +4419,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3989,7 +4459,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4029,7 +4499,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4069,7 +4539,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4109,7 +4579,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4149,7 +4619,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4189,7 +4659,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4229,7 +4699,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4269,7 +4739,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4309,7 +4779,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4349,7 +4819,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4389,7 +4859,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4429,7 +4899,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4469,7 +4939,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4509,7 +4979,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4549,7 +5019,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4589,7 +5059,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4629,7 +5099,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4669,7 +5139,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4709,7 +5179,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4749,7 +5219,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4789,7 +5259,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4829,7 +5299,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4869,7 +5339,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4909,7 +5379,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4949,7 +5419,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4989,7 +5459,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5029,7 +5499,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -5069,7 +5539,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-26T09:58:11.354413+00:00",
+      "observedAt": "2026-12-26T16:24:37.847231+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -7197,8 +7667,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-26T09:58:11.354413+00:00",
-    "lastSuccessAt": "2026-12-26T09:58:11.354413+00:00"
+    "checkedAt": "2026-12-26T16:24:37.847231+00:00",
+    "lastSuccessAt": "2026-12-26T16:24:37.847231+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -10328,6 +10798,13 @@
         "athleteId": "4360203"
       }
     ],
+    "jamreekromah": [
+      {
+        "name": "Jamree Kromah",
+        "team": "Bears",
+        "athleteId": "4372463"
+      }
+    ],
     "camlewis": [
       {
         "name": "Cam Lewis",
@@ -10629,13 +11106,6 @@
         "athleteId": "4362103"
       }
     ],
-    "jamreekromah": [
-      {
-        "name": "Jamree Kromah",
-        "team": "Bears",
-        "athleteId": "4372463"
-      }
-    ],
     "waynematthewsiii": [
       {
         "name": "Wayne Matthews III",
@@ -10804,6 +11274,13 @@
         "athleteId": "4384852"
       }
     ],
+    "kendallmilton": [
+      {
+        "name": "Kendall Milton",
+        "team": "Bengals",
+        "athleteId": "4429012"
+      }
+    ],
     "amariusmims": [
       {
         "name": "Amarius Mims",
@@ -10881,6 +11358,13 @@
         "athleteId": "4570546"
       }
     ],
+    "orenburks": [
+      {
+        "name": "Oren Burks",
+        "team": "Bengals",
+        "athleteId": "3051746"
+      }
+    ],
     "barrettcarter": [
       {
         "name": "Barrett Carter",
@@ -10909,11 +11393,11 @@
         "athleteId": "4726127"
       }
     ],
-    "kyledugger": [
+    "isaiahfoskey": [
       {
-        "name": "Kyle Dugger",
+        "name": "Isaiah Foskey",
         "team": "Bengals",
-        "athleteId": "4401811"
+        "athleteId": "4426457"
       }
     ],
     "joegilesharris": [
@@ -11042,6 +11526,13 @@
         "athleteId": "4572036"
       }
     ],
+    "russyeast": [
+      {
+        "name": "Russ Yeast",
+        "team": "Bengals",
+        "athleteId": "4240071"
+      }
+    ],
     "evanmcpherson": [
       {
         "name": "Evan McPherson",
@@ -11070,11 +11561,11 @@
         "athleteId": "4427834"
       }
     ],
-    "orenburks": [
+    "kyledugger": [
       {
-        "name": "Oren Burks",
+        "name": "Kyle Dugger",
         "team": "Bengals",
-        "athleteId": "3051746"
+        "athleteId": "4401811"
       }
     ],
     "cashiushowell": [
@@ -11126,13 +11617,6 @@
         "athleteId": "4426992"
       }
     ],
-    "isaiahfoskey": [
-      {
-        "name": "Isaiah Foskey",
-        "team": "Bengals",
-        "athleteId": "4426457"
-      }
-    ],
     "myleshinton": [
       {
         "name": "Myles Hinton",
@@ -11145,13 +11629,6 @@
         "name": "Emany Johnson",
         "team": "Bengals",
         "athleteId": "4361437"
-      }
-    ],
-    "kendallmilton": [
-      {
-        "name": "Kendall Milton",
-        "team": "Bengals",
-        "athleteId": "4429012"
       }
     ],
     "jordanmoore": [
@@ -11180,13 +11657,6 @@
         "name": "Noah Thomas",
         "team": "Bengals",
         "athleteId": "4718457"
-      }
-    ],
-    "russyeast": [
-      {
-        "name": "Russ Yeast",
-        "team": "Bengals",
-        "athleteId": "4240071"
       }
     ],
     "austinbarber": [
@@ -14890,6 +15360,13 @@
         "athleteId": "4240896"
       }
     ],
+    "akeemdavisgaither": [
+      {
+        "name": "Akeem Davis-Gaither",
+        "team": "Colts",
+        "athleteId": "3917142"
+      }
+    ],
     "johnathanedwards": [
       {
         "name": "Johnathan Edwards",
@@ -15063,13 +15540,6 @@
         "name": "Caden Curry",
         "team": "Colts",
         "athleteId": "4685324"
-      }
-    ],
-    "akeemdavisgaither": [
-      {
-        "name": "Akeem Davis-Gaither",
-        "team": "Colts",
-        "athleteId": "3917142"
       }
     ],
     "saucegardner": [
@@ -17812,6 +18282,13 @@
         "athleteId": "5082391"
       }
     ],
+    "jonrhattigan": [
+      {
+        "name": "Jon Rhattigan",
+        "team": "Rams",
+        "athleteId": "4258485"
+      }
+    ],
     "omarspeights": [
       {
         "name": "Omar Speights",
@@ -18121,13 +18598,6 @@
         "name": "Bill Norton",
         "team": "Rams",
         "athleteId": "4426401"
-      }
-    ],
-    "jonrhattigan": [
-      {
-        "name": "Jon Rhattigan",
-        "team": "Rams",
-        "athleteId": "4258485"
       }
     ],
     "tylerscott": [
@@ -23366,6 +23836,13 @@
         "athleteId": "4432734"
       }
     ],
+    "joemixon": [
+      {
+        "name": "Joe Mixon",
+        "team": "Seahawks",
+        "athleteId": "3116385"
+      }
+    ],
     "nickmullens": [
       {
         "name": "Nick Mullens",
@@ -23448,6 +23925,13 @@
         "name": "Terrion Arnold",
         "team": "Seahawks",
         "athleteId": "4592837"
+      }
+    ],
+    "michaeldansby": [
+      {
+        "name": "Michael Dansby",
+        "team": "Seahawks",
+        "athleteId": "2094390"
       }
     ],
     "trevondiggs": [
@@ -23737,13 +24221,6 @@
         "athleteId": "4570075"
       }
     ],
-    "michaeldansby": [
-      {
-        "name": "Michael Dansby",
-        "team": "Seahawks",
-        "athleteId": "2094390"
-      }
-    ],
     "jacobdejesus": [
       {
         "name": "Jacob De Jesus",
@@ -23791,20 +24268,6 @@
         "name": "Federico Maranges",
         "team": "Seahawks",
         "athleteId": "4430070"
-      }
-    ],
-    "joemixon": [
-      {
-        "name": "Joe Mixon",
-        "team": "Seahawks",
-        "athleteId": "3116385"
-      }
-    ],
-    "markperry": [
-      {
-        "name": "Mark Perry",
-        "team": "Seahawks",
-        "athleteId": "4428223"
       }
     ],
     "usoseumalo": [
@@ -25488,6 +25951,6 @@
       }
     ]
   },
-  "rostersCheckedAt": "2026-12-25T10:31:18.644928+00:00",
+  "rostersCheckedAt": "2026-12-26T16:24:37.847231+00:00",
   "rosterStatus": "ok"
 }
