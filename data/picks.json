@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-  "lastSuccessfulUpdate": "2026-12-28T06:32:19.975541+00:00",
+  "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+  "lastSuccessfulUpdate": "2026-12-28T17:49:01.922713+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-      "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00",
-      "count": 3,
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
+      "count": 2,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-      "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00",
-      "count": 66,
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
+      "count": 61,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-      "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
       "count": 7,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-      "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
       "count": 10,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
       "lastSuccessAt": "2026-12-27T00:48:10.559846+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,321 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-      "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00",
+      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "732c9891f8794e20",
+      "title": "Giants vs. Lions: NFL Monday Night Football Player Props & Predictions",
+      "url": "https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-player-props-predictions/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Matt MacKay",
+      "publishedAt": "2026-12-28T16:59:08+00:00",
+      "picks": [
+        {
+          "selection": "J.J. McCarthy Under 221.5 Pass Yards ( -111 )",
+          "market": "Props",
+          "context": "Best NFL Monday Night Football Player Prop Bets – Week 16: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "J.J. McCarthy",
+            "team": "Giants",
+            "athleteId": "4433970"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cam Skattebo Under 47.5 Rush Yards ( -111 )",
+          "market": "Props",
+          "context": "Best NFL Monday Night Football Player Prop Bets – Week 16: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Cam Skattebo",
+            "team": "Giants",
+            "athleteId": "4696981"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Giants",
+        "Lions"
+      ]
+    },
+    {
+      "id": "9081b3518cae4f6e",
+      "title": "Giants vs. Lions: NFL Monday Night Football Picks & Predictions",
+      "url": "https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-picks-predictions-2026-week-16/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Richard Janvrin",
+      "publishedAt": "2026-12-28T11:56:16+00:00",
+      "picks": [
+        {
+          "selection": "Detroit Lions -6 (-111)",
+          "market": "Spread",
+          "context": "NFL Monday Night Football Picks & Predictions: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cam Skattebo Under 48.5 Rushing Yards (-113)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Picks & Predictions: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Cam Skattebo",
+            "team": "Giants",
+            "athleteId": "4696981"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Isaiah Likely Over 55.5 Receiving Yards (-114)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Picks & Predictions: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Isaiah Likely",
+            "team": "Giants",
+            "athleteId": "4361050"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props",
+        "Spread"
+      ],
+      "teams": [
+        "Giants",
+        "Lions"
+      ]
+    },
+    {
+      "id": "54c0a7cd235bc18d",
+      "title": "Giants vs. Lions: NFL Monday Night Football Anytime & First TD Scorers",
+      "url": "https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Fanelli",
+      "publishedAt": "2026-12-28T11:56:14+00:00",
+      "picks": [
+        {
+          "selection": "Malik Nabers to Score the Giants’ First Touchdown (+425)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Malik Nabers",
+            "team": "Giants",
+            "athleteId": "4595348"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Jahmyr Gibbs to Score the Lions’ First Touchdown (+165)",
+          "market": "Props",
+          "context": "NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Jahmyr Gibbs",
+            "team": "Lions",
+            "athleteId": "4429795"
+          },
+          "event": {
+            "id": "401873155",
+            "startAt": "2026-12-29T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Lions",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Detroit Lions",
+            "week": 16,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Giants",
+        "Lions"
+      ]
+    },
+    {
+      "id": "ed1de757ac32fe23",
+      "title": "Giants vs. Lions: NFL Monday Night Football Same Game Parlay",
+      "url": "https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-same-game-parlay/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Dan Servodidio",
+      "publishedAt": "2026-12-28T11:56:11+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 455,
+          "legs": [
+            {
+              "selection": "Isaiah Likely 50+ Receiving Yards (-149)",
+              "market": "Props",
+              "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
+              "event": {
+                "id": "401873155",
+                "startAt": "2026-12-29T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Lions",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Detroit Lions",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Cam Skattebo 10+ Receiving Yards (-105)",
+              "market": "Props",
+              "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
+              "event": {
+                "id": "401873155",
+                "startAt": "2026-12-29T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Lions",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Detroit Lions",
+                "week": 16,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Jared Goff Over 2.5 Rushing Yards (-120)",
+              "market": "Props",
+              "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
+              "event": {
+                "id": "401873155",
+                "startAt": "2026-12-29T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Lions",
+                  "Giants"
+                ],
+                "matchup": "New York Giants at Detroit Lions",
+                "week": 16,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Giants",
+        "Lions"
+      ]
+    },
+    {
+      "id": "82ef13d2ad09ca68",
+      "title": "Giants vs. Lions Monday Night Football Best NFL Player Props (12/28)",
+      "url": "https://www.bettingpros.com/articles/giants-vs-lions-monday-night-football-best-nfl-player-props-12-28-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "BettingPros Staff",
+      "publishedAt": "2026-12-28T08:31:08+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Giants",
+        "Lions"
+      ]
+    },
     {
       "id": "b0c2aa6d40e2c6c7",
       "title": "Lions vs Giants Prediction 12/28/26 NFL Picks Today | Sports Chat Place",
@@ -935,21 +1243,6 @@
         "Cowboys",
         "Jaguars"
       ]
-    },
-    {
-      "id": "3228fd067cb12a2d",
-      "title": "NFL Player-Prop Picks Today: Best Prop Bets for Every Team on Sunday, Dec 27",
-      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-player-prop-picks-today-best-prop-bets-every-team-sunday-dec-27/",
-      "publisher": "Sports Betting Dime",
-      "sourceId": "sbd",
-      "author": "Juan Pablo Aravena",
-      "publishedAt": "2026-12-27T12:15:00+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": []
     },
     {
       "id": "974326ebe30930a9",
@@ -2712,7 +3005,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3259,7 +3552,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3299,7 +3592,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3339,7 +3632,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3379,7 +3672,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3419,7 +3712,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3459,7 +3752,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T06:32:19.975541+00:00",
+      "observedAt": "2026-12-28T17:49:01.922713+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -4546,234 +4839,6 @@
       ]
     },
     {
-      "id": "12876d99d233d5f2",
-      "title": "Best NFL Player Props & Picks: Broncos vs. Raiders (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-broncos-vs-raiders-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:34+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Broncos",
-        "Raiders"
-      ]
-    },
-    {
-      "id": "bde775c2fff14f96",
-      "title": "Best NFL Player Props & Picks: Jets vs. Cardinals (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-jets-vs-cardinals-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:31+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Cardinals",
-        "Jets"
-      ]
-    },
-    {
-      "id": "ba2695c7ca7a89c2",
-      "title": "Best NFL Player Props & Picks: Jaguars vs. Texans (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-jaguars-vs-texans-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:28+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Jaguars",
-        "Texans"
-      ]
-    },
-    {
-      "id": "88c4cac5a3c0cce7",
-      "title": "Best NFL Player Props & Picks: Bengals vs. Panthers (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-bengals-vs-panthers-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:24+00:00",
-      "picks": [
-        {
-          "selection": "Over 55.5 (-112)",
-          "market": "Totals",
-          "context": "Bengals vs. Panthers Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Bengals",
-        "Panthers"
-      ]
-    },
-    {
-      "id": "034aa4186b73b13e",
-      "title": "Best NFL Player Props & Picks: Falcons vs. Commanders (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-falcons-vs-commanders-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:20+00:00",
-      "picks": [
-        {
-          "selection": "Commanders -5.5",
-          "market": "Spread",
-          "context": "Falcons vs. Commanders Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Commanders",
-        "Falcons"
-      ]
-    },
-    {
-      "id": "045369447c43e085",
-      "title": "Best NFL Player Props & Picks: Saints vs. Buccaneers (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-saints-vs-buccaneers-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:17+00:00",
-      "picks": [
-        {
-          "selection": "Saints +6.5 (-110)",
-          "market": "Spread",
-          "context": "Saints vs. Buccaneers Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Buccaneers",
-        "Saints"
-      ]
-    },
-    {
-      "id": "13d6ed5aef6338b8",
-      "title": "Best NFL Player Props & Picks: Colts vs. Titans (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-colts-vs-titans-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:14+00:00",
-      "picks": [
-        {
-          "selection": "Over 48",
-          "market": "Totals",
-          "context": "Colts vs. Titans Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Colts",
-        "Titans"
-      ]
-    },
-    {
-      "id": "290e037eaf306c3e",
-      "title": "Best NFL Player Props & Picks: Ravens vs. Steelers (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-ravens-vs-steelers-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:14+00:00",
-      "picks": [
-        {
-          "selection": "Steelers -2.5, Player Props",
-          "market": "Props",
-          "context": "Ravens vs. Steelers Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Ravens",
-        "Steelers"
-      ]
-    },
-    {
-      "id": "8f7218c71d5859f5",
-      "title": "Best NFL Player Props & Picks: Dolphins vs. Packers (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-dolphins-vs-packers-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:11+00:00",
-      "picks": [],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Dolphins",
-        "Packers"
-      ]
-    },
-    {
-      "id": "0bb2e90ae3eae374",
-      "title": "Best NFL Player Props & Picks: Browns vs. Giants (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-browns-vs-giants-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:08+00:00",
-      "picks": [
-        {
-          "selection": "Over 40.5 (-117)",
-          "market": "Totals",
-          "context": "Browns vs. Giants Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Totals"
-      ],
-      "teams": [
-        "Browns",
-        "Giants"
-      ]
-    },
-    {
       "id": "28d7738c679733b0",
       "title": "NFL Picks and Props for Week 15 Sunday Slate",
       "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-15-sunday-slate-152564",
@@ -5193,8 +5258,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-28T06:32:19.975541+00:00",
-    "lastSuccessAt": "2026-12-28T06:32:19.975541+00:00"
+    "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+    "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
