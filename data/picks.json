@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-  "lastSuccessfulUpdate": "2026-12-28T17:49:01.922713+00:00",
+  "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+  "lastSuccessfulUpdate": "2026-12-29T01:53:51.419830+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
-      "count": 2,
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "count": 3,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
-      "count": 61,
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "count": 60,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
       "count": 7,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
       "count": 10,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
       "lastSuccessAt": "2026-12-27T00:48:10.559846+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,28 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-      "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00",
+      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "7dbb4e6d0afed096",
+      "title": "NFL Playoff Odds After Week 16: Who’s Rising and Falling?",
+      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-playoff-odds-after-week-16/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Paul Lebowitz",
+      "publishedAt": "2026-12-28T20:51:18+00:00",
+      "picks": [],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": []
+    },
     {
       "id": "732c9891f8794e20",
       "title": "Giants vs. Lions: NFL Monday Night Football Player Props & Predictions",
@@ -133,7 +148,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -156,7 +171,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -193,7 +208,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -216,7 +231,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -239,7 +254,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -262,7 +277,7 @@
     },
     {
       "id": "54c0a7cd235bc18d",
-      "title": "Giants vs. Lions: NFL Monday Night Football Anytime & First TD Scorers",
+      "title": "NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions",
       "url": "https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/",
       "publisher": "BettingPros",
       "sourceId": "bettingpros",
@@ -270,7 +285,7 @@
       "publishedAt": "2026-12-28T11:56:14+00:00",
       "picks": [
         {
-          "selection": "Malik Nabers to Score the Giants’ First Touchdown (+425)",
+          "selection": "New York Giants First TD Scorer: Malik Nabers (+425)",
           "market": "Props",
           "context": "NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions",
           "method": "Explicit selection in publisher feed",
@@ -282,7 +297,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -293,7 +308,7 @@
           }
         },
         {
-          "selection": "Jahmyr Gibbs to Score the Lions’ First Touchdown (+165)",
+          "selection": "Detroit Lions First TD Scorer: Jahmyr Gibbs (+165)",
           "market": "Props",
           "context": "NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions",
           "method": "Explicit selection in publisher feed",
@@ -305,7 +320,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -346,7 +361,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "pre",
+                "state": "in",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -363,7 +378,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "pre",
+                "state": "in",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -380,7 +395,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "pre",
+                "state": "in",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -436,7 +451,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3005,7 +3020,7 @@
       "sourceId": "cbs",
       "author": "Jamey Eisenberg",
       "publishedAt": "2026-12-24T17:44:31.730295+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3017,7 +3032,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3552,7 +3567,7 @@
       "sourceId": "cbs",
       "author": "Dave Richard",
       "publishedAt": "2026-12-23T21:59:09.950867+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3564,7 +3579,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3592,7 +3607,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3604,7 +3619,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3632,7 +3647,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3644,7 +3659,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3672,7 +3687,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3684,7 +3699,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3712,7 +3727,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3724,7 +3739,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3752,7 +3767,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-23T17:16:59.001987+00:00",
-      "observedAt": "2026-12-28T17:49:01.922713+00:00",
+      "observedAt": "2026-12-29T01:53:51.419830+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3764,7 +3779,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -3948,7 +3963,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "pre",
+            "state": "in",
             "teams": [
               "Lions",
               "Giants"
@@ -4813,32 +4828,6 @@
       ]
     },
     {
-      "id": "d71f5e4b672a9b3d",
-      "title": "Best NFL Player Props & Picks: Cowboys vs. Rams (Week 15)",
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-cowboys-vs-rams-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "BettingPros Staff",
-      "publishedAt": "2026-12-20T08:01:38+00:00",
-      "picks": [
-        {
-          "selection": "Rams Team Total over 27.5 (-113), Player Props",
-          "market": "Props",
-          "context": "Cowboys vs. Rams Preview &",
-          "method": "Explicit selection in publisher feed",
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Cowboys",
-        "Rams"
-      ]
-    },
-    {
       "id": "28d7738c679733b0",
       "title": "NFL Picks and Props for Week 15 Sunday Slate",
       "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-15-sunday-slate-152564",
@@ -4874,7 +4863,7 @@
     {
       "id": "401873155",
       "startAt": "2026-12-29T01:15Z",
-      "state": "pre",
+      "state": "in",
       "teams": [
         "Lions",
         "Giants"
@@ -5258,8 +5247,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-28T17:49:01.922713+00:00",
-    "lastSuccessAt": "2026-12-28T17:49:01.922713+00:00"
+    "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+    "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -5295,13 +5284,6 @@
         "name": "Hayden Conner",
         "team": "Cardinals",
         "athleteId": "4431214"
-      }
-    ],
-    "phillipdorsettii": [
-      {
-        "name": "Phillip Dorsett II",
-        "team": "Cardinals",
-        "athleteId": "2579604"
       }
     ],
     "kingsleyeguakun": [
@@ -5801,6 +5783,13 @@
         "athleteId": "4689989"
       }
     ],
+    "phillipdorsettii": [
+      {
+        "name": "Phillip Dorsett II",
+        "team": "Cardinals",
+        "athleteId": "2579604"
+      }
+    ],
     "camhorsley": [
       {
         "name": "Cam Horsley",
@@ -5955,13 +5944,6 @@
         "athleteId": "3043275"
       }
     ],
-    "danieljones": [
-      {
-        "name": "Daniel Jones",
-        "team": "Falcons",
-        "athleteId": "3917792"
-      }
-    ],
     "coreylevin": [
       {
         "name": "Corey Levin",
@@ -6051,13 +6033,6 @@
         "name": "Andrew Vorhees",
         "team": "Falcons",
         "athleteId": "4243220"
-      }
-    ],
-    "antwanewellsjr": [
-      {
-        "name": "Antwane Wells Jr.",
-        "team": "Falcons",
-        "athleteId": "4696062"
       }
     ],
     "cameronwilliams": [
@@ -6389,6 +6364,13 @@
         "athleteId": "4363551"
       }
     ],
+    "jonathanford": [
+      {
+        "name": "Jonathan Ford",
+        "team": "Falcons",
+        "athleteId": "4259762"
+      }
+    ],
     "darnayholmes": [
       {
         "name": "Darnay Holmes",
@@ -6417,6 +6399,13 @@
         "athleteId": "4050971"
       }
     ],
+    "danieljones": [
+      {
+        "name": "Daniel Jones",
+        "team": "Falcons",
+        "athleteId": "3917792"
+      }
+    ],
     "rileymahlman": [
       {
         "name": "Riley Mahlman",
@@ -6443,6 +6432,13 @@
         "name": "Josh Thompson",
         "team": "Falcons",
         "athleteId": "4682692"
+      }
+    ],
+    "antwanewellsjr": [
+      {
+        "name": "Antwane Wells Jr.",
+        "team": "Falcons",
+        "athleteId": "4696062"
       }
     ],
     "rasheenali": [
@@ -6562,13 +6558,6 @@
         "name": "Ja'Kobi Lane",
         "team": "Ravens",
         "athleteId": "4870847"
-      }
-    ],
-    "gagelarvadain": [
-      {
-        "name": "Gage Larvadain",
-        "team": "Ravens",
-        "athleteId": "4877203"
       }
     ],
     "geradlichtenhan": [
@@ -6718,13 +6707,6 @@
         "athleteId": "4878287"
       }
     ],
-    "johnjenkins": [
-      {
-        "name": "John Jenkins",
-        "team": "Ravens",
-        "athleteId": "15846"
-      }
-    ],
     "rayshawnjenkins": [
       {
         "name": "Rayshawn Jenkins",
@@ -6758,13 +6740,6 @@
         "name": "David Olajiga",
         "team": "Ravens",
         "athleteId": "5211114"
-      }
-    ],
-    "amanioruwariye": [
-      {
-        "name": "Amani Oruwariye",
-        "team": "Ravens",
-        "athleteId": "3116175"
       }
     ],
     "aeneaspeebles": [
@@ -6893,6 +6868,13 @@
         "athleteId": "3916387"
       }
     ],
+    "johnjenkins": [
+      {
+        "name": "John Jenkins",
+        "team": "Ravens",
+        "athleteId": "15846"
+      }
+    ],
     "bilhalkone": [
       {
         "name": "Bilhal Kone",
@@ -6977,6 +6959,13 @@
         "athleteId": "4040622"
       }
     ],
+    "gagelarvadain": [
+      {
+        "name": "Gage Larvadain",
+        "team": "Ravens",
+        "athleteId": "4877203"
+      }
+    ],
     "harrisonmevis": [
       {
         "name": "Harrison Mevis",
@@ -6989,6 +6978,13 @@
         "name": "Jeremiah Moon",
         "team": "Ravens",
         "athleteId": "4034959"
+      }
+    ],
+    "amanioruwariye": [
+      {
+        "name": "Amani Oruwariye",
+        "team": "Ravens",
+        "athleteId": "3116175"
       }
     ],
     "typezza": [
@@ -7010,6 +7006,13 @@
         "name": "Lucas Scott",
         "team": "Ravens",
         "athleteId": "4879972"
+      }
+    ],
+    "octaviansmithjr": [
+      {
+        "name": "Octavian Smith Jr.",
+        "team": "Ravens",
+        "athleteId": "4869520"
       }
     ],
     "greedyvance": [
@@ -7094,6 +7097,13 @@
         "name": "Lloyd Cushenberry III",
         "team": "Bills",
         "athleteId": "4035448"
+      }
+    ],
+    "zachdavidson": [
+      {
+        "name": "Zach Davidson",
+        "team": "Bills",
+        "athleteId": "4746079"
       }
     ],
     "raydavis": [
@@ -7656,13 +7666,6 @@
         "athleteId": "4567096"
       }
     ],
-    "davidmoore": [
-      {
-        "name": "David Moore",
-        "team": "Panthers",
-        "athleteId": "4212909"
-      }
-    ],
     "kennypickett": [
       {
         "name": "Kenny Pickett",
@@ -8053,6 +8056,13 @@
         "name": "Ahmani Marshall",
         "team": "Panthers",
         "athleteId": "4432374"
+      }
+    ],
+    "davidmoore": [
+      {
+        "name": "David Moore",
+        "team": "Panthers",
+        "athleteId": "4212909"
       }
     ],
     "mapalomwansa": [
@@ -8865,13 +8875,6 @@
         "athleteId": "4384852"
       }
     ],
-    "kendallmilton": [
-      {
-        "name": "Kendall Milton",
-        "team": "Bengals",
-        "athleteId": "4429012"
-      }
-    ],
     "amariusmims": [
       {
         "name": "Amarius Mims",
@@ -8970,25 +8973,11 @@
         "athleteId": "4247726"
       }
     ],
-    "jalendavis": [
-      {
-        "name": "Jalen Davis",
-        "team": "Bengals",
-        "athleteId": "3125356"
-      }
-    ],
     "tacariodavis": [
       {
         "name": "Tacario Davis",
         "team": "Bengals",
         "athleteId": "4726127"
-      }
-    ],
-    "isaiahfoskey": [
-      {
-        "name": "Isaiah Foskey",
-        "team": "Bengals",
-        "athleteId": "4426457"
       }
     ],
     "joegilesharris": [
@@ -9208,6 +9197,20 @@
         "athleteId": "4426992"
       }
     ],
+    "buddupree": [
+      {
+        "name": "Bud Dupree",
+        "team": "Bengals",
+        "athleteId": "2576702"
+      }
+    ],
+    "isaiahfoskey": [
+      {
+        "name": "Isaiah Foskey",
+        "team": "Bengals",
+        "athleteId": "4426457"
+      }
+    ],
     "myleshinton": [
       {
         "name": "Myles Hinton",
@@ -9220,6 +9223,13 @@
         "name": "Emany Johnson",
         "team": "Bengals",
         "athleteId": "4361437"
+      }
+    ],
+    "kendallmilton": [
+      {
+        "name": "Kendall Milton",
+        "team": "Bengals",
+        "athleteId": "4429012"
       }
     ],
     "jordanmoore": [
@@ -9446,13 +9456,6 @@
         "athleteId": "4433963"
       }
     ],
-    "krysbarnes": [
-      {
-        "name": "Krys Barnes",
-        "team": "Browns",
-        "athleteId": "4035817"
-      }
-    ],
     "derekbarnett": [
       {
         "name": "Derek Barnett",
@@ -9591,13 +9594,6 @@
         "athleteId": "4251125"
       }
     ],
-    "khordaesydnor": [
-      {
-        "name": "Khordae Sydnor",
-        "team": "Browns",
-        "athleteId": "4683129"
-      }
-    ],
     "danielthomas": [
       {
         "name": "Daniel Thomas",
@@ -9724,6 +9720,13 @@
         "athleteId": "4570119"
       }
     ],
+    "krysbarnes": [
+      {
+        "name": "Krys Barnes",
+        "team": "Browns",
+        "athleteId": "4035817"
+      }
+    ],
     "michaelcoatsjr": [
       {
         "name": "Michael Coats Jr.",
@@ -9792,6 +9795,13 @@
         "name": "Jay'viar Suggs",
         "team": "Browns",
         "athleteId": "5213029"
+      }
+    ],
+    "khordaesydnor": [
+      {
+        "name": "Khordae Sydnor",
+        "team": "Browns",
+        "athleteId": "4683129"
       }
     ],
     "xaviertruss": [
@@ -10030,13 +10040,6 @@
         "name": "Caleb Downs",
         "team": "Cowboys",
         "athleteId": "4870706"
-      }
-    ],
-    "tommydunnjr": [
-      {
-        "name": "Tommy Dunn Jr.",
-        "team": "Cowboys",
-        "athleteId": "4689364"
       }
     ],
     "cobiedurant": [
@@ -10282,6 +10285,13 @@
         "name": "Jashaun Corbin",
         "team": "Cowboys",
         "athleteId": "4372519"
+      }
+    ],
+    "tommydunnjr": [
+      {
+        "name": "Tommy Dunn Jr.",
+        "team": "Cowboys",
+        "athleteId": "4689364"
       }
     ],
     "tyrekfunderburk": [
@@ -10991,6 +11001,13 @@
         "athleteId": "3116136"
       }
     ],
+    "luckyjackson": [
+      {
+        "name": "Lucky Jackson",
+        "team": "Lions",
+        "athleteId": "3915802"
+      }
+    ],
     "samlaporta": [
       {
         "name": "Sam LaPorta",
@@ -11080,6 +11097,13 @@
         "name": "Jameson Williams",
         "team": "Lions",
         "athleteId": "4426388"
+      }
+    ],
+    "cedrickwilsonjr": [
+      {
+        "name": "Cedrick Wilson Jr.",
+        "team": "Lions",
+        "athleteId": "4036335"
       }
     ],
     "brockwright": [
@@ -11411,13 +11435,6 @@
         "athleteId": "4373825"
       }
     ],
-    "paytonturner": [
-      {
-        "name": "Payton Turner",
-        "team": "Lions",
-        "athleteId": "4240269"
-      }
-    ],
     "lukealtmyer": [
       {
         "name": "Luke Altmyer",
@@ -11444,13 +11461,6 @@
         "name": "Charlie Heck",
         "team": "Lions",
         "athleteId": "3895840"
-      }
-    ],
-    "luckyjackson": [
-      {
-        "name": "Lucky Jackson",
-        "team": "Lions",
-        "athleteId": "3915802"
       }
     ],
     "aidankeanaaina": [
@@ -11542,13 +11552,6 @@
         "name": "Nick Whiteside",
         "team": "Lions",
         "athleteId": "5143915"
-      }
-    ],
-    "cedrickwilsonjr": [
-      {
-        "name": "Cedrick Wilson Jr.",
-        "team": "Lions",
-        "athleteId": "4036335"
       }
     ],
     "tannerarkin": [
@@ -13336,13 +13339,6 @@
         "athleteId": "4048231"
       }
     ],
-    "elicox": [
-      {
-        "name": "Eli Cox",
-        "team": "Jaguars",
-        "athleteId": "4426981"
-      }
-    ],
     "jkdobbins": [
       {
         "name": "J.K. Dobbins",
@@ -13642,13 +13638,6 @@
         "athleteId": "3124587"
       }
     ],
-    "keithtaylor": [
-      {
-        "name": "Keith Taylor",
-        "team": "Jaguars",
-        "athleteId": "4243332"
-      }
-    ],
     "bryanthomasjr": [
       {
         "name": "Bryan Thomas Jr.",
@@ -13817,6 +13806,13 @@
         "athleteId": "4362260"
       }
     ],
+    "elicox": [
+      {
+        "name": "Eli Cox",
+        "team": "Jaguars",
+        "athleteId": "4426981"
+      }
+    ],
     "codyford": [
       {
         "name": "Cody Ford",
@@ -13871,6 +13867,13 @@
         "name": "J'Mari Taylor",
         "team": "Jaguars",
         "athleteId": "4713118"
+      }
+    ],
+    "keithtaylor": [
+      {
+        "name": "Keith Taylor",
+        "team": "Jaguars",
+        "athleteId": "4243332"
       }
     ],
     "austintrammell": [
@@ -14200,20 +14203,6 @@
         "athleteId": "4685491"
       }
     ],
-    "emmanuelogbah": [
-      {
-        "name": "Emmanuel Ogbah",
-        "team": "Chiefs",
-        "athleteId": "2977740"
-      }
-    ],
-    "darcoperkinsmcallister": [
-      {
-        "name": "D'Arco Perkins-McAllister",
-        "team": "Chiefs",
-        "athleteId": "4880312"
-      }
-    ],
     "chrisrolandwallace": [
       {
         "name": "Chris Roland-Wallace",
@@ -14438,6 +14427,20 @@
         "athleteId": "4363554"
       }
     ],
+    "emmanuelogbah": [
+      {
+        "name": "Emmanuel Ogbah",
+        "team": "Chiefs",
+        "athleteId": "2977740"
+      }
+    ],
+    "darcoperkinsmcallister": [
+      {
+        "name": "D'Arco Perkins-McAllister",
+        "team": "Chiefs",
+        "athleteId": "4880312"
+      }
+    ],
     "cameronross": [
       {
         "name": "Cameron Ross",
@@ -14548,13 +14551,6 @@
         "name": "Dylan Laube",
         "team": "Raiders",
         "athleteId": "4366963"
-      }
-    ],
-    "tylerlinderbaum": [
-      {
-        "name": "Tyler Linderbaum",
-        "team": "Raiders",
-        "athleteId": "4360499"
       }
     ],
     "michaelmayer": [
@@ -14676,13 +14672,6 @@
         "athleteId": "4043169"
       }
     ],
-    "brandoncleveland": [
-      {
-        "name": "Brandon Cleveland",
-        "team": "Raiders",
-        "athleteId": "4685305"
-      }
-    ],
     "maxxcrosby": [
       {
         "name": "Maxx Crosby",
@@ -14786,13 +14775,6 @@
         "name": "Jermod McCoy",
         "team": "Raiders",
         "athleteId": "5157289"
-      }
-    ],
-    "azeezojulari": [
-      {
-        "name": "Azeez Ojulari",
-        "team": "Raiders",
-        "athleteId": "4379409"
       }
     ],
     "segunolubi": [
@@ -14907,6 +14889,13 @@
         "athleteId": "4431414"
       }
     ],
+    "tylerlinderbaum": [
+      {
+        "name": "Tyler Linderbaum",
+        "team": "Raiders",
+        "athleteId": "4360499"
+      }
+    ],
     "justinpickett": [
       {
         "name": "Justin Pickett",
@@ -14926,6 +14915,13 @@
         "name": "Jason Brownlee",
         "team": "Raiders",
         "athleteId": "4689988"
+      }
+    ],
+    "brandoncleveland": [
+      {
+        "name": "Brandon Cleveland",
+        "team": "Raiders",
+        "athleteId": "4685305"
       }
     ],
     "patrickgurd": [
@@ -14968,6 +14964,13 @@
         "name": "Cameron McGrone",
         "team": "Raiders",
         "athleteId": "4372085"
+      }
+    ],
+    "azeezojulari": [
+      {
+        "name": "Azeez Ojulari",
+        "team": "Raiders",
+        "athleteId": "4379409"
       }
     ],
     "willputnam": [
@@ -15066,13 +15069,6 @@
         "name": "Oronde Gadsden",
         "team": "Chargers",
         "athleteId": "4595342"
-      }
-    ],
-    "lukegrimm": [
-      {
-        "name": "Luke Grimm",
-        "team": "Chargers",
-        "athleteId": "4433830"
       }
     ],
     "omarionhampton": [
@@ -15234,13 +15230,6 @@
         "name": "Nick Barrett",
         "team": "Chargers",
         "athleteId": "4682818"
-      }
-    ],
-    "landerbarton": [
-      {
-        "name": "Lander Barton",
-        "team": "Chargers",
-        "athleteId": "4685272"
       }
     ],
     "jamareecaldwell": [
@@ -15509,6 +15498,13 @@
         "athleteId": "5084965"
       }
     ],
+    "landerbarton": [
+      {
+        "name": "Lander Barton",
+        "team": "Chargers",
+        "athleteId": "4685272"
+      }
+    ],
     "zionchildress": [
       {
         "name": "Zion Childress",
@@ -15528,6 +15524,13 @@
         "name": "Kaiir Elam",
         "team": "Chargers",
         "athleteId": "4567399"
+      }
+    ],
+    "lukegrimm": [
+      {
+        "name": "Luke Grimm",
+        "team": "Chargers",
+        "athleteId": "4433830"
       }
     ],
     "amarjohnson": [
@@ -16275,13 +16278,6 @@
         "athleteId": "4362135"
       }
     ],
-    "ajhenning": [
-      {
-        "name": "AJ Henning",
-        "team": "Dolphins",
-        "athleteId": "4429053"
-      }
-    ],
     "djherman": [
       {
         "name": "DJ Herman",
@@ -16301,13 +16297,6 @@
         "name": "Austin Jackson",
         "team": "Dolphins",
         "athleteId": "4271632"
-      }
-    ],
-    "justinjoly": [
-      {
-        "name": "Justin Joly",
-        "team": "Dolphins",
-        "athleteId": "4912052"
       }
     ],
     "willkacmarek": [
@@ -16387,6 +16376,13 @@
         "athleteId": "4248425"
       }
     ],
+    "trewatson": [
+      {
+        "name": "Tre Watson",
+        "team": "Dolphins",
+        "athleteId": "4685784"
+      }
+    ],
     "malikwillis": [
       {
         "name": "Malik Willis",
@@ -16427,13 +16423,6 @@
         "name": "Jordyn Brooks",
         "team": "Dolphins",
         "athleteId": "4043130"
-      }
-    ],
-    "majorburns": [
-      {
-        "name": "Major Burns",
-        "team": "Dolphins",
-        "athleteId": "4429036"
       }
     ],
     "keithcooperjr": [
@@ -16716,6 +16705,13 @@
         "athleteId": "4594319"
       }
     ],
+    "majorburns": [
+      {
+        "name": "Major Burns",
+        "team": "Dolphins",
+        "athleteId": "4429036"
+      }
+    ],
     "matthewbutler": [
       {
         "name": "Matthew Butler",
@@ -16744,6 +16740,13 @@
         "athleteId": "4588298"
       }
     ],
+    "ajhenning": [
+      {
+        "name": "AJ Henning",
+        "team": "Dolphins",
+        "athleteId": "4429053"
+      }
+    ],
     "willsheppard": [
       {
         "name": "Will Sheppard",
@@ -16756,13 +16759,6 @@
         "name": "Tyrique Stevenson Sr.",
         "team": "Dolphins",
         "athleteId": "4426374"
-      }
-    ],
-    "trewatson": [
-      {
-        "name": "Tre Watson",
-        "team": "Dolphins",
-        "athleteId": "4685784"
       }
     ],
     "jordanaddison": [
@@ -16968,13 +16964,6 @@
         "athleteId": "5091793"
       }
     ],
-    "kennydysonjr": [
-      {
-        "name": "Kenny Dyson Jr.",
-        "team": "Vikings",
-        "athleteId": "4574008"
-      }
-    ],
     "jakegolday": [
       {
         "name": "Jake Golday",
@@ -17106,13 +17095,6 @@
         "name": "Jay Ward",
         "team": "Vikings",
         "athleteId": "4568007"
-      }
-    ],
-    "jihadward": [
-      {
-        "name": "Jihad Ward",
-        "team": "Vikings",
-        "athleteId": "3115914"
       }
     ],
     "elijahwilliams": [
@@ -17269,6 +17251,13 @@
         "athleteId": "4688418"
       }
     ],
+    "kennydysonjr": [
+      {
+        "name": "Kenny Dyson Jr.",
+        "team": "Vikings",
+        "athleteId": "4574008"
+      }
+    ],
     "deeeskridge": [
       {
         "name": "Dee Eskridge",
@@ -17330,6 +17319,13 @@
         "name": "Darius Slayton",
         "team": "Vikings",
         "athleteId": "3916945"
+      }
+    ],
+    "jihadward": [
+      {
+        "name": "Jihad Ward",
+        "team": "Vikings",
+        "athleteId": "3115914"
       }
     ],
     "benbrown": [
@@ -17605,13 +17601,6 @@
         "athleteId": "4241720"
       }
     ],
-    "arronmosby": [
-      {
-        "name": "Arron Mosby",
-        "team": "Patriots",
-        "athleteId": "4242996"
-      }
-    ],
     "dariusmuasau": [
       {
         "name": "Darius Muasau",
@@ -17864,6 +17853,13 @@
         "athleteId": "4369466"
       }
     ],
+    "arronmosby": [
+      {
+        "name": "Arron Mosby",
+        "team": "Patriots",
+        "athleteId": "4242996"
+      }
+    ],
     "jeremiahpharmsjr": [
       {
         "name": "Jeremiah Pharms Jr.",
@@ -18051,13 +18047,6 @@
         "name": "Treyton Welch",
         "team": "Saints",
         "athleteId": "4430684"
-      }
-    ],
-    "zamirwhite": [
-      {
-        "name": "Zamir White",
-        "team": "Saints",
-        "athleteId": "4361777"
       }
     ],
     "zachwilson": [
@@ -18424,6 +18413,13 @@
         "athleteId": "5082633"
       }
     ],
+    "zamirwhite": [
+      {
+        "name": "Zamir White",
+        "team": "Saints",
+        "athleteId": "4361777"
+      }
+    ],
     "jonahwilliams": [
       {
         "name": "Jonah Williams",
@@ -18492,6 +18488,13 @@
         "name": "Jake Haener",
         "team": "Giants",
         "athleteId": "4243322"
+      }
+    ],
+    "bryanhudson": [
+      {
+        "name": "Bryan Hudson",
+        "team": "Giants",
+        "athleteId": "4426489"
       }
     ],
     "jalinhyatt": [
@@ -18669,6 +18672,13 @@
         "athleteId": "4429281"
       }
     ],
+    "jarvisbrownleejr": [
+      {
+        "name": "Jarvis Brownlee Jr.",
+        "team": "Giants",
+        "athleteId": "4426817"
+      }
+    ],
     "elijahcampbell": [
       {
         "name": "Elijah Campbell",
@@ -18688,6 +18698,13 @@
         "name": "Trace Ford",
         "team": "Giants",
         "athleteId": "4427207"
+      }
+    ],
+    "chaunceygolston": [
+      {
+        "name": "Chauncey Golston",
+        "team": "Giants",
+        "athleteId": "4036132"
       }
     ],
     "shelbyharris": [
@@ -18823,6 +18840,13 @@
         "athleteId": "4883114"
       }
     ],
+    "bensauls": [
+      {
+        "name": "Ben Sauls",
+        "team": "Giants",
+        "athleteId": "4566158"
+      }
+    ],
     "jordanstout": [
       {
         "name": "Jordan Stout",
@@ -18886,20 +18910,6 @@
         "athleteId": "3929950"
       }
     ],
-    "chaunceygolston": [
-      {
-        "name": "Chauncey Golston",
-        "team": "Giants",
-        "athleteId": "4036132"
-      }
-    ],
-    "bryanhudson": [
-      {
-        "name": "Bryan Hudson",
-        "team": "Giants",
-        "athleteId": "4426489"
-      }
-    ],
     "djjames": [
       {
         "name": "DJ James",
@@ -18933,13 +18943,6 @@
         "name": "Roy Robertson-Harris",
         "team": "Giants",
         "athleteId": "2574891"
-      }
-    ],
-    "jarvisbrownleejr": [
-      {
-        "name": "Jarvis Brownlee Jr.",
-        "team": "Giants",
-        "athleteId": "4426817"
       }
     ],
     "grantfinley": [
@@ -18996,13 +18999,6 @@
         "name": "Jaden Robinson",
         "team": "Giants",
         "athleteId": "4374032"
-      }
-    ],
-    "bensauls": [
-      {
-        "name": "Ben Sauls",
-        "team": "Giants",
-        "athleteId": "4566158"
       }
     ],
     "ryanschernecke": [
@@ -19089,13 +19085,6 @@
         "athleteId": "4685413"
       }
     ],
-    "kohllevao": [
-      {
-        "name": "Kohl Levao",
-        "team": "Jets",
-        "athleteId": "4373951"
-      }
-    ],
     "willlevis": [
       {
         "name": "Will Levis",
@@ -19115,13 +19104,6 @@
         "name": "Armand Membou",
         "team": "Jets",
         "athleteId": "4789907"
-      }
-    ],
-    "jordanmeredith": [
-      {
-        "name": "Jordan Meredith",
-        "team": "Jets",
-        "athleteId": "4076803"
       }
     ],
     "adonaimitchell": [
@@ -19481,6 +19463,13 @@
         "athleteId": "4429005"
       }
     ],
+    "jordanmeredith": [
+      {
+        "name": "Jordan Meredith",
+        "team": "Jets",
+        "athleteId": "4076803"
+      }
+    ],
     "ariansmith": [
       {
         "name": "Arian Smith",
@@ -19542,6 +19531,13 @@
         "name": "Al-Jay Henderson",
         "team": "Jets",
         "athleteId": "4599158"
+      }
+    ],
+    "kohllevao": [
+      {
+        "name": "Kohl Levao",
+        "team": "Jets",
+        "athleteId": "4373951"
       }
     ],
     "natelynn": [
@@ -20349,13 +20345,6 @@
         "athleteId": "4429490"
       }
     ],
-    "sebastiancastro": [
-      {
-        "name": "Sebastian Castro",
-        "team": "Steelers",
-        "athleteId": "4426882"
-      }
-    ],
     "jameldean": [
       {
         "name": "Jamel Dean",
@@ -20375,13 +20364,6 @@
         "name": "Daylen Everette",
         "team": "Steelers",
         "athleteId": "4685327"
-      }
-    ],
-    "kjhenry": [
-      {
-        "name": "KJ Henry",
-        "team": "Steelers",
-        "athleteId": "4360308"
       }
     ],
     "nickherbig": [
@@ -20648,6 +20630,13 @@
         "name": "Kyonte Hamilton",
         "team": "Steelers",
         "athleteId": "4677281"
+      }
+    ],
+    "kjhenry": [
+      {
+        "name": "KJ Henry",
+        "team": "Steelers",
+        "athleteId": "4360308"
       }
     ],
     "isaiahhodgins": [
@@ -21042,13 +21031,6 @@
         "athleteId": "4565200"
       }
     ],
-    "jalenstroman": [
-      {
-        "name": "Jalen Stroman",
-        "team": "49ers",
-        "athleteId": "4683155"
-      }
-    ],
     "jamesthompsonjr": [
       {
         "name": "James Thompson Jr.",
@@ -21320,6 +21302,13 @@
         "name": "Foster Sarell",
         "team": "49ers",
         "athleteId": "4242555"
+      }
+    ],
+    "jalenstroman": [
+      {
+        "name": "Jalen Stroman",
+        "team": "49ers",
+        "athleteId": "4683155"
       }
     ],
     "ajbarner": [
@@ -21798,18 +21787,18 @@
         "athleteId": "4570075"
       }
     ],
+    "mylesbryant": [
+      {
+        "name": "Myles Bryant",
+        "team": "Seahawks",
+        "athleteId": "4039010"
+      }
+    ],
     "michaeldansby": [
       {
         "name": "Michael Dansby",
         "team": "Seahawks",
         "athleteId": "2094390"
-      }
-    ],
-    "jacobdejesus": [
-      {
-        "name": "Jacob De Jesus",
-        "team": "Seahawks",
-        "athleteId": "5155179"
       }
     ],
     "andrefuller": [
@@ -22519,25 +22508,11 @@
         "athleteId": "4360978"
       }
     ],
-    "tyrenmontgomery": [
-      {
-        "name": "Tyren Montgomery",
-        "team": "Titans",
-        "athleteId": "5103197"
-      }
-    ],
     "danmoorejr": [
       {
         "name": "Dan Moore Jr.",
         "team": "Titans",
         "athleteId": "4240920"
-      }
-    ],
-    "kalelmullings": [
-      {
-        "name": "Kalel Mullings",
-        "team": "Titans",
-        "athleteId": "4429121"
       }
     ],
     "kjosborn": [
@@ -22932,11 +22907,25 @@
         "athleteId": "4568699"
       }
     ],
+    "tyrenmontgomery": [
+      {
+        "name": "Tyren Montgomery",
+        "team": "Titans",
+        "athleteId": "5103197"
+      }
+    ],
     "drewmoss": [
       {
         "name": "Drew Moss",
         "team": "Titans",
         "athleteId": "4879480"
+      }
+    ],
+    "kalelmullings": [
+      {
+        "name": "Kalel Mullings",
+        "team": "Titans",
+        "athleteId": "4429121"
       }
     ],
     "jamesprocheii": [
@@ -23035,13 +23024,6 @@
         "name": "Jayden Daniels",
         "team": "Commanders",
         "athleteId": "4426348"
-      }
-    ],
-    "nickdegennaro": [
-      {
-        "name": "Nick DeGennaro",
-        "team": "Commanders",
-        "athleteId": "4692796"
       }
     ],
     "stefondiggs": [
@@ -23210,13 +23192,6 @@
         "name": "Rasul Douglas",
         "team": "Commanders",
         "athleteId": "3943270"
-      }
-    ],
-    "danielekuale": [
-      {
-        "name": "Daniel Ekuale",
-        "team": "Commanders",
-        "athleteId": "3052059"
       }
     ],
     "javontaejeanbaptiste": [
@@ -23471,6 +23446,20 @@
         "athleteId": "4686092"
       }
     ],
+    "nickdegennaro": [
+      {
+        "name": "Nick DeGennaro",
+        "team": "Commanders",
+        "athleteId": "4692796"
+      }
+    ],
+    "danielekuale": [
+      {
+        "name": "Daniel Ekuale",
+        "team": "Commanders",
+        "athleteId": "3052059"
+      }
+    ],
     "juliangoodjones": [
       {
         "name": "Julian Good-Jones",
@@ -23490,6 +23479,13 @@
         "name": "Malik Heath",
         "team": "Commanders",
         "athleteId": "4689334"
+      }
+    ],
+    "jauanjennings": [
+      {
+        "name": "Jauan Jennings",
+        "team": "Commanders",
+        "athleteId": "3886598"
       }
     ],
     "kylekennard": [
@@ -23542,6 +23538,6 @@
       }
     ]
   },
-  "rostersCheckedAt": "2026-12-27T19:46:36.771106+00:00",
+  "rostersCheckedAt": "2026-12-29T01:53:51.419830+00:00",
   "rosterStatus": "ok"
 }
