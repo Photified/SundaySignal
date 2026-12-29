@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-  "lastSuccessfulUpdate": "2026-12-29T01:53:51.419830+00:00",
+  "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+  "lastSuccessfulUpdate": "2026-12-29T09:35:38.006815+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,8 +10,8 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+      "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 3,
       "message": "Feed retrieved successfully"
     },
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+      "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 60,
       "message": "Feed retrieved successfully"
     },
@@ -34,11 +34,11 @@
       "feed": "https://www.cbssports.com/nfl/picks/experts/",
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
-      "status": "ok",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
       "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
       "count": 7,
-      "message": "Public expert selections retrieved"
+      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
     },
     {
       "id": "covers",
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+      "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 10,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -89,11 +89,11 @@
       "kind": "articles",
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
-      "status": "unavailable",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-      "lastSuccessAt": "2026-12-27T00:48:10.559846+00:00",
+      "status": "ok",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+      "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 1,
-      "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
+      "message": "Public expert selections retrieved"
     },
     {
       "id": "rotowire",
@@ -104,13 +104,323 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-      "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00",
+      "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+      "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "0a297ad8b846be3f",
+      "title": "NFL picks, predictions against the spread Week 17: Bears tame Lions; Giants, Steelers and Rams all fall",
+      "url": "https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-17/44854b7c92b2b8789eced791",
+      "publisher": "Sporting News",
+      "sourceId": "sportingnews",
+      "author": "Vinnie Iyer",
+      "publishedAt": "2026-12-29T08:00:01+00:00",
+      "picks": [
+        {
+          "selection": "Bengals -8.5",
+          "market": "Spread",
+          "context": "Game of Midweek: Ravens at Bengals (-8.5 o/u, 51.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bears -4.5",
+          "market": "Spread",
+          "context": "Game of the Week: Lions at Bears (-4.5, 51.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873169",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Chicago Bears",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Jaguars -7.5",
+          "market": "Spread",
+          "context": "Lock of the Week: Jaguars (-7.5, 46.5 o/u) over Commanders",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873160",
+            "startAt": "2027-01-02T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Jaguars",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Jacksonville Jaguars",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Buccaneers +3.5",
+          "market": "Spread",
+          "context": "Upset of the Week: Buccaneers (+3.5, 40.5 o/u) over Rams",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873159",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Rams"
+            ],
+            "matchup": "Los Angeles Rams at Tampa Bay Buccaneers",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Chiefs -7.5",
+          "market": "Spread",
+          "context": "Chiefs (-7.5, 43.5 o/u) at Chargers",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873158",
+            "startAt": "2027-01-03T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Chargers",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Chargers",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Saints -2.5",
+          "market": "Spread",
+          "context": "Saints (-2.5, 44.5 o/u) at Falcons",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873164",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Saints"
+            ],
+            "matchup": "New Orleans Saints at Atlanta Falcons",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Browns -4.5",
+          "market": "Spread",
+          "context": "Colts at Browns (-4.5, 39.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873162",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Cleveland Browns",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Cowboys -2.5",
+          "market": "Spread",
+          "context": "Giants at Cowboys (-2.5, 52.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873165",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Cowboys",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Dallas Cowboys",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Steelers -1.5",
+          "market": "Spread",
+          "context": "Steelers (-1.5, 38.5 o/u) at Titans",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873166",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Steelers"
+            ],
+            "matchup": "Pittsburgh Steelers at Tennessee Titans",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Bills -14.5",
+          "market": "Spread",
+          "context": "Bills (-14.5, 46.5 o/u) at Dolphins",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873161",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Dolphins",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at Miami Dolphins",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Vikings -4.5",
+          "market": "Spread",
+          "context": "Vikings (-4.5, 37.5 o/u) at Jets",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873163",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Jets",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New York Jets",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Seahawks -3.5",
+          "market": "Spread",
+          "context": "Seahawks (-3.5, 45.5 o/u) at Panthers",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873167",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Panthers",
+              "Seahawks"
+            ],
+            "matchup": "Seattle Seahawks at Carolina Panthers",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Raiders -5.5",
+          "market": "Spread",
+          "context": "Raiders (-5.5, 46.5 o/u) at Cardinals",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873168",
+            "startAt": "2027-01-03T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Arizona Cardinals",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "49ers -17.5",
+          "market": "Spread",
+          "context": "Eagles at 49ers (-17.5, 44.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873170",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "49ers",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at San Francisco 49ers",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Broncos -2.5",
+          "market": "Spread",
+          "context": "Broncos (-2.5, 38.5 o/u) at Patriots",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873157",
+            "startAt": "2027-01-04T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Broncos"
+            ],
+            "matchup": "Denver Broncos at New England Patriots",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Packers -3.5",
+          "market": "Spread",
+          "context": "Texans at Packers (-3.5, 43.5 o/u)",
+          "method": "Publisher ATS pick heading and accompanying Pick statement",
+          "event": {
+            "id": "401873171",
+            "startAt": "2027-01-05T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Packers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Green Bay Packers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Lions",
+        "Rams",
+        "Giants",
+        "Steelers"
+      ]
+    },
     {
       "id": "7dbb4e6d0afed096",
       "title": "NFL Playoff Odds After Week 16: Who’s Rising and Falling?",
@@ -148,7 +458,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -171,7 +481,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -208,7 +518,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -231,7 +541,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -254,7 +564,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -297,7 +607,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -320,7 +630,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -361,7 +671,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -378,7 +688,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -395,7 +705,7 @@
               "event": {
                 "id": "401873155",
                 "startAt": "2026-12-29T01:15Z",
-                "state": "in",
+                "state": "post",
                 "teams": [
                   "Lions",
                   "Giants"
@@ -451,7 +761,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3032,7 +3342,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3579,7 +3889,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3619,7 +3929,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3659,7 +3969,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3699,7 +4009,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3739,7 +4049,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3779,7 +4089,7 @@
           "event": {
             "id": "401873155",
             "startAt": "2026-12-29T01:15Z",
-            "state": "in",
+            "state": "post",
             "teams": [
               "Lions",
               "Giants"
@@ -3908,315 +4218,6 @@
       "teams": [
         "Falcons",
         "Buccaneers"
-      ]
-    },
-    {
-      "id": "ae832e5e53625fa5",
-      "title": "NFL picks, predictions against the spread Week 16: Bills bounce Broncos, Bears pound Packers",
-      "url": "https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-16/b5eeddc6c46fd1299434be94",
-      "publisher": "Sporting News",
-      "sourceId": "sportingnews",
-      "author": "Vinnie Iyer",
-      "publishedAt": "2026-12-22T13:24:45+00:00",
-      "picks": [
-        {
-          "selection": "Texans -6.5",
-          "market": "Spread",
-          "context": "Game of Midweek: Texans (-6.5, 36.5 o/u) at Eagles",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bills -3.5",
-          "market": "Spread",
-          "context": "Game of the Week: Bills (-3.5, 51.5 o/u) at Broncos",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873142",
-            "startAt": "2026-12-25T21:30Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at Denver Broncos",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Lions -6.5",
-          "market": "Spread",
-          "context": "Lock of the Week: Lions (-6.5, 49.5 o/u) over Giants",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "in",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Chiefs +2.5",
-          "market": "Spread",
-          "context": "Upset of the Week: Chiefs (+2.5, 47.5 o/u) over 49ers",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873153",
-            "startAt": "2026-12-27T21:25Z",
-            "state": "post",
-            "teams": [
-              "Chiefs",
-              "49ers"
-            ],
-            "matchup": "San Francisco 49ers at Kansas City Chiefs",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bears -3.5",
-          "market": "Spread",
-          "context": "Packers at Bears (-3.5, 49.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Seahawks -3.5",
-          "market": "Spread",
-          "context": "Rams at Seahawks (-3.5, 40.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Bengals -7.5",
-          "market": "Spread",
-          "context": "Bengals (-7.5, 53.5 o/u) at Colts",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Vikings -6.5",
-          "market": "Spread",
-          "context": "Commanders at Vikings (-6.5, 41.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Buccaneers -2.5",
-          "market": "Spread",
-          "context": "Buccaneers (-2.5, 42.5 o/u) at Falcons",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873146",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Falcons",
-              "Buccaneers"
-            ],
-            "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Chargers -4.5",
-          "market": "Spread",
-          "context": "Chargers (-4.5, 41.5 o/u) at Dolphins",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873150",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Dolphins",
-              "Chargers"
-            ],
-            "matchup": "Los Angeles Chargers at Miami Dolphins",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Saints -5.5",
-          "market": "Spread",
-          "context": "Cardinals at Saints (-5.5, 44.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873148",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Saints",
-              "Cardinals"
-            ],
-            "matchup": "Arizona Cardinals at New Orleans Saints",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Jets -3.5",
-          "market": "Spread",
-          "context": "Patriots at Jets (-3.5, 40.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873151",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Jets",
-              "Patriots"
-            ],
-            "matchup": "New England Patriots at New York Jets",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Panthers -1.5",
-          "market": "Spread",
-          "context": "Panthers (-1.5, 43.5 o/u) at Steelers",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873144",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Pittsburgh Steelers",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Ravens -2.5",
-          "market": "Spread",
-          "context": "Browns at Ravens (-2.5, 40.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873149",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Ravens",
-              "Browns"
-            ],
-            "matchup": "Cleveland Browns at Baltimore Ravens",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Raiders -3.5",
-          "market": "Spread",
-          "context": "Titans at Raiders (-3.5, 51.5 o/u)",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873152",
-            "startAt": "2026-12-27T21:05Z",
-            "state": "post",
-            "teams": [
-              "Raiders",
-              "Titans"
-            ],
-            "matchup": "Tennessee Titans at Las Vegas Raiders",
-            "week": 16,
-            "season": 2026
-          }
-        },
-        {
-          "selection": "Jaguars -3.5",
-          "market": "Spread",
-          "context": "Jaguars (-3.5, 54.5 o/u) at Cowboys",
-          "method": "Publisher ATS pick heading and accompanying Pick statement",
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Bills",
-        "Bears",
-        "Broncos",
-        "Packers"
       ]
     },
     {
@@ -4861,18 +4862,6 @@
   "refreshMinutes": 60,
   "games": [
     {
-      "id": "401873155",
-      "startAt": "2026-12-29T01:15Z",
-      "state": "in",
-      "teams": [
-        "Lions",
-        "Giants"
-      ],
-      "matchup": "New York Giants at Detroit Lions",
-      "week": 16,
-      "season": 2026
-    },
-    {
       "id": "401873140",
       "startAt": "2026-12-25T01:15Z",
       "state": "post",
@@ -5049,6 +5038,18 @@
         "Jaguars"
       ],
       "matchup": "Jacksonville Jaguars at Dallas Cowboys",
+      "week": 16,
+      "season": 2026
+    },
+    {
+      "id": "401873155",
+      "startAt": "2026-12-29T01:15Z",
+      "state": "post",
+      "teams": [
+        "Lions",
+        "Giants"
+      ],
+      "matchup": "New York Giants at Detroit Lions",
       "week": 16,
       "season": 2026
     },
@@ -5247,8 +5248,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-29T01:53:51.419830+00:00",
-    "lastSuccessAt": "2026-12-29T01:53:51.419830+00:00"
+    "checkedAt": "2026-12-29T09:35:38.006815+00:00",
+    "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
