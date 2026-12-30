@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-  "lastSuccessfulUpdate": "2026-12-29T23:38:28.214383+00:00",
+  "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+  "lastSuccessfulUpdate": "2026-12-30T06:26:09.164802+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,9 +10,9 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-      "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00",
-      "count": 4,
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+      "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00",
+      "count": 5,
       "message": "Feed retrieved successfully"
     },
     {
@@ -22,8 +22,8 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-      "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+      "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00",
       "count": 54,
       "message": "Feed retrieved successfully"
     },
@@ -35,8 +35,8 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-      "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+      "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00",
       "count": 64,
       "message": "Public expert selections retrieved"
     },
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,9 +62,9 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-      "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00",
-      "count": 10,
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+      "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00",
+      "count": 11,
       "message": "Public expert selections retrieved"
     },
     {
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
       "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,161 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-      "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00",
+      "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+      "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "b1ef798d305f24a4",
+      "title": "Bengals vs Ravens Prediction 12/31/26 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/bengals-vs-ravens-prediction-12-31-26-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "David Racey",
+      "publishedAt": "2026-12-30T03:54:47+00:00",
+      "picks": [
+        {
+          "selection": "Bengals -10.5",
+          "market": "Other",
+          "context": "Bengals vs Ravens Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Ravens",
+        "Bengals"
+      ]
+    },
+    {
+      "id": "627bb4ef32e0a4b4",
+      "title": "49ers vs Eagles Prediction 1/3/27 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/san-francisco-49ers-vs-philadelphia-eagles-prediction-1-3-27-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-30T00:34:56+00:00",
+      "picks": [
+        {
+          "selection": "San Francisco 49ers -17.5",
+          "market": "Other",
+          "context": "49ers vs Eagles Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873170",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "49ers",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at San Francisco 49ers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Eagles",
+        "49ers"
+      ]
+    },
+    {
+      "id": "a1874cb89195b2a3",
+      "title": "Jets vs Vikings Prediction 1/3/27 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/ny-jets-vs-minnesota-vikings-prediction-1-3-27-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-30T00:30:40+00:00",
+      "picks": [
+        {
+          "selection": "New York Jets +4.5",
+          "market": "Spread",
+          "context": "Jets vs Vikings Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873163",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Jets",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New York Jets",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Vikings",
+        "Jets"
+      ]
+    },
+    {
+      "id": "5b5b4b7476d2b2a8",
+      "title": "Browns vs Colts Prediction 1/3/27 NFL Picks Today | Sports Chat Place",
+      "url": "https://sportschatplace.com/nfl-picks/cleveland-browns-vs-indianapolis-colts-prediction-1-3-27-nfl-picks-today/",
+      "publisher": "Sports Chat Place",
+      "sourceId": "sportschat",
+      "author": "Andrew",
+      "publishedAt": "2026-12-30T00:26:47+00:00",
+      "picks": [
+        {
+          "selection": "Cleveland Browns -4.5",
+          "market": "Spread",
+          "context": "Browns vs Colts Prediction",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873162",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Cleveland Browns",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Browns",
+        "Colts"
+      ]
+    },
     {
       "id": "0c4f9ae710e4dddb",
       "title": "NFL Offensive Player of the Year Odds: JSN or Gibbs?",
@@ -134,7 +282,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -174,7 +322,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -214,7 +362,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -254,7 +402,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -294,7 +442,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -334,7 +482,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -374,7 +522,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -414,7 +562,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -454,7 +602,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -494,7 +642,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -534,7 +682,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -574,7 +722,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -614,7 +762,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -654,7 +802,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -694,7 +842,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -734,7 +882,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -774,7 +922,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -814,7 +962,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -854,7 +1002,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -894,7 +1042,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -934,7 +1082,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -974,7 +1122,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1014,7 +1162,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1054,7 +1202,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1094,7 +1242,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1134,7 +1282,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1174,7 +1322,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1214,7 +1362,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1254,7 +1402,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1294,7 +1442,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1334,7 +1482,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1374,7 +1522,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1414,7 +1562,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1454,7 +1602,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1494,7 +1642,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1534,7 +1682,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1574,7 +1722,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1614,7 +1762,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1654,7 +1802,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1694,7 +1842,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1734,7 +1882,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1774,7 +1922,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1814,7 +1962,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1854,7 +2002,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1894,7 +2042,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1934,7 +2082,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1974,7 +2122,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2014,7 +2162,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2054,7 +2202,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2094,7 +2242,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2134,7 +2282,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2174,7 +2322,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2214,7 +2362,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2254,7 +2402,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2294,7 +2442,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2334,7 +2482,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2374,7 +2522,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2414,7 +2562,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2454,7 +2602,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2494,7 +2642,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2534,7 +2682,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2574,7 +2722,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2614,7 +2762,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2654,7 +2802,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-29T23:38:28.214383+00:00",
+      "observedAt": "2026-12-30T06:26:09.164802+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2685,6 +2833,68 @@
         "Packers",
         "Texans"
       ]
+    },
+    {
+      "id": "9e0ea964a4598dd8",
+      "title": "Early NFL Player Props for Week 17: Derrick Henry, Brock Bowers & More",
+      "url": "https://www.sportsbettingdime.com/news/nfl/early-nfl-player-props-week-17-derrick-henry-brock-bowers-2026/",
+      "publisher": "Sports Betting Dime",
+      "sourceId": "sbd",
+      "author": "Brady Trettenero",
+      "publishedAt": "2026-12-29T14:00:00+00:00",
+      "picks": [
+        {
+          "selection": "Derrick Henry under 51.5 rushing yards (55 cents or less at Novig )",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Derrick Henry",
+            "team": "Ravens",
+            "athleteId": "3043078"
+          },
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Brock Bowers over 64.5 receiving yards (my estimated target)",
+          "market": "Props",
+          "context": "",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Brock Bowers",
+            "team": "Raiders",
+            "athleteId": "4432665"
+          },
+          "event": {
+            "id": "401873168",
+            "startAt": "2027-01-03T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Arizona Cardinals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": []
     },
     {
       "id": "ee44ea068792fb89",
@@ -3067,18 +3277,7 @@
             "team": "Giants",
             "athleteId": "4433970"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Cam Skattebo Under 47.5 Rush Yards ( -111 )",
@@ -3090,18 +3289,7 @@
             "team": "Giants",
             "athleteId": "4696981"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -3127,18 +3315,7 @@
           "market": "Spread",
           "context": "NFL Monday Night Football Picks & Predictions: Giants vs. Lions",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Cam Skattebo Under 48.5 Rushing Yards (-113)",
@@ -3150,18 +3327,7 @@
             "team": "Giants",
             "athleteId": "4696981"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Isaiah Likely Over 55.5 Receiving Yards (-114)",
@@ -3173,18 +3339,7 @@
             "team": "Giants",
             "athleteId": "4361050"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -3216,18 +3371,7 @@
             "team": "Giants",
             "athleteId": "4595348"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Detroit Lions First TD Scorer: Jahmyr Gibbs (+165)",
@@ -3239,18 +3383,7 @@
             "team": "Lions",
             "athleteId": "4429795"
           },
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -3280,52 +3413,19 @@
               "selection": "Isaiah Likely 50+ Receiving Yards (-149)",
               "market": "Props",
               "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
-              "event": {
-                "id": "401873155",
-                "startAt": "2026-12-29T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Lions",
-                  "Giants"
-                ],
-                "matchup": "New York Giants at Detroit Lions",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Cam Skattebo 10+ Receiving Yards (-105)",
               "market": "Props",
               "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
-              "event": {
-                "id": "401873155",
-                "startAt": "2026-12-29T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Lions",
-                  "Giants"
-                ],
-                "matchup": "New York Giants at Detroit Lions",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Jared Goff Over 2.5 Rushing Yards (-120)",
               "market": "Props",
               "context": "What Is the Best Same Game Parlay for Giants vs. Lions?",
-              "event": {
-                "id": "401873155",
-                "startAt": "2026-12-29T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Lions",
-                  "Giants"
-                ],
-                "matchup": "New York Giants at Detroit Lions",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -3370,18 +3470,7 @@
           "market": "Spread",
           "context": "Lions vs Giants Injury Report",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873155",
-            "startAt": "2026-12-29T01:15Z",
-            "state": "post",
-            "teams": [
-              "Lions",
-              "Giants"
-            ],
-            "matchup": "New York Giants at Detroit Lions",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -3422,18 +3511,7 @@
           "market": "Props",
           "context": "Jaguars vs Cowboys Player Props for SNF",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -3478,52 +3556,19 @@
               "selection": "Sean Tucker 70+ Rushing Yards (-141)",
               "market": "Props",
               "context": "Tampa Bay Buccaneers at Atlanta Falcons",
-              "event": {
-                "id": "401873146",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Falcons",
-                  "Buccaneers"
-                ],
-                "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Ted Hurst 40+ Receiving Yards (-121)",
               "market": "Props",
               "context": "Tampa Bay Buccaneers at Atlanta Falcons",
-              "event": {
-                "id": "401873146",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Falcons",
-                  "Buccaneers"
-                ],
-                "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Kyle Pitts 45+ Receiving Yards (-112)",
               "market": "Props",
               "context": "Tampa Bay Buccaneers at Atlanta Falcons",
-              "event": {
-                "id": "401873146",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Falcons",
-                  "Buccaneers"
-                ],
-                "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3535,52 +3580,19 @@
               "selection": "Omarion Hampton 70+ Rushing Yards (-119)",
               "market": "Props",
               "context": "Los Angeles Chargers at Miami Dolphins",
-              "event": {
-                "id": "401873150",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Dolphins",
-                  "Chargers"
-                ],
-                "matchup": "Los Angeles Chargers at Miami Dolphins",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Justin Herbert Under 30.5 Passing Attempts (-103)",
               "market": "Props",
               "context": "Los Angeles Chargers at Miami Dolphins",
-              "event": {
-                "id": "401873150",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Dolphins",
-                  "Chargers"
-                ],
-                "matchup": "Los Angeles Chargers at Miami Dolphins",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Greg Dulcich 30+ Receiving Yards (-110)",
               "market": "Props",
               "context": "Los Angeles Chargers at Miami Dolphins",
-              "event": {
-                "id": "401873150",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Dolphins",
-                  "Chargers"
-                ],
-                "matchup": "Los Angeles Chargers at Miami Dolphins",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3592,52 +3604,19 @@
               "selection": "Trey McBride 60+ Receiving Yards (-128)",
               "market": "Props",
               "context": "Arizona Cardinals at New Orleans Saints",
-              "event": {
-                "id": "401873148",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Saints",
-                  "Cardinals"
-                ],
-                "matchup": "Arizona Cardinals at New Orleans Saints",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Harrison Wallace III 50+ Receiving Yards (-140)",
               "market": "Props",
               "context": "Arizona Cardinals at New Orleans Saints",
-              "event": {
-                "id": "401873148",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Saints",
-                  "Cardinals"
-                ],
-                "matchup": "Arizona Cardinals at New Orleans Saints",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Juwan Johnson Over 33.5 Receiving Yards (-114)",
               "market": "Props",
               "context": "Arizona Cardinals at New Orleans Saints",
-              "event": {
-                "id": "401873148",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Saints",
-                  "Cardinals"
-                ],
-                "matchup": "Arizona Cardinals at New Orleans Saints",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3649,52 +3628,19 @@
               "selection": "Rhamondre Stevenson 90+ Rushing + Receiving Yards (-139)",
               "market": "Props",
               "context": "New England Patriots at New York Jets",
-              "event": {
-                "id": "401873151",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Jets",
-                  "Patriots"
-                ],
-                "matchup": "New England Patriots at New York Jets",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Hunter Henry 30+ Receiving Yards (-119)",
               "market": "Props",
               "context": "New England Patriots at New York Jets",
-              "event": {
-                "id": "401873151",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Jets",
-                  "Patriots"
-                ],
-                "matchup": "New England Patriots at New York Jets",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Adonai Mitchell 30+ Receiving Yards (-133)",
               "market": "Props",
               "context": "New England Patriots at New York Jets",
-              "event": {
-                "id": "401873151",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Jets",
-                  "Patriots"
-                ],
-                "matchup": "New England Patriots at New York Jets",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3706,52 +3652,19 @@
               "selection": "Rico Dowdle 40+ Rushing Yards (-104)",
               "market": "Props",
               "context": "Carolina Panthers at Pittsburgh Steelers",
-              "event": {
-                "id": "401873144",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Steelers",
-                  "Panthers"
-                ],
-                "matchup": "Carolina Panthers at Pittsburgh Steelers",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "DK Metcalf 40+ Receiving Yards (-149)",
               "market": "Props",
               "context": "Carolina Panthers at Pittsburgh Steelers",
-              "event": {
-                "id": "401873144",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Steelers",
-                  "Panthers"
-                ],
-                "matchup": "Carolina Panthers at Pittsburgh Steelers",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Chuba Hubbard 20+ Receiving Yards (-106)",
               "market": "Props",
               "context": "Carolina Panthers at Pittsburgh Steelers",
-              "event": {
-                "id": "401873144",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Steelers",
-                  "Panthers"
-                ],
-                "matchup": "Carolina Panthers at Pittsburgh Steelers",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3763,52 +3676,19 @@
               "selection": "Harold Fannin Jr. 50+ Receiving Yards (-130)",
               "market": "Props",
               "context": "Cleveland Browns at Baltimore Ravens",
-              "event": {
-                "id": "401873149",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Ravens",
-                  "Browns"
-                ],
-                "matchup": "Cleveland Browns at Baltimore Ravens",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Shedeur Sanders 25+ Rushing Yards (-148)",
               "market": "Props",
               "context": "Cleveland Browns at Baltimore Ravens",
-              "event": {
-                "id": "401873149",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Ravens",
-                  "Browns"
-                ],
-                "matchup": "Cleveland Browns at Baltimore Ravens",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Justice Hill 20+ Receiving Yards (+108)",
               "market": "Props",
               "context": "Cleveland Browns at Baltimore Ravens",
-              "event": {
-                "id": "401873149",
-                "startAt": "2026-12-27T18:00Z",
-                "state": "post",
-                "teams": [
-                  "Ravens",
-                  "Browns"
-                ],
-                "matchup": "Cleveland Browns at Baltimore Ravens",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3820,52 +3700,19 @@
               "selection": "Tony Pollard 90+ Rushing Yards (-109)",
               "market": "Props",
               "context": "Tennessee Titans at Las Vegas Raiders",
-              "event": {
-                "id": "401873152",
-                "startAt": "2026-12-27T21:05Z",
-                "state": "post",
-                "teams": [
-                  "Raiders",
-                  "Titans"
-                ],
-                "matchup": "Tennessee Titans at Las Vegas Raiders",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Ashton Jeanty Over 36.5 Receiving Yards (-115)",
               "market": "Props",
               "context": "Tennessee Titans at Las Vegas Raiders",
-              "event": {
-                "id": "401873152",
-                "startAt": "2026-12-27T21:05Z",
-                "state": "post",
-                "teams": [
-                  "Raiders",
-                  "Titans"
-                ],
-                "matchup": "Tennessee Titans at Las Vegas Raiders",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Tre Tucker 30+ Receiving Yards (-134)",
               "market": "Props",
               "context": "Tennessee Titans at Las Vegas Raiders",
-              "event": {
-                "id": "401873152",
-                "startAt": "2026-12-27T21:05Z",
-                "state": "post",
-                "teams": [
-                  "Raiders",
-                  "Titans"
-                ],
-                "matchup": "Tennessee Titans at Las Vegas Raiders",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         },
@@ -3877,52 +3724,19 @@
               "selection": "George Kittle 60+ Receiving Yards (-137)",
               "market": "Props",
               "context": "San Francisco 49ers at Kansas City Chiefs",
-              "event": {
-                "id": "401873153",
-                "startAt": "2026-12-27T21:25Z",
-                "state": "post",
-                "teams": [
-                  "Chiefs",
-                  "49ers"
-                ],
-                "matchup": "San Francisco 49ers at Kansas City Chiefs",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Travis Kelce 60+ Receiving Yards (-114)",
               "market": "Props",
               "context": "San Francisco 49ers at Kansas City Chiefs",
-              "event": {
-                "id": "401873153",
-                "startAt": "2026-12-27T21:25Z",
-                "state": "post",
-                "teams": [
-                  "Chiefs",
-                  "49ers"
-                ],
-                "matchup": "San Francisco 49ers at Kansas City Chiefs",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Patrick Mahomes Under 12.5 Rushing Yards (-111)",
               "market": "Props",
               "context": "San Francisco 49ers at Kansas City Chiefs",
-              "event": {
-                "id": "401873153",
-                "startAt": "2026-12-27T21:25Z",
-                "state": "post",
-                "teams": [
-                  "Chiefs",
-                  "49ers"
-                ],
-                "matchup": "San Francisco 49ers at Kansas City Chiefs",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -3951,18 +3765,7 @@
             "team": "Steelers",
             "athleteId": "4038815"
           },
-          "event": {
-            "id": "401873144",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Pittsburgh Steelers",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Elic Ayomanor Anytime Touchdown (+210, FanDuel/Fanatics, 0.75 Units)",
@@ -3974,18 +3777,7 @@
             "team": "Titans",
             "athleteId": "4883647"
           },
-          "event": {
-            "id": "401873152",
-            "startAt": "2026-12-27T21:05Z",
-            "state": "post",
-            "teams": [
-              "Raiders",
-              "Titans"
-            ],
-            "matchup": "Tennessee Titans at Las Vegas Raiders",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Parker Washington Anytime Touchdown (+115, DraftKings)",
@@ -3997,18 +3789,7 @@
             "team": "Jaguars",
             "athleteId": "4432620"
           },
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4036,18 +3817,7 @@
             "team": "Jaguars",
             "athleteId": "4882093"
           },
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Dallas Cowboys First TD Scorer: Dak Prescott (+1300)",
@@ -4059,18 +3829,7 @@
             "team": "Cowboys",
             "athleteId": "2577417"
           },
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Anytime TD Scorer: CeeDee Lamb (-110)",
@@ -4082,18 +3841,7 @@
             "team": "Cowboys",
             "athleteId": "4241389"
           },
-          "event": {
-            "id": "401873154",
-            "startAt": "2026-12-28T01:20Z",
-            "state": "post",
-            "teams": [
-              "Cowboys",
-              "Jaguars"
-            ],
-            "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4123,52 +3871,19 @@
               "selection": "Bhayshul Tuten Over 67.5 Rushing Yards (-110)",
               "market": "Props",
               "context": "Jacksonville Jaguars at Dallas Cowboys",
-              "event": {
-                "id": "401873154",
-                "startAt": "2026-12-28T01:20Z",
-                "state": "post",
-                "teams": [
-                  "Cowboys",
-                  "Jaguars"
-                ],
-                "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "J.K. Dobbins Over 31.5 Rushing Yards (-116)",
               "market": "Props",
               "context": "Jacksonville Jaguars at Dallas Cowboys",
-              "event": {
-                "id": "401873154",
-                "startAt": "2026-12-28T01:20Z",
-                "state": "post",
-                "teams": [
-                  "Cowboys",
-                  "Jaguars"
-                ],
-                "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Parker Washington 70+ Receiving Yards (-134)",
               "market": "Props",
               "context": "Jacksonville Jaguars at Dallas Cowboys",
-              "event": {
-                "id": "401873154",
-                "startAt": "2026-12-28T01:20Z",
-                "state": "post",
-                "teams": [
-                  "Cowboys",
-                  "Jaguars"
-                ],
-                "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -4362,18 +4077,7 @@
             "team": "Raiders",
             "athleteId": "4837248"
           },
-          "event": {
-            "id": "401873152",
-            "startAt": "2026-12-27T21:05Z",
-            "state": "post",
-            "teams": [
-              "Raiders",
-              "Titans"
-            ],
-            "matchup": "Tennessee Titans at Las Vegas Raiders",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Titans QB Cam Ward Over 230.5 Passing Yards (-113 FanDuel)",
@@ -4385,18 +4089,7 @@
             "team": "Titans",
             "athleteId": "4688380"
           },
-          "event": {
-            "id": "401873152",
-            "startAt": "2026-12-27T21:05Z",
-            "state": "post",
-            "teams": [
-              "Raiders",
-              "Titans"
-            ],
-            "matchup": "Tennessee Titans at Las Vegas Raiders",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4404,43 +4097,6 @@
         "Props"
       ],
       "teams": []
-    },
-    {
-      "id": "38fb38ff4b9cc1b5",
-      "title": "Steelers vs Panthers Prediction 12/27/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/steelers-vs-panthers-prediction-12-27-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-27T02:37:14+00:00",
-      "picks": [
-        {
-          "selection": "Pittsburgh Steelers +3",
-          "market": "Spread",
-          "context": "Steelers vs Panthers Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873144",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Pittsburgh Steelers",
-            "week": 16,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Panthers",
-        "Steelers"
-      ]
     },
     {
       "id": "1106fd372fdd670b",
@@ -4456,54 +4112,21 @@
           "market": "Totals",
           "context": "New England Patriots at New York Jets",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873151",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Jets",
-              "Patriots"
-            ],
-            "matchup": "New England Patriots at New York Jets",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Browns +3 and Player Props",
           "market": "Props",
           "context": "Cleveland Browns at Baltimore Ravens",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873149",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Ravens",
-              "Browns"
-            ],
-            "matchup": "Cleveland Browns at Baltimore Ravens",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Panthers -2.5 and Player Props",
           "market": "Props",
           "context": "Carolina Panthers at Pittsburgh Steelers",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873144",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Pittsburgh Steelers",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4531,18 +4154,7 @@
           "market": "Spread",
           "context": "Panthers at Steelers: Betting Odds, Picks, and Predictions for Week 16",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873144",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Steelers",
-              "Panthers"
-            ],
-            "matchup": "Carolina Panthers at Pittsburgh Steelers",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4568,18 +4180,7 @@
           "market": "Props",
           "context": "Washington Commanders at Minnesota Vikings",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Why bet Chig Okonkwo under 3.5 receptions against the Vikings?",
@@ -4591,18 +4192,7 @@
             "team": "Commanders",
             "athleteId": "4360635"
           },
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4640,18 +4230,7 @@
             "team": "Colts",
             "athleteId": "4431459"
           },
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "T.J. Hockenson Over 47.5 Receiving Yards (-115)",
@@ -4663,18 +4242,7 @@
             "team": "Vikings",
             "athleteId": "4036133"
           },
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4702,18 +4270,7 @@
             "team": "Commanders",
             "athleteId": "2976212"
           },
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Jayden Daniels Over 29.5 Pass Attempts (-108 at FanDuel)",
@@ -4725,18 +4282,7 @@
             "team": "Commanders",
             "athleteId": "4426348"
           },
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4766,52 +4312,19 @@
               "selection": "Stefon Diggs Over 41.5 Receiving Yards (-114)",
               "market": "Props",
               "context": "Washington Commanders at Minnesota Vikings",
-              "event": {
-                "id": "401873147",
-                "startAt": "2026-12-27T01:00Z",
-                "state": "post",
-                "teams": [
-                  "Vikings",
-                  "Commanders"
-                ],
-                "matchup": "Washington Commanders at Minnesota Vikings",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Antonio Williams 40+ Receiving Yards (-137)",
               "market": "Props",
               "context": "Washington Commanders at Minnesota Vikings",
-              "event": {
-                "id": "401873147",
-                "startAt": "2026-12-27T01:00Z",
-                "state": "post",
-                "teams": [
-                  "Vikings",
-                  "Commanders"
-                ],
-                "matchup": "Washington Commanders at Minnesota Vikings",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Chigoziem Okonkwo Under 29.5 Receiving Yards (-110)",
               "market": "Props",
               "context": "Washington Commanders at Minnesota Vikings",
-              "event": {
-                "id": "401873147",
-                "startAt": "2026-12-27T01:00Z",
-                "state": "post",
-                "teams": [
-                  "Vikings",
-                  "Commanders"
-                ],
-                "matchup": "Washington Commanders at Minnesota Vikings",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -4838,36 +4351,14 @@
           "market": "Totals",
           "context": "NFL Saturday Picks & Player Props: Bengals vs. Colts",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Cincinnati Bengals -7.5 (-115 at FanDuel)",
           "market": "Spread",
           "context": "NFL Saturday Picks & Player Props: Bengals vs. Colts",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4899,18 +4390,7 @@
             "team": "Bengals",
             "athleteId": "4362628"
           },
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Tee Higgins Anytime Touchdown Scorer (-130)",
@@ -4922,36 +4402,14 @@
             "team": "Bengals",
             "athleteId": "4239993"
           },
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Anthony Richardson Anytime Touchdown Scorer (+150)",
           "market": "Props",
           "context": "NFL Saturday Touchdown Scorer Picks: Bengals vs. Colts",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873145",
-            "startAt": "2026-12-26T21:30Z",
-            "state": "post",
-            "teams": [
-              "Colts",
-              "Bengals"
-            ],
-            "matchup": "Cincinnati Bengals at Indianapolis Colts",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -4981,52 +4439,19 @@
               "selection": "Anthony Richardson Over 50.5 Rushing Yards (-111)",
               "market": "Props",
               "context": "Best Same Game Parlay for Bengals vs. Colts",
-              "event": {
-                "id": "401873145",
-                "startAt": "2026-12-26T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Colts",
-                  "Bengals"
-                ],
-                "matchup": "Cincinnati Bengals at Indianapolis Colts",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Tyler Warren Over 43.5 Receiving Yards (-111)",
               "market": "Props",
               "context": "Best Same Game Parlay for Bengals vs. Colts",
-              "event": {
-                "id": "401873145",
-                "startAt": "2026-12-26T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Colts",
-                  "Bengals"
-                ],
-                "matchup": "Cincinnati Bengals at Indianapolis Colts",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Colts +8.5 (-110)",
               "market": "Spread",
               "context": "Best Same Game Parlay for Bengals vs. Colts",
-              "event": {
-                "id": "401873145",
-                "startAt": "2026-12-26T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Colts",
-                  "Bengals"
-                ],
-                "matchup": "Cincinnati Bengals at Indianapolis Colts",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -5076,43 +4501,6 @@
       ]
     },
     {
-      "id": "3d796d61526e2689",
-      "title": "Vikings vs Commanders Prediction 12/26/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/vikings-vs-commanders-prediction-12-26-26-nfl-picks-today/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Randy Chambers",
-      "publishedAt": "2026-12-26T04:53:24+00:00",
-      "picks": [
-        {
-          "selection": "Minnesota Vikings -7",
-          "market": "Spread",
-          "context": "Vikings vs Commanders Injury Report",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873147",
-            "startAt": "2026-12-27T01:00Z",
-            "state": "post",
-            "teams": [
-              "Vikings",
-              "Commanders"
-            ],
-            "matchup": "Washington Commanders at Minnesota Vikings",
-            "week": 16,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Vikings",
-        "Commanders"
-      ]
-    },
-    {
       "id": "8002fc91697aa574",
       "title": "NFL Football Christmas Day Betting Primer (2026)",
       "url": "https://www.bettingpros.com/articles/nfl-football-christmas-day-betting-primer-2026/",
@@ -5126,54 +4514,21 @@
           "market": "Spread",
           "context": "Green Bay Packers at Chicago Bears",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Broncos +3",
           "market": "Spread",
           "context": "Buffalo Bills at Denver Broncos",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873142",
-            "startAt": "2026-12-25T21:30Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at Denver Broncos",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Under 40.5",
           "market": "Totals",
           "context": "Los Angeles Rams at Seattle Seahawks",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5205,18 +4560,7 @@
             "team": "Seahawks",
             "athleteId": "4430878"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Cooper Kupp to Score an Anytime Touchdown (+380)",
@@ -5228,18 +4572,7 @@
             "team": "Seahawks",
             "athleteId": "2977187"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Colby Parkinson Over 32.5 Receiving Yards (-120)",
@@ -5251,18 +4584,7 @@
             "team": "Rams",
             "athleteId": "4242557"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5293,18 +4615,7 @@
             "team": "Seahawks",
             "athleteId": "4887558"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Konata Mumpfield Anytime Touchdown Scorer ( +295 )",
@@ -5316,18 +4627,7 @@
             "team": "Rams",
             "athleteId": "4710855"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5357,52 +4657,19 @@
               "selection": "Matthew Stafford Under 208.5 Passing Yards (-111)",
               "market": "Props",
               "context": "Best Christmas Day Same Game Parlay for Rams vs. Seahawks",
-              "event": {
-                "id": "401873143",
-                "startAt": "2026-12-26T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Seahawks",
-                  "Rams"
-                ],
-                "matchup": "Los Angeles Rams at Seattle Seahawks",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Sam Darnold Under 221.5 Passing Yards (-112)",
               "market": "Props",
               "context": "Best Christmas Day Same Game Parlay for Rams vs. Seahawks",
-              "event": {
-                "id": "401873143",
-                "startAt": "2026-12-26T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Seahawks",
-                  "Rams"
-                ],
-                "matchup": "Los Angeles Rams at Seattle Seahawks",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "A.J. Barner Over 20.5 Receiving Yards (-109)",
               "market": "Props",
               "context": "Best Christmas Day Same Game Parlay for Rams vs. Seahawks",
-              "event": {
-                "id": "401873143",
-                "startAt": "2026-12-26T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Seahawks",
-                  "Rams"
-                ],
-                "matchup": "Los Angeles Rams at Seattle Seahawks",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -5433,69 +4700,25 @@
               "selection": "Josh Allen 220+ Passing Yards (-186)",
               "market": "Props",
               "context": "Buffalo Bills at Denver Broncos",
-              "event": {
-                "id": "401873142",
-                "startAt": "2026-12-25T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Broncos",
-                  "Bills"
-                ],
-                "matchup": "Buffalo Bills at Denver Broncos",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Ty Johnson Over 15.5 Receiving Yards (-108)",
               "market": "Props",
               "context": "Buffalo Bills at Denver Broncos",
-              "event": {
-                "id": "401873142",
-                "startAt": "2026-12-25T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Broncos",
-                  "Bills"
-                ],
-                "matchup": "Buffalo Bills at Denver Broncos",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "James Cook Over 92.5 Rushing Yards (-110)",
               "market": "Props",
               "context": "Buffalo Bills at Denver Broncos",
-              "event": {
-                "id": "401873142",
-                "startAt": "2026-12-25T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Broncos",
-                  "Bills"
-                ],
-                "matchup": "Buffalo Bills at Denver Broncos",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "RJ Harvey 25+ Receiving Yards (-202)",
               "market": "Props",
               "context": "Buffalo Bills at Denver Broncos",
-              "event": {
-                "id": "401873142",
-                "startAt": "2026-12-25T21:30Z",
-                "state": "post",
-                "teams": [
-                  "Broncos",
-                  "Bills"
-                ],
-                "matchup": "Buffalo Bills at Denver Broncos",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -5522,18 +4745,7 @@
           "market": "Spread",
           "context": "NFL Christmas Day Picks & Best Bets: Bills vs. Broncos",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873142",
-            "startAt": "2026-12-25T21:30Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at Denver Broncos",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Josh Allen Under 241.5 Pass Yards ( -111 )",
@@ -5545,18 +4757,7 @@
             "team": "Bills",
             "athleteId": "3918298"
           },
-          "event": {
-            "id": "401873142",
-            "startAt": "2026-12-25T21:30Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at Denver Broncos",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5583,18 +4784,7 @@
           "market": "Totals",
           "context": "NFL Christmas Day Picks: Packers vs. Bears",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Rome Odunze Under 59.5 Receiving Yards (-110)",
@@ -5606,18 +4796,7 @@
             "team": "Bears",
             "athleteId": "4431299"
           },
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Jonnu Smith Under 15.5 Receiving Yards (-109)",
@@ -5629,18 +4808,7 @@
             "team": "Packers",
             "athleteId": "3054212"
           },
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5690,18 +4858,7 @@
             "team": "Bears",
             "athleteId": "4259545"
           },
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Christian Watson First Touchdown Scorer ( +1000 )",
@@ -5713,18 +4870,7 @@
             "team": "Packers",
             "athleteId": "4248528"
           },
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5755,18 +4901,7 @@
             "team": "Packers",
             "athleteId": "4036378"
           },
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "James Cook First-Half Touchdown (+150)",
@@ -5785,18 +4920,7 @@
             "team": "Seahawks",
             "athleteId": "3912547"
           },
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5819,54 +4943,21 @@
           "market": "Spread",
           "context": "Green Bay Packers at Chicago Bears",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873141",
-            "startAt": "2026-12-25T18:00Z",
-            "state": "post",
-            "teams": [
-              "Bears",
-              "Packers"
-            ],
-            "matchup": "Green Bay Packers at Chicago Bears",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "James Cook Anytime Touchdown and Bills Moneyline (+124 at DraftKings)",
           "market": "Props",
           "context": "Buffalo Bills at Denver Broncos",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873142",
-            "startAt": "2026-12-25T21:30Z",
-            "state": "post",
-            "teams": [
-              "Broncos",
-              "Bills"
-            ],
-            "matchup": "Buffalo Bills at Denver Broncos",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Bet 1: Rams +3.5 (-110 at DraftKings)",
           "market": "Spread",
           "context": "Los Angeles Rams at Seattle Seahawks",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873143",
-            "startAt": "2026-12-26T01:15Z",
-            "state": "post",
-            "teams": [
-              "Seahawks",
-              "Rams"
-            ],
-            "matchup": "Los Angeles Rams at Seattle Seahawks",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -5952,52 +5043,19 @@
               "selection": "C.J. Stroud to Record the Most Passing Yards",
               "market": "Props",
               "context": "Best Christmas Eve Same Game Parlay for Texans vs. Eagles",
-              "event": {
-                "id": "401873140",
-                "startAt": "2026-12-25T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Eagles",
-                  "Texans"
-                ],
-                "matchup": "Houston Texans at Philadelphia Eagles",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Houston Texans 2+ Made Field Goals",
               "market": "Other",
               "context": "Best Christmas Eve Same Game Parlay for Texans vs. Eagles",
-              "event": {
-                "id": "401873140",
-                "startAt": "2026-12-25T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Eagles",
-                  "Texans"
-                ],
-                "matchup": "Houston Texans at Philadelphia Eagles",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             },
             {
               "selection": "Woody Marks 2+ Receptions",
               "market": "Props",
               "context": "Best Christmas Eve Same Game Parlay for Texans vs. Eagles",
-              "event": {
-                "id": "401873140",
-                "startAt": "2026-12-25T01:15Z",
-                "state": "post",
-                "teams": [
-                  "Eagles",
-                  "Texans"
-                ],
-                "matchup": "Houston Texans at Philadelphia Eagles",
-                "week": 16,
-                "season": 2026
-              }
+              "event": null
             }
           ]
         }
@@ -6024,18 +5082,7 @@
           "market": "Totals",
           "context": "NFL Thursday Night Football Betting Primer: Texans at Eagles (Week 16)",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6061,18 +5108,7 @@
           "market": "Props",
           "context": "NFL Anytime & First Touchdown Scorer Picks: Texans vs. Eagles (Thursday Night Football)",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Nico Collins Anytime Touchdown Scorer (+165)",
@@ -6084,18 +5120,7 @@
             "team": "Texans",
             "athleteId": "4258173"
           },
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Tank Bigsby Anytime Touchdown Scorer (+190)",
@@ -6107,18 +5132,7 @@
             "team": "Eagles",
             "athleteId": "4429013"
           },
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6144,36 +5158,14 @@
           "market": "Spread",
           "context": "NFL Thursday Night Football TD Scorers Picks: Texans vs. Eagles",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Over 36.5 ( +135 )",
           "market": "Totals",
           "context": "NFL Thursday Night Football TD Scorers Picks: Texans vs. Eagles",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Jawhar Jordan Over 33.5 rushing yards ( -113 )",
@@ -6185,18 +5177,7 @@
             "team": "Texans",
             "athleteId": "4429939"
           },
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6229,18 +5210,7 @@
             "team": "Texans",
             "athleteId": "4432577"
           },
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         },
         {
           "selection": "Tanner McKee Over 0.5 Interceptions (-134 at DraftKings)",
@@ -6252,18 +5222,7 @@
             "team": "Eagles",
             "athleteId": "4685201"
           },
-          "event": {
-            "id": "401873140",
-            "startAt": "2026-12-25T01:15Z",
-            "state": "post",
-            "teams": [
-              "Eagles",
-              "Texans"
-            ],
-            "matchup": "Houston Texans at Philadelphia Eagles",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6273,43 +5232,6 @@
       "teams": [
         "Eagles",
         "Texans"
-      ]
-    },
-    {
-      "id": "91831b2100e94999",
-      "title": "Browns vs Ravens Prediction 12/27/26 NFL Picks Today | Sports Chat Place",
-      "url": "https://sportschatplace.com/nfl-picks/browns-vs-ravens-prediction-2/",
-      "publisher": "Sports Chat Place",
-      "sourceId": "sportschat",
-      "author": "Nikos Lagouretos",
-      "publishedAt": "2026-12-24T10:10:16+00:00",
-      "picks": [
-        {
-          "selection": "Cleveland Browns +2.5",
-          "market": "Spread",
-          "context": "Cleveland Browns @ Baltimore Ravens Betting Trends: Week 16",
-          "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873149",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Ravens",
-              "Browns"
-            ],
-            "matchup": "Cleveland Browns at Baltimore Ravens",
-            "week": 16,
-            "season": 2026
-          }
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Spread"
-      ],
-      "teams": [
-        "Ravens",
-        "Browns"
       ]
     },
     {
@@ -6344,18 +5266,7 @@
           "market": "Spread",
           "context": "Chiefs vs 49ers Prediction",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873153",
-            "startAt": "2026-12-27T21:25Z",
-            "state": "post",
-            "teams": [
-              "Chiefs",
-              "49ers"
-            ],
-            "matchup": "San Francisco 49ers at Kansas City Chiefs",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6381,18 +5292,7 @@
           "market": "Spread",
           "context": "Jets vs Patriots Prediction",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873151",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Jets",
-              "Patriots"
-            ],
-            "matchup": "New England Patriots at New York Jets",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6418,18 +5318,7 @@
           "market": "Spread",
           "context": "Dolphins vs Chargers Prediction",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873150",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Dolphins",
-              "Chargers"
-            ],
-            "matchup": "Los Angeles Chargers at Miami Dolphins",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6455,18 +5344,7 @@
           "market": "Spread",
           "context": "Tennessee Titans @ Las Vegas Raiders Betting Trends: Week 16",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873152",
-            "startAt": "2026-12-27T21:05Z",
-            "state": "post",
-            "teams": [
-              "Raiders",
-              "Titans"
-            ],
-            "matchup": "Tennessee Titans at Las Vegas Raiders",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6492,18 +5370,7 @@
           "market": "Spread",
           "context": "Arizona Cardinals @ New Orleans Saints Betting Trends: Week 16",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873148",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Saints",
-              "Cardinals"
-            ],
-            "matchup": "Arizona Cardinals at New Orleans Saints",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6529,18 +5396,7 @@
           "market": "Spread",
           "context": "Tampa Bay Buccaneers @ Atlanta Falcons Betting Trends: Week 16",
           "method": "Explicit selection in publisher feed",
-          "event": {
-            "id": "401873146",
-            "startAt": "2026-12-27T18:00Z",
-            "state": "post",
-            "teams": [
-              "Falcons",
-              "Buccaneers"
-            ],
-            "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-            "week": 16,
-            "season": 2026
-          }
+          "event": null
         }
       ],
       "parlays": [],
@@ -6733,198 +5589,6 @@
   "refreshMinutes": 60,
   "games": [
     {
-      "id": "401873140",
-      "startAt": "2026-12-25T01:15Z",
-      "state": "post",
-      "teams": [
-        "Eagles",
-        "Texans"
-      ],
-      "matchup": "Houston Texans at Philadelphia Eagles",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873141",
-      "startAt": "2026-12-25T18:00Z",
-      "state": "post",
-      "teams": [
-        "Bears",
-        "Packers"
-      ],
-      "matchup": "Green Bay Packers at Chicago Bears",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873142",
-      "startAt": "2026-12-25T21:30Z",
-      "state": "post",
-      "teams": [
-        "Broncos",
-        "Bills"
-      ],
-      "matchup": "Buffalo Bills at Denver Broncos",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873143",
-      "startAt": "2026-12-26T01:15Z",
-      "state": "post",
-      "teams": [
-        "Seahawks",
-        "Rams"
-      ],
-      "matchup": "Los Angeles Rams at Seattle Seahawks",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873145",
-      "startAt": "2026-12-26T21:30Z",
-      "state": "post",
-      "teams": [
-        "Colts",
-        "Bengals"
-      ],
-      "matchup": "Cincinnati Bengals at Indianapolis Colts",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873147",
-      "startAt": "2026-12-27T01:00Z",
-      "state": "post",
-      "teams": [
-        "Vikings",
-        "Commanders"
-      ],
-      "matchup": "Washington Commanders at Minnesota Vikings",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873146",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Falcons",
-        "Buccaneers"
-      ],
-      "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873150",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Dolphins",
-        "Chargers"
-      ],
-      "matchup": "Los Angeles Chargers at Miami Dolphins",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873148",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Saints",
-        "Cardinals"
-      ],
-      "matchup": "Arizona Cardinals at New Orleans Saints",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873151",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Jets",
-        "Patriots"
-      ],
-      "matchup": "New England Patriots at New York Jets",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873144",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Steelers",
-        "Panthers"
-      ],
-      "matchup": "Carolina Panthers at Pittsburgh Steelers",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873149",
-      "startAt": "2026-12-27T18:00Z",
-      "state": "post",
-      "teams": [
-        "Ravens",
-        "Browns"
-      ],
-      "matchup": "Cleveland Browns at Baltimore Ravens",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873152",
-      "startAt": "2026-12-27T21:05Z",
-      "state": "post",
-      "teams": [
-        "Raiders",
-        "Titans"
-      ],
-      "matchup": "Tennessee Titans at Las Vegas Raiders",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873153",
-      "startAt": "2026-12-27T21:25Z",
-      "state": "post",
-      "teams": [
-        "Chiefs",
-        "49ers"
-      ],
-      "matchup": "San Francisco 49ers at Kansas City Chiefs",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873154",
-      "startAt": "2026-12-28T01:20Z",
-      "state": "post",
-      "teams": [
-        "Cowboys",
-        "Jaguars"
-      ],
-      "matchup": "Jacksonville Jaguars at Dallas Cowboys",
-      "week": 16,
-      "season": 2026
-    },
-    {
-      "id": "401873155",
-      "startAt": "2026-12-29T01:15Z",
-      "state": "post",
-      "teams": [
-        "Lions",
-        "Giants"
-      ],
-      "matchup": "New York Giants at Detroit Lions",
-      "week": 16,
-      "season": 2026
-    },
-    {
       "id": "401873156",
       "startAt": "2027-01-01T01:15Z",
       "state": "pre",
@@ -7115,12 +5779,204 @@
       "matchup": "Houston Texans at Green Bay Packers",
       "week": 17,
       "season": 2026
+    },
+    {
+      "id": "401873181",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Bills",
+        "Jets"
+      ],
+      "matchup": "New York Jets at Buffalo Bills",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873174",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Bengals",
+        "Browns"
+      ],
+      "matchup": "Cleveland Browns at Cincinnati Bengals",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873179",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Broncos",
+        "Chargers"
+      ],
+      "matchup": "Los Angeles Chargers at Denver Broncos",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873176",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Packers",
+        "Lions"
+      ],
+      "matchup": "Detroit Lions at Green Bay Packers",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873177",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Colts",
+        "Jaguars"
+      ],
+      "matchup": "Jacksonville Jaguars at Indianapolis Colts",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873178",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Chiefs",
+        "Raiders"
+      ],
+      "matchup": "Las Vegas Raiders at Kansas City Chiefs",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873185",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Rams",
+        "Seahawks"
+      ],
+      "matchup": "Seattle Seahawks at Los Angeles Rams",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873173",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Vikings",
+        "Bears"
+      ],
+      "matchup": "Chicago Bears at Minnesota Vikings",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873180",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Patriots",
+        "Dolphins"
+      ],
+      "matchup": "Miami Dolphins at New England Patriots",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873186",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Saints",
+        "Buccaneers"
+      ],
+      "matchup": "Tampa Bay Buccaneers at New Orleans Saints",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873182",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Giants",
+        "Eagles"
+      ],
+      "matchup": "Philadelphia Eagles at New York Giants",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873184",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Cardinals",
+        "49ers"
+      ],
+      "matchup": "San Francisco 49ers at Arizona Cardinals",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873175",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Commanders",
+        "Cowboys"
+      ],
+      "matchup": "Dallas Cowboys at Washington Commanders",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873172",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Panthers",
+        "Falcons"
+      ],
+      "matchup": "Atlanta Falcons at Carolina Panthers",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873183",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Ravens",
+        "Steelers"
+      ],
+      "matchup": "Pittsburgh Steelers at Baltimore Ravens",
+      "week": 18,
+      "season": 2026
+    },
+    {
+      "id": "401873187",
+      "startAt": "2027-01-10T05:00Z",
+      "state": "pre",
+      "teams": [
+        "Texans",
+        "Titans"
+      ],
+      "matchup": "Tennessee Titans at Houston Texans",
+      "week": 18,
+      "season": 2026
     }
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-29T23:38:28.214383+00:00",
-    "lastSuccessAt": "2026-12-29T23:38:28.214383+00:00"
+    "checkedAt": "2026-12-30T06:26:09.164802+00:00",
+    "lastSuccessAt": "2026-12-30T06:26:09.164802+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
@@ -7170,13 +6026,6 @@
         "name": "Simi Fehoko",
         "team": "Cardinals",
         "athleteId": "4360739"
-      }
-    ],
-    "jeromeford": [
-      {
-        "name": "Jerome Ford",
-        "team": "Cardinals",
-        "athleteId": "4372019"
       }
     ],
     "joshfryar": [
@@ -7347,13 +6196,6 @@
         "athleteId": "4249739"
       }
     ],
-    "jaredharrisonhunte": [
-      {
-        "name": "Jared Harrison-Hunte",
-        "team": "Cardinals",
-        "athleteId": "4427401"
-      }
-    ],
     "kalenking": [
       {
         "name": "Kalen King",
@@ -7387,6 +6229,13 @@
         "name": "Walter Nolen III",
         "team": "Cardinals",
         "athleteId": "4685503"
+      }
+    ],
+    "cameronrobertson": [
+      {
+        "name": "Cameron Robertson",
+        "team": "Cardinals",
+        "athleteId": "4900789"
       }
     ],
     "dariusrobinson": [
@@ -7557,6 +6406,13 @@
         "athleteId": "3886633"
       }
     ],
+    "jaredharrisonhunte": [
+      {
+        "name": "Jared Harrison-Hunte",
+        "team": "Cardinals",
+        "athleteId": "4427401"
+      }
+    ],
     "willjohnson": [
       {
         "name": "Will Johnson",
@@ -7655,6 +6511,13 @@
         "athleteId": "4689989"
       }
     ],
+    "elliottbrown": [
+      {
+        "name": "Elliott Brown",
+        "team": "Cardinals",
+        "athleteId": "4240826"
+      }
+    ],
     "phillipdorsettii": [
       {
         "name": "Phillip Dorsett II",
@@ -7711,13 +6574,6 @@
         "athleteId": "4570084"
       }
     ],
-    "cameronrobertson": [
-      {
-        "name": "Cameron Robertson",
-        "team": "Cardinals",
-        "athleteId": "4900789"
-      }
-    ],
     "jamareesalyer": [
       {
         "name": "Jamaree Salyer",
@@ -7737,6 +6593,13 @@
         "name": "Bradyn Swinson",
         "team": "Cardinals",
         "athleteId": "4431424"
+      }
+    ],
+    "jaytoia": [
+      {
+        "name": "Jay Toia",
+        "team": "Cardinals",
+        "athleteId": "4431603"
       }
     ],
     "damonicwilliams": [
@@ -7940,13 +6803,6 @@
         "name": "Brian Asamoah II",
         "team": "Falcons",
         "athleteId": "4360255"
-      }
-    ],
-    "billybowmanjr": [
-      {
-        "name": "Billy Bowman Jr.",
-        "team": "Falcons",
-        "athleteId": "4431194"
       }
     ],
     "sydneybrown": [
@@ -8157,6 +7013,13 @@
         "name": "JD Bertrand",
         "team": "Falcons",
         "athleteId": "4428872"
+      }
+    ],
+    "billybowmanjr": [
+      {
+        "name": "Billy Bowman Jr.",
+        "team": "Falcons",
+        "athleteId": "4431194"
       }
     ],
     "divinedeablo": [
@@ -8516,6 +7379,13 @@
         "athleteId": "3052101"
       }
     ],
+    "rayshaunbenny": [
+      {
+        "name": "Rayshaun Benny",
+        "team": "Ravens",
+        "athleteId": "4432661"
+      }
+    ],
     "teddyebuchanan": [
       {
         "name": "Teddye Buchanan",
@@ -8542,13 +7412,6 @@
         "name": "Kyle Hamilton",
         "team": "Ravens",
         "athleteId": "4575517"
-      }
-    ],
-    "jaylinnhawkins": [
-      {
-        "name": "Jaylinn Hawkins",
-        "team": "Ravens",
-        "athleteId": "3858276"
       }
     ],
     "jayhigginsiv": [
@@ -8591,6 +7454,13 @@
         "name": "Travis Jones",
         "team": "Ravens",
         "athleteId": "4362139"
+      }
+    ],
+    "bilhalkone": [
+      {
+        "name": "Bilhal Kone",
+        "team": "Ravens",
+        "athleteId": "5083656"
       }
     ],
     "nnamdimadubuike": [
@@ -8719,6 +7589,13 @@
         "athleteId": "4683188"
       }
     ],
+    "jaylinnhawkins": [
+      {
+        "name": "Jaylinn Hawkins",
+        "team": "Ravens",
+        "athleteId": "3858276"
+      }
+    ],
     "treyhendrickson": [
       {
         "name": "Trey Hendrickson",
@@ -8745,13 +7622,6 @@
         "name": "John Jenkins",
         "team": "Ravens",
         "athleteId": "15846"
-      }
-    ],
-    "bilhalkone": [
-      {
-        "name": "Bilhal Kone",
-        "team": "Ravens",
-        "athleteId": "5083656"
       }
     ],
     "dannypinter": [
@@ -8803,13 +7673,6 @@
         "athleteId": "4046707"
       }
     ],
-    "rayshaunbenny": [
-      {
-        "name": "Rayshaun Benny",
-        "team": "Ravens",
-        "athleteId": "4432661"
-      }
-    ],
     "camgill": [
       {
         "name": "Cam Gill",
@@ -8822,13 +7685,6 @@
         "name": "Carl Jones",
         "team": "Ravens",
         "athleteId": "4569428"
-      }
-    ],
-    "michaeljordan": [
-      {
-        "name": "Michael Jordan",
-        "team": "Ravens",
-        "athleteId": "4040622"
       }
     ],
     "gagelarvadain": [
@@ -10523,13 +9379,6 @@
         "athleteId": "4709983"
       }
     ],
-    "earnestbrowniv": [
-      {
-        "name": "Earnest Brown IV",
-        "team": "Bears",
-        "athleteId": "4242292"
-      }
-    ],
     "joshbutler": [
       {
         "name": "Josh Butler",
@@ -10584,6 +9433,13 @@
         "name": "Wayne Matthews III",
         "team": "Bears",
         "athleteId": "4684963"
+      }
+    ],
+    "mattmilano": [
+      {
+        "name": "Matt Milano",
+        "team": "Bears",
+        "athleteId": "3046287"
       }
     ],
     "scottymiller": [
@@ -11069,6 +9925,13 @@
         "athleteId": "4426992"
       }
     ],
+    "jalendavis": [
+      {
+        "name": "Jalen Davis",
+        "team": "Bengals",
+        "athleteId": "3125356"
+      }
+    ],
     "buddupree": [
       {
         "name": "Bud Dupree",
@@ -11328,6 +10191,13 @@
         "athleteId": "4433963"
       }
     ],
+    "krysbarnes": [
+      {
+        "name": "Krys Barnes",
+        "team": "Browns",
+        "athleteId": "4035817"
+      }
+    ],
     "derekbarnett": [
       {
         "name": "Derek Barnett",
@@ -11347,13 +10217,6 @@
         "name": "Tyson Campbell",
         "team": "Browns",
         "athleteId": "4379397"
-      }
-    ],
-    "maliekcollins": [
-      {
-        "name": "Maliek Collins",
-        "team": "Browns",
-        "athleteId": "3040471"
       }
     ],
     "grantdelpit": [
@@ -11529,6 +10392,13 @@
         "athleteId": "2515270"
       }
     ],
+    "maliekcollins": [
+      {
+        "name": "Maliek Collins",
+        "team": "Browns",
+        "athleteId": "3040471"
+      }
+    ],
     "kaliadavis": [
       {
         "name": "Kalia Davis",
@@ -11592,13 +10462,6 @@
         "athleteId": "4570119"
       }
     ],
-    "krysbarnes": [
-      {
-        "name": "Krys Barnes",
-        "team": "Browns",
-        "athleteId": "4035817"
-      }
-    ],
     "michaelcoatsjr": [
       {
         "name": "Michael Coats Jr.",
@@ -11660,6 +10523,13 @@
         "name": "Germaine Pratt",
         "team": "Browns",
         "athleteId": "3116724"
+      }
+    ],
+    "chrissmith": [
+      {
+        "name": "Chris Smith",
+        "team": "Browns",
+        "athleteId": "4367835"
       }
     ],
     "jayviarsuggs": [
@@ -12873,13 +11743,6 @@
         "athleteId": "3116136"
       }
     ],
-    "luckyjackson": [
-      {
-        "name": "Lucky Jackson",
-        "team": "Lions",
-        "athleteId": "3915802"
-      }
-    ],
     "samlaporta": [
       {
         "name": "Sam LaPorta",
@@ -12969,13 +11832,6 @@
         "name": "Jameson Williams",
         "team": "Lions",
         "athleteId": "4426388"
-      }
-    ],
-    "cedrickwilsonjr": [
-      {
-        "name": "Cedrick Wilson Jr.",
-        "team": "Lions",
-        "athleteId": "4036335"
       }
     ],
     "brockwright": [
@@ -13335,6 +12191,13 @@
         "athleteId": "3895840"
       }
     ],
+    "luckyjackson": [
+      {
+        "name": "Lucky Jackson",
+        "team": "Lions",
+        "athleteId": "3915802"
+      }
+    ],
     "aidankeanaaina": [
       {
         "name": "Aidan Keanaaina",
@@ -13424,6 +12287,13 @@
         "name": "Nick Whiteside",
         "team": "Lions",
         "athleteId": "5143915"
+      }
+    ],
+    "cedrickwilsonjr": [
+      {
+        "name": "Cedrick Wilson Jr.",
+        "team": "Lions",
+        "athleteId": "4036335"
       }
     ],
     "tannerarkin": [
@@ -13895,13 +12765,6 @@
         "athleteId": "4429466"
       }
     ],
-    "mohamouddiabate": [
-      {
-        "name": "Mohamoud Diabate",
-        "team": "Packers",
-        "athleteId": "4567403"
-      }
-    ],
     "kennyfletcherjr": [
       {
         "name": "Kenny Fletcher Jr.",
@@ -13970,6 +12833,13 @@
         "name": "Quincy Skinner Jr.",
         "team": "Packers",
         "athleteId": "4572380"
+      }
+    ],
+    "zelmarvedder": [
+      {
+        "name": "Zelmar Vedder",
+        "team": "Packers",
+        "athleteId": "5083530"
       }
     ],
     "dillonwade": [
@@ -15078,6 +13948,13 @@
         "athleteId": "5153650"
       }
     ],
+    "jimmyciarlo": [
+      {
+        "name": "Jimmy Ciarlo",
+        "team": "Colts",
+        "athleteId": "4689804"
+      }
+    ],
     "mecolehardmanjr": [
       {
         "name": "Mecole Hardman Jr.",
@@ -15132,13 +14009,6 @@
         "name": "Nolan Rucci",
         "team": "Colts",
         "athleteId": "4431587"
-      }
-    ],
-    "cameronsample": [
-      {
-        "name": "Cameron Sample",
-        "team": "Colts",
-        "athleteId": "4243923"
       }
     ],
     "danielscott": [
@@ -15244,6 +14114,13 @@
         "name": "Travis Hunter",
         "team": "Jaguars",
         "athleteId": "4685415"
+      }
+    ],
+    "michaeljordan": [
+      {
+        "name": "Michael Jordan",
+        "team": "Jaguars",
+        "athleteId": "4040622"
       }
     ],
     "tannerkoziol": [
@@ -15370,13 +14247,6 @@
         "name": "Jordan Davis",
         "team": "Jaguars",
         "athleteId": "4381558"
-      }
-    ],
-    "dennisgardeck": [
-      {
-        "name": "Dennis Gardeck",
-        "team": "Jaguars",
-        "athleteId": "4334300"
       }
     ],
     "davongodchaux": [
@@ -15578,6 +14448,13 @@
         "name": "Zach Durfee",
         "team": "Jaguars",
         "athleteId": "5121433"
+      }
+    ],
+    "dennisgardeck": [
+      {
+        "name": "Dennis Gardeck",
+        "team": "Jaguars",
+        "athleteId": "4334300"
       }
     ],
     "bjgreenii": [
@@ -16311,6 +15188,13 @@
         "name": "D'Arco Perkins-McAllister",
         "team": "Chiefs",
         "athleteId": "4880312"
+      }
+    ],
+    "justinreid": [
+      {
+        "name": "Justin Reid",
+        "team": "Chiefs",
+        "athleteId": "3931399"
       }
     ],
     "cameronross": [
@@ -17244,13 +16128,6 @@
         "athleteId": "4432571"
       }
     ],
-    "teairtart": [
-      {
-        "name": "Teair Tart",
-        "team": "Chargers",
-        "athleteId": "4374269"
-      }
-    ],
     "dalvintomlinson": [
       {
         "name": "Dalvin Tomlinson",
@@ -17349,6 +16226,13 @@
         "athleteId": "4242283"
       }
     ],
+    "teairtart": [
+      {
+        "name": "Teair Tart",
+        "team": "Chargers",
+        "athleteId": "4374269"
+      }
+    ],
     "bransontaylor": [
       {
         "name": "Branson Taylor",
@@ -17377,18 +16261,18 @@
         "athleteId": "4685272"
       }
     ],
+    "chiefborders": [
+      {
+        "name": "Chief Borders",
+        "team": "Chargers",
+        "athleteId": "4600388"
+      }
+    ],
     "zionchildress": [
       {
         "name": "Zion Childress",
         "team": "Chargers",
         "athleteId": "4685841"
-      }
-    ],
-    "juniorcolson": [
-      {
-        "name": "Junior Colson",
-        "team": "Chargers",
-        "athleteId": "4431212"
       }
     ],
     "kaiirelam": [
@@ -17445,13 +16329,6 @@
         "name": "Terry Webb",
         "team": "Chargers",
         "athleteId": "5152226"
-      }
-    ],
-    "ianwheeler": [
-      {
-        "name": "Ian Wheeler",
-        "team": "Chargers",
-        "athleteId": "4579554"
       }
     ],
     "tutuatwell": [
@@ -18241,25 +17118,11 @@
         "athleteId": "4426446"
       }
     ],
-    "carloswashingtonjr": [
-      {
-        "name": "Carlos Washington Jr.",
-        "team": "Dolphins",
-        "athleteId": "4248425"
-      }
-    ],
     "trewatson": [
       {
         "name": "Tre Watson",
         "team": "Dolphins",
         "athleteId": "4685784"
-      }
-    ],
-    "malikwillis": [
-      {
-        "name": "Malik Willis",
-        "team": "Dolphins",
-        "athleteId": "4242512"
       }
     ],
     "jaylenwright": [
@@ -18367,6 +17230,13 @@
         "athleteId": "4879212"
       }
     ],
+    "jaydenprice": [
+      {
+        "name": "Jayden Price",
+        "team": "Dolphins",
+        "athleteId": "4383391"
+      }
+    ],
     "choprobinson": [
       {
         "name": "Chop Robinson",
@@ -18379,13 +17249,6 @@
         "name": "Jacob Rodriguez",
         "team": "Dolphins",
         "athleteId": "4566094"
-      }
-    ],
-    "jaylinsimpson": [
-      {
-        "name": "Jaylin Simpson",
-        "team": "Dolphins",
-        "athleteId": "4567225"
       }
     ],
     "michaeltaaffe": [
@@ -18528,6 +17391,13 @@
         "athleteId": "3057956"
       }
     ],
+    "jaylinsimpson": [
+      {
+        "name": "Jaylin Simpson",
+        "team": "Dolphins",
+        "athleteId": "4567225"
+      }
+    ],
     "seydoutraore": [
       {
         "name": "Seydou Traore",
@@ -18547,6 +17417,13 @@
         "name": "Malik Washington",
         "team": "Dolphins",
         "athleteId": "4569603"
+      }
+    ],
+    "malikwillis": [
+      {
+        "name": "Malik Willis",
+        "team": "Dolphins",
+        "athleteId": "4242512"
       }
     ],
     "liamanderson": [
@@ -18617,6 +17494,13 @@
         "name": "AJ Henning",
         "team": "Dolphins",
         "athleteId": "4429053"
+      }
+    ],
+    "markperry": [
+      {
+        "name": "Mark Perry",
+        "team": "Dolphins",
+        "athleteId": "4428223"
       }
     ],
     "willsheppard": [
@@ -19732,6 +18616,13 @@
         "athleteId": "4242996"
       }
     ],
+    "eliasneal": [
+      {
+        "name": "Elias Neal",
+        "team": "Patriots",
+        "athleteId": "4428098"
+      }
+    ],
     "jeremiahpharmsjr": [
       {
         "name": "Jeremiah Pharms Jr.",
@@ -19744,13 +18635,6 @@
         "name": "Greg Van Roten",
         "team": "Patriots",
         "athleteId": "15718"
-      }
-    ],
-    "kindlevildor": [
-      {
-        "name": "Kindle Vildor",
-        "team": "Patriots",
-        "athleteId": "4036651"
       }
     ],
     "kelvinbanksjr": [
@@ -20215,6 +19099,13 @@
         "athleteId": "4372758"
       }
     ],
+    "milesbattle": [
+      {
+        "name": "Miles Battle",
+        "team": "Saints",
+        "athleteId": "4372413"
+      }
+    ],
     "jaydonblue": [
       {
         "name": "Jaydon Blue",
@@ -20257,13 +19148,6 @@
         "athleteId": "4426507"
       }
     ],
-    "jaydenprice": [
-      {
-        "name": "Jayden Price",
-        "team": "Saints",
-        "athleteId": "4383391"
-      }
-    ],
     "kyreserowan": [
       {
         "name": "Kyrese Rowan",
@@ -20283,6 +19167,13 @@
         "name": "Evan Svoboda",
         "team": "Saints",
         "athleteId": "5082633"
+      }
+    ],
+    "trevianthomas": [
+      {
+        "name": "Trevian Thomas",
+        "team": "Saints",
+        "athleteId": "4570633"
       }
     ],
     "zamirwhite": [
@@ -20544,13 +19435,6 @@
         "athleteId": "4429281"
       }
     ],
-    "jarvisbrownleejr": [
-      {
-        "name": "Jarvis Brownlee Jr.",
-        "team": "Giants",
-        "athleteId": "4426817"
-      }
-    ],
     "elijahcampbell": [
       {
         "name": "Elijah Campbell",
@@ -20712,13 +19596,6 @@
         "athleteId": "4883114"
       }
     ],
-    "bensauls": [
-      {
-        "name": "Ben Sauls",
-        "team": "Giants",
-        "athleteId": "4566158"
-      }
-    ],
     "jordanstout": [
       {
         "name": "Jordan Stout",
@@ -20817,6 +19694,13 @@
         "athleteId": "2574891"
       }
     ],
+    "jarvisbrownleejr": [
+      {
+        "name": "Jarvis Brownlee Jr.",
+        "team": "Giants",
+        "athleteId": "4426817"
+      }
+    ],
     "grantfinley": [
       {
         "name": "Grant Finley",
@@ -20871,6 +19755,13 @@
         "name": "Jaden Robinson",
         "team": "Giants",
         "athleteId": "4374032"
+      }
+    ],
+    "bensauls": [
+      {
+        "name": "Ben Sauls",
+        "team": "Giants",
+        "athleteId": "4566158"
       }
     ],
     "ryanschernecke": [
@@ -21678,6 +20569,13 @@
         "athleteId": "4240456"
       }
     ],
+    "juniorcolson": [
+      {
+        "name": "Junior Colson",
+        "team": "Eagles",
+        "athleteId": "4431212"
+      }
+    ],
     "cooperdejean": [
       {
         "name": "Cooper DeJean",
@@ -21797,13 +20695,6 @@
         "athleteId": "4426331"
       }
     ],
-    "jeremiahtrotterjr": [
-      {
-        "name": "Jeremiah Trotter Jr.",
-        "team": "Eagles",
-        "athleteId": "4432777"
-      }
-    ],
     "zionwilson": [
       {
         "name": "Zion Wilson",
@@ -21902,6 +20793,13 @@
         "athleteId": "4250510"
       }
     ],
+    "jeremiahtrotterjr": [
+      {
+        "name": "Jeremiah Trotter Jr.",
+        "team": "Eagles",
+        "athleteId": "4432777"
+      }
+    ],
     "dontayvionwicks": [
       {
         "name": "Dontayvion Wicks",
@@ -21944,6 +20842,13 @@
         "athleteId": "4426921"
       }
     ],
+    "beauxcollins": [
+      {
+        "name": "Beaux Collins",
+        "team": "Eagles",
+        "athleteId": "4431210"
+      }
+    ],
     "lekifotu": [
       {
         "name": "Leki Fotu",
@@ -21956,6 +20861,13 @@
         "name": "Jake Majors",
         "team": "Eagles",
         "athleteId": "4430814"
+      }
+    ],
+    "adrianmartinez": [
+      {
+        "name": "Adrian Martinez",
+        "team": "Eagles",
+        "athleteId": "4361182"
       }
     ],
     "evanneal": [
@@ -22469,13 +21381,6 @@
         "athleteId": "4035656"
       }
     ],
-    "michaelbadgley": [
-      {
-        "name": "Michael Badgley",
-        "team": "Steelers",
-        "athleteId": "3123052"
-      }
-    ],
     "kylerbaugh": [
       {
         "name": "Kyler Baugh",
@@ -22488,6 +21393,13 @@
         "name": "AJ Finley",
         "team": "Steelers",
         "athleteId": "4427190"
+      }
+    ],
+    "jjgalbreath": [
+      {
+        "name": "JJ Galbreath",
+        "team": "Steelers",
+        "athleteId": "4695800"
       }
     ],
     "artgreen": [
@@ -22516,6 +21428,13 @@
         "name": "Isaiah Hodgins",
         "team": "Steelers",
         "athleteId": "4242540"
+      }
+    ],
+    "dshawnjamison": [
+      {
+        "name": "D'Shawn Jamison",
+        "team": "Steelers",
+        "athleteId": "4362082"
       }
     ],
     "stevenjones": [
@@ -24359,6 +23278,13 @@
         "athleteId": "4258181"
       }
     ],
+    "justinjoly": [
+      {
+        "name": "Justin Joly",
+        "team": "Titans",
+        "athleteId": "4912052"
+      }
+    ],
     "jclatham": [
       {
         "name": "JC Latham",
@@ -24371,13 +23297,6 @@
         "name": "Atonio Mafi",
         "team": "Titans",
         "athleteId": "4367202"
-      }
-    ],
-    "davidmartinrobinson": [
-      {
-        "name": "David Martin-Robinson",
-        "team": "Titans",
-        "athleteId": "4360978"
       }
     ],
     "danmoorejr": [
@@ -24527,6 +23446,13 @@
         "athleteId": "4429834"
       }
     ],
+    "erickhallettii": [
+      {
+        "name": "Erick Hallett II",
+        "team": "Titans",
+        "athleteId": "4373320"
+      }
+    ],
     "anthonyhilljr": [
       {
         "name": "Anthony Hill Jr.",
@@ -24604,13 +23530,6 @@
         "athleteId": "4429142"
       }
     ],
-    "alontaetaylor": [
-      {
-        "name": "Alontae Taylor",
-        "team": "Titans",
-        "athleteId": "4369835"
-      }
-    ],
     "solomonthomas": [
       {
         "name": "Solomon Thomas",
@@ -24681,6 +23600,13 @@
         "athleteId": "4877034"
       }
     ],
+    "davidmartinrobinson": [
+      {
+        "name": "David Martin-Robinson",
+        "team": "Titans",
+        "athleteId": "4360978"
+      }
+    ],
     "wandalerobinson": [
       {
         "name": "Wan'Dale Robinson",
@@ -24700,6 +23626,13 @@
         "name": "Tyjae Spears",
         "team": "Titans",
         "athleteId": "4428557"
+      }
+    ],
+    "alontaetaylor": [
+      {
+        "name": "Alontae Taylor",
+        "team": "Titans",
+        "athleteId": "4369835"
       }
     ],
     "tommytownsend": [
@@ -24735,13 +23668,6 @@
         "name": "Mario Goodrich III",
         "team": "Titans",
         "athleteId": "4360318"
-      }
-    ],
-    "erickhallettii": [
-      {
-        "name": "Erick Hallett II",
-        "team": "Titans",
-        "athleteId": "4373320"
       }
     ],
     "jalynholmes": [
@@ -25066,6 +23992,13 @@
         "athleteId": "3943270"
       }
     ],
+    "danielekuale": [
+      {
+        "name": "Daniel Ekuale",
+        "team": "Commanders",
+        "athleteId": "3052059"
+      }
+    ],
     "javontaejeanbaptiste": [
       {
         "name": "Javontae Jean-Baptiste",
@@ -25192,13 +24125,6 @@
         "athleteId": "3886601"
       }
     ],
-    "deatrichwisejr": [
-      {
-        "name": "Deatrich Wise Jr.",
-        "team": "Commanders",
-        "athleteId": "2980080"
-      }
-    ],
     "tylerott": [
       {
         "name": "Tyler Ott",
@@ -25290,11 +24216,25 @@
         "athleteId": "3051890"
       }
     ],
+    "deatrichwisejr": [
+      {
+        "name": "Deatrich Wise Jr.",
+        "team": "Commanders",
+        "athleteId": "2980080"
+      }
+    ],
     "brandonaiyuk": [
       {
         "name": "Brandon Aiyuk",
         "team": "Commanders",
         "athleteId": "4360438"
+      }
+    ],
+    "daijahnanthony": [
+      {
+        "name": "Daijahn Anthony",
+        "team": "Commanders",
+        "athleteId": "4874448"
       }
     ],
     "rickybarber": [
@@ -25325,13 +24265,6 @@
         "athleteId": "4692796"
       }
     ],
-    "danielekuale": [
-      {
-        "name": "Daniel Ekuale",
-        "team": "Commanders",
-        "athleteId": "3052059"
-      }
-    ],
     "juliangoodjones": [
       {
         "name": "Julian Good-Jones",
@@ -25344,13 +24277,6 @@
         "name": "Sam Hartman",
         "team": "Commanders",
         "athleteId": "4361994"
-      }
-    ],
-    "malikheath": [
-      {
-        "name": "Malik Heath",
-        "team": "Commanders",
-        "athleteId": "4689334"
       }
     ],
     "jauanjennings": [
@@ -25408,8 +24334,15 @@
         "team": "Commanders",
         "athleteId": "4258209"
       }
+    ],
+    "jerrytillery": [
+      {
+        "name": "Jerry Tillery",
+        "team": "Commanders",
+        "athleteId": "3863182"
+      }
     ]
   },
-  "rostersCheckedAt": "2026-12-29T01:53:51.419830+00:00",
+  "rostersCheckedAt": "2026-12-30T06:26:09.164802+00:00",
   "rosterStatus": "ok"
 }
