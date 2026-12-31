@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-  "lastSuccessfulUpdate": "2026-12-31T10:54:45.206092+00:00",
+  "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+  "lastSuccessfulUpdate": "2026-12-31T18:45:25.490539+00:00",
   "sources": [
     {
       "id": "sbd",
@@ -10,8 +10,8 @@
       "website": "https://www.sportsbettingdime.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-      "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+      "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00",
       "count": 6,
       "message": "Feed retrieved successfully"
     },
@@ -22,9 +22,9 @@
       "website": "https://www.bettingpros.com/nfl/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-      "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00",
-      "count": 54,
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+      "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00",
+      "count": 55,
       "message": "Feed retrieved successfully"
     },
     {
@@ -35,9 +35,9 @@
       "website": "https://www.cbssports.com/nfl/picks/experts/",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-      "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00",
-      "count": 80,
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+      "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00",
+      "count": 112,
       "message": "Public expert selections retrieved"
     },
     {
@@ -48,7 +48,7 @@
       "website": "https://www.covers.com/nfl",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
       "lastSuccessAt": "2026-12-10T09:37:02.790983+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -62,8 +62,8 @@
       "articlePattern": "/nfl-picks/[^/]+prediction[^/]+/$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-      "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+      "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00",
       "count": 11,
       "message": "Public expert selections retrieved"
     },
@@ -76,7 +76,7 @@
       "articlePattern": "/picks/nfl/(?:picks-against-the-spread-ats-predictions|player-props)-week-\\d+-\\d{4}/$",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
       "lastSuccessAt": "2026-12-13T17:41:58.083580+00:00",
       "count": 0,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -90,7 +90,7 @@
       "articlePattern": "/us/nfl/news/nfl-picks-predictions-against-spread-week-\\d+/",
       "enabled": true,
       "status": "unavailable",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
       "lastSuccessAt": "2026-12-29T09:35:38.006815+00:00",
       "count": 1,
       "message": "Publisher feed unavailable. Retaining earlier articles. No current picks could be verified"
@@ -104,13 +104,1536 @@
       "articlePattern": "/football/article/(?:nfl-picks-and-props|[^/]*odds-picks-and-predictions|[^/]*betting-odds-picks-and-predictions)[^/]+$",
       "enabled": true,
       "status": "ok",
-      "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-      "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00",
+      "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+      "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00",
       "count": 3,
       "message": "Public expert selections retrieved"
     }
   ],
   "articles": [
+    {
+      "id": "faa585cb3fd56b01",
+      "title": "NFL Ravens vs Bengals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Ravens +10.5",
+          "market": "Spread",
+          "context": "Ravens vs Bengals",
+          "eventDate": "2026-12-31",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Ravens",
+        "Bengals"
+      ]
+    },
+    {
+      "id": "cd703e81d290ea67",
+      "title": "NFL Ravens vs Bengals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bengals -10.5",
+          "market": "Spread",
+          "context": "Ravens vs Bengals",
+          "eventDate": "2026-12-31",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Ravens",
+        "Bengals"
+      ]
+    },
+    {
+      "id": "f4067c91e9ea1e30",
+      "title": "NFL Commanders vs Jaguars expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Commanders +6.5",
+          "market": "Spread",
+          "context": "Commanders vs Jaguars",
+          "eventDate": "2027-01-02",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873160",
+            "startAt": "2027-01-02T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Jaguars",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Jacksonville Jaguars",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Jaguars",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "eb5f194d597eff7a",
+      "title": "NFL Commanders vs Jaguars expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Jaguars -6.5",
+          "market": "Spread",
+          "context": "Commanders vs Jaguars",
+          "eventDate": "2027-01-02",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873160",
+            "startAt": "2027-01-02T21:30Z",
+            "state": "pre",
+            "teams": [
+              "Jaguars",
+              "Commanders"
+            ],
+            "matchup": "Washington Commanders at Jacksonville Jaguars",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Jaguars",
+        "Commanders"
+      ]
+    },
+    {
+      "id": "239fb29a28de2d0f",
+      "title": "NFL Chiefs vs Chargers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Chargers +7",
+          "market": "Spread",
+          "context": "Chiefs vs Chargers",
+          "eventDate": "2027-01-02",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873158",
+            "startAt": "2027-01-03T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Chargers",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Chargers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chiefs",
+        "Chargers"
+      ]
+    },
+    {
+      "id": "d2171f4755d68bfe",
+      "title": "NFL Chiefs vs Chargers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Chiefs -7",
+          "market": "Spread",
+          "context": "Chiefs vs Chargers",
+          "eventDate": "2027-01-02",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873158",
+            "startAt": "2027-01-03T01:00Z",
+            "state": "pre",
+            "teams": [
+              "Chargers",
+              "Chiefs"
+            ],
+            "matchup": "Kansas City Chiefs at Los Angeles Chargers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Chiefs",
+        "Chargers"
+      ]
+    },
+    {
+      "id": "5dd8170a2e2214c0",
+      "title": "NFL Bills vs Dolphins expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bills -17",
+          "market": "Spread",
+          "context": "Bills vs Dolphins",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873161",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Dolphins",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at Miami Dolphins",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "0c123c3387fbd3e6",
+      "title": "NFL Bills vs Dolphins expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bills -17",
+          "market": "Spread",
+          "context": "Bills vs Dolphins",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873161",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Dolphins",
+              "Bills"
+            ],
+            "matchup": "Buffalo Bills at Miami Dolphins",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bills",
+        "Dolphins"
+      ]
+    },
+    {
+      "id": "1ee38e2b23479168",
+      "title": "NFL Colts vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Colts +4.5",
+          "market": "Spread",
+          "context": "Colts vs Browns",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873162",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Cleveland Browns",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Browns",
+        "Colts"
+      ]
+    },
+    {
+      "id": "3cca375de0af382a",
+      "title": "NFL Colts vs Browns expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Colts +4.5",
+          "market": "Spread",
+          "context": "Colts vs Browns",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873162",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Browns",
+              "Colts"
+            ],
+            "matchup": "Indianapolis Colts at Cleveland Browns",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Browns",
+        "Colts"
+      ]
+    },
+    {
+      "id": "6f70c5cf93b448a5",
+      "title": "NFL Rams vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Rams -3.5",
+          "market": "Spread",
+          "context": "Rams vs Buccaneers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873159",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Rams"
+            ],
+            "matchup": "Los Angeles Rams at Tampa Bay Buccaneers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Rams",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "365a91ef37f477f1",
+      "title": "NFL Rams vs Buccaneers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Buccaneers +3.5",
+          "market": "Spread",
+          "context": "Rams vs Buccaneers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873159",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Buccaneers",
+              "Rams"
+            ],
+            "matchup": "Los Angeles Rams at Tampa Bay Buccaneers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Rams",
+        "Buccaneers"
+      ]
+    },
+    {
+      "id": "a11ec65abe80e33c",
+      "title": "NFL Vikings vs Jets expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Jets +4.5",
+          "market": "Spread",
+          "context": "Vikings vs Jets",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873163",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Jets",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New York Jets",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Vikings",
+        "Jets"
+      ]
+    },
+    {
+      "id": "d3400b80f12812b6",
+      "title": "NFL Vikings vs Jets expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Jets +4.5",
+          "market": "Spread",
+          "context": "Vikings vs Jets",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873163",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Jets",
+              "Vikings"
+            ],
+            "matchup": "Minnesota Vikings at New York Jets",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Vikings",
+        "Jets"
+      ]
+    },
+    {
+      "id": "6308105315295110",
+      "title": "NFL Saints vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Saints -3",
+          "market": "Spread",
+          "context": "Saints vs Falcons",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873164",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Saints"
+            ],
+            "matchup": "New Orleans Saints at Atlanta Falcons",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Saints"
+      ]
+    },
+    {
+      "id": "f786ce2a947bc6e0",
+      "title": "NFL Saints vs Falcons expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Saints -3",
+          "market": "Spread",
+          "context": "Saints vs Falcons",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873164",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Falcons",
+              "Saints"
+            ],
+            "matchup": "New Orleans Saints at Atlanta Falcons",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Falcons",
+        "Saints"
+      ]
+    },
+    {
+      "id": "09310e3dbe001bd8",
+      "title": "NFL Giants vs Cowboys expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Cowboys -3",
+          "market": "Spread",
+          "context": "Giants vs Cowboys",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873165",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Cowboys",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Dallas Cowboys",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Giants"
+      ]
+    },
+    {
+      "id": "aa9f617741553e85",
+      "title": "NFL Giants vs Cowboys expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Cowboys -3",
+          "market": "Spread",
+          "context": "Giants vs Cowboys",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873165",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Cowboys",
+              "Giants"
+            ],
+            "matchup": "New York Giants at Dallas Cowboys",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cowboys",
+        "Giants"
+      ]
+    },
+    {
+      "id": "e2ac1eed1793a763",
+      "title": "NFL Steelers vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Titans +1.5",
+          "market": "Spread",
+          "context": "Steelers vs Titans",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873166",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Steelers"
+            ],
+            "matchup": "Pittsburgh Steelers at Tennessee Titans",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Steelers",
+        "Titans"
+      ]
+    },
+    {
+      "id": "d516b9d6d420d63e",
+      "title": "NFL Steelers vs Titans expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Steelers -1.5",
+          "market": "Spread",
+          "context": "Steelers vs Titans",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873166",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Titans",
+              "Steelers"
+            ],
+            "matchup": "Pittsburgh Steelers at Tennessee Titans",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Steelers",
+        "Titans"
+      ]
+    },
+    {
+      "id": "5d37c194d0b4c540",
+      "title": "NFL Seahawks vs Panthers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Panthers +3",
+          "market": "Spread",
+          "context": "Seahawks vs Panthers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873167",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Panthers",
+              "Seahawks"
+            ],
+            "matchup": "Seattle Seahawks at Carolina Panthers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "21df4b73cab4d8ae",
+      "title": "NFL Seahawks vs Panthers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Seahawks -3",
+          "market": "Spread",
+          "context": "Seahawks vs Panthers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873167",
+            "startAt": "2027-01-03T18:00Z",
+            "state": "pre",
+            "teams": [
+              "Panthers",
+              "Seahawks"
+            ],
+            "matchup": "Seattle Seahawks at Carolina Panthers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Panthers",
+        "Seahawks"
+      ]
+    },
+    {
+      "id": "57c0435c79512d7a",
+      "title": "NFL Raiders vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Raiders -5.5",
+          "market": "Spread",
+          "context": "Raiders vs Cardinals",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873168",
+            "startAt": "2027-01-03T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Arizona Cardinals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Raiders"
+      ]
+    },
+    {
+      "id": "7d20fff8d844a0b8",
+      "title": "NFL Raiders vs Cardinals expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Cardinals +5.5",
+          "market": "Spread",
+          "context": "Raiders vs Cardinals",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873168",
+            "startAt": "2027-01-03T21:05Z",
+            "state": "pre",
+            "teams": [
+              "Cardinals",
+              "Raiders"
+            ],
+            "matchup": "Las Vegas Raiders at Arizona Cardinals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Cardinals",
+        "Raiders"
+      ]
+    },
+    {
+      "id": "f7abe9b4d9c50ddd",
+      "title": "NFL Lions vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Lions +4.5",
+          "market": "Spread",
+          "context": "Lions vs Bears",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873169",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Chicago Bears",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Lions"
+      ]
+    },
+    {
+      "id": "b194fb7d7837c699",
+      "title": "NFL Lions vs Bears expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Bears -4.5",
+          "market": "Spread",
+          "context": "Lions vs Bears",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873169",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "Bears",
+              "Lions"
+            ],
+            "matchup": "Detroit Lions at Chicago Bears",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Bears",
+        "Lions"
+      ]
+    },
+    {
+      "id": "445009b03c795420",
+      "title": "NFL Eagles vs 49ers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Eagles +17.5",
+          "market": "Spread",
+          "context": "Eagles vs 49ers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873170",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "49ers",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at San Francisco 49ers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Eagles",
+        "49ers"
+      ]
+    },
+    {
+      "id": "8c94dc2f9eb70732",
+      "title": "NFL Eagles vs 49ers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "49ers -17.5",
+          "market": "Spread",
+          "context": "Eagles vs 49ers",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873170",
+            "startAt": "2027-01-03T21:25Z",
+            "state": "pre",
+            "teams": [
+              "49ers",
+              "Eagles"
+            ],
+            "matchup": "Philadelphia Eagles at San Francisco 49ers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Eagles",
+        "49ers"
+      ]
+    },
+    {
+      "id": "d933072eb481aaba",
+      "title": "NFL Broncos vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Broncos -3",
+          "market": "Spread",
+          "context": "Broncos vs Patriots",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873157",
+            "startAt": "2027-01-04T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Broncos"
+            ],
+            "matchup": "Denver Broncos at New England Patriots",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "9d47c73a3d6c4c69",
+      "title": "NFL Broncos vs Patriots expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Patriots +3",
+          "market": "Spread",
+          "context": "Broncos vs Patriots",
+          "eventDate": "2027-01-03",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873157",
+            "startAt": "2027-01-04T01:20Z",
+            "state": "pre",
+            "teams": [
+              "Patriots",
+              "Broncos"
+            ],
+            "matchup": "Denver Broncos at New England Patriots",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Broncos",
+        "Patriots"
+      ]
+    },
+    {
+      "id": "c86ccc4badfb83e0",
+      "title": "NFL Texans vs Packers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Dave Richard",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Texans +3.5",
+          "market": "Spread",
+          "context": "Texans vs Packers",
+          "eventDate": "2027-01-04",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873171",
+            "startAt": "2027-01-05T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Packers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Green Bay Packers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Texans"
+      ]
+    },
+    {
+      "id": "f00ebab403ce90b7",
+      "title": "NFL Texans vs Packers expert spread pick",
+      "url": "https://www.cbssports.com/nfl/picks/experts/",
+      "publisher": "CBS Sports",
+      "sourceId": "cbs",
+      "author": "Jamey Eisenberg",
+      "publishedAt": "2026-12-31T18:45:25.490539+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
+      "timestampType": "observed",
+      "picks": [
+        {
+          "selection": "Packers -3.5",
+          "market": "Spread",
+          "context": "Texans vs Packers",
+          "eventDate": "2027-01-04",
+          "method": "Named analyst selection on public CBS board",
+          "event": {
+            "id": "401873171",
+            "startAt": "2027-01-05T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Packers",
+              "Texans"
+            ],
+            "matchup": "Houston Texans at Green Bay Packers",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Spread"
+      ],
+      "teams": [
+        "Packers",
+        "Texans"
+      ]
+    },
+    {
+      "id": "0304df8bb8f94553",
+      "title": "Ravens vs. Bengals: NFL Thursday Night Football (Week 17)",
+      "url": "https://www.bettingpros.com/articles/ravens-vs-bengals-nfl-thursday-night-football-week-17/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Andrew Erickson",
+      "publishedAt": "2026-12-31T12:28:08+00:00",
+      "picks": [
+        {
+          "selection": "Cincinnati Bengals -10.5",
+          "market": "Other",
+          "context": "NFL Thursday Night Football Betting Primer: Ravens at Bengals (Week 17)",
+          "method": "Explicit selection in publisher feed",
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Bengals",
+        "Ravens"
+      ]
+    },
+    {
+      "id": "d82fed19cd2f4798",
+      "title": "Bengals vs. Ravens: NFL Thursday Night Football Same Game Parlay",
+      "url": "https://www.bettingpros.com/articles/bengals-vs-ravens-nfl-thursday-night-football-same-game-parlay-week-17-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Richard Janvrin",
+      "publishedAt": "2026-12-31T12:27:46+00:00",
+      "picks": [],
+      "parlays": [
+        {
+          "label": "Expert parlay",
+          "americanOdds": 700,
+          "legs": [
+            {
+              "selection": "Baltimore Ravens +10.5 (-109)",
+              "market": "Other",
+              "context": "Best Same Game Parlay for Thursday Night Football: Bengals vs. Ravens",
+              "event": {
+                "id": "401873156",
+                "startAt": "2027-01-01T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Cincinnati Bengals",
+                "week": 17,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Zay Flowers Anytime TD (+195)",
+              "market": "Other",
+              "context": "Best Same Game Parlay for Thursday Night Football: Bengals vs. Ravens",
+              "event": {
+                "id": "401873156",
+                "startAt": "2027-01-01T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Cincinnati Bengals",
+                "week": 17,
+                "season": 2026
+              }
+            },
+            {
+              "selection": "Ja’Marr Chase Anytime TD (-150)",
+              "market": "Other",
+              "context": "Best Same Game Parlay for Thursday Night Football: Bengals vs. Ravens",
+              "event": {
+                "id": "401873156",
+                "startAt": "2027-01-01T01:15Z",
+                "state": "pre",
+                "teams": [
+                  "Bengals",
+                  "Ravens"
+                ],
+                "matchup": "Baltimore Ravens at Cincinnati Bengals",
+                "week": 17,
+                "season": 2026
+              }
+            }
+          ]
+        }
+      ],
+      "markets": [
+        "Other"
+      ],
+      "teams": [
+        "Bengals",
+        "Ravens"
+      ]
+    },
+    {
+      "id": "835ba963900bf857",
+      "title": "Ravens vs. Bengals: NFL Thursday Night Football TD Scorer Picks",
+      "url": "https://www.bettingpros.com/articles/ravens-vs-bengals-nfl-thursday-night-football-td-scorer-picks-week-17-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Mike Spector",
+      "publishedAt": "2026-12-31T12:27:42+00:00",
+      "picks": [
+        {
+          "selection": "Mike Gesicki First Touchdown Scorer ( +1100 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football TD Scorers Picks: Ravens vs. Bengals",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Mike Gesicki",
+            "team": "Bengals",
+            "athleteId": "3116164"
+          },
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Zay Flowers Anytime Touchdown Scorer ( +185 )",
+          "market": "Props",
+          "context": "NFL Thursday Night Football TD Scorers Picks: Ravens vs. Bengals",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Zay Flowers",
+            "team": "Ravens",
+            "athleteId": "4429615"
+          },
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Bengals",
+        "Ravens"
+      ]
+    },
+    {
+      "id": "9b9ff51f507b9143",
+      "title": "Ravens vs. Bengals: NFL Thursday Night Football Player Props & Bets (Week 17)",
+      "url": "https://www.bettingpros.com/articles/ravens-vs-bengals-nfl-thursday-night-football-player-props-bets-week-17-2026/",
+      "publisher": "BettingPros",
+      "sourceId": "bettingpros",
+      "author": "Steve Krebs",
+      "publishedAt": "2026-12-31T12:27:39+00:00",
+      "picks": [
+        {
+          "selection": "Justice Hill 65+ Rushing & Receiving Yards (-111)",
+          "market": "Props",
+          "context": "NFL Player Props & Picks: Ravens vs. Bengals (Thursday Night Football)",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Justice Hill",
+            "team": "Ravens",
+            "athleteId": "4038441"
+          },
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        },
+        {
+          "selection": "Joe Burrow 1+ First-Quarter Passing Touchdown (-110)",
+          "market": "Props",
+          "context": "NFL Player Props & Picks: Ravens vs. Bengals (Thursday Night Football)",
+          "method": "Explicit selection in publisher feed",
+          "player": {
+            "name": "Joe Burrow",
+            "team": "Bengals",
+            "athleteId": "3915511"
+          },
+          "event": {
+            "id": "401873156",
+            "startAt": "2027-01-01T01:15Z",
+            "state": "pre",
+            "teams": [
+              "Bengals",
+              "Ravens"
+            ],
+            "matchup": "Baltimore Ravens at Cincinnati Bengals",
+            "week": 17,
+            "season": 2026
+          }
+        }
+      ],
+      "parlays": [],
+      "markets": [
+        "Props"
+      ],
+      "teams": [
+        "Bengals",
+        "Ravens"
+      ]
+    },
     {
       "id": "ef734e89e6a0132b",
       "title": "Ravens vs. Bengals Thursday Night Football Best NFL Player Props (12/31)",
@@ -207,11 +1730,11 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "Bengals -8.5",
+          "selection": "Bengals -10.5",
           "market": "Spread",
           "context": "Ravens vs Bengals",
           "eventDate": "2026-12-31",
@@ -247,7 +1770,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -287,7 +1810,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -327,7 +1850,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -367,7 +1890,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -407,7 +1930,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -447,7 +1970,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -487,7 +2010,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -527,7 +2050,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -567,7 +2090,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -607,7 +2130,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -647,7 +2170,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -687,7 +2210,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -727,7 +2250,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -767,7 +2290,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -807,7 +2330,7 @@
       "sourceId": "cbs",
       "author": "Pete Prisco",
       "publishedAt": "2026-12-30T15:10:03.262755+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1010,11 +2533,11 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "Bengals -8.5",
+          "selection": "Bengals -10.5",
           "market": "Spread",
           "context": "Ravens vs Bengals",
           "eventDate": "2026-12-31",
@@ -1050,11 +2573,11 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "Bengals -8.5",
+          "selection": "Bengals -10.5",
           "market": "Spread",
           "context": "Ravens vs Bengals",
           "eventDate": "2026-12-31",
@@ -1090,11 +2613,11 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "Bengals -8.5",
+          "selection": "Bengals -10.5",
           "market": "Spread",
           "context": "Ravens vs Bengals",
           "eventDate": "2026-12-31",
@@ -1130,11 +2653,11 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
-          "selection": "Bengals -8.5",
+          "selection": "Bengals -10.5",
           "market": "Spread",
           "context": "Ravens vs Bengals",
           "eventDate": "2026-12-31",
@@ -1170,7 +2693,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1210,7 +2733,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1250,7 +2773,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1290,7 +2813,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1330,7 +2853,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1370,7 +2893,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1410,7 +2933,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1450,7 +2973,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1490,7 +3013,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1530,7 +3053,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1570,7 +3093,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1610,7 +3133,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1650,7 +3173,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1690,7 +3213,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1730,7 +3253,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1770,7 +3293,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1810,7 +3333,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1850,7 +3373,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1890,7 +3413,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1930,7 +3453,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -1970,7 +3493,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2010,7 +3533,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2050,7 +3573,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2090,7 +3613,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2130,7 +3653,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2170,7 +3693,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2210,7 +3733,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2250,7 +3773,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2290,7 +3813,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2330,7 +3853,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2370,7 +3893,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2410,7 +3933,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2450,7 +3973,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2490,7 +4013,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2530,7 +4053,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2570,7 +4093,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2610,7 +4133,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2650,7 +4173,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2690,7 +4213,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2730,7 +4253,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2770,7 +4293,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2810,7 +4333,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2850,7 +4373,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2890,7 +4413,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2930,7 +4453,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -2970,7 +4493,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3010,7 +4533,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3050,7 +4573,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3090,7 +4613,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3130,7 +4653,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3170,7 +4693,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3210,7 +4733,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3250,7 +4773,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3290,7 +4813,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3330,7 +4853,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3370,7 +4893,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3410,7 +4933,7 @@
       "sourceId": "cbs",
       "author": "Jared Dubin",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3450,7 +4973,7 @@
       "sourceId": "cbs",
       "author": "Ryan Wilson",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3490,7 +5013,7 @@
       "sourceId": "cbs",
       "author": "John Breech",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -3530,7 +5053,7 @@
       "sourceId": "cbs",
       "author": "Tyler Sullivan",
       "publishedAt": "2026-12-29T18:00:08.644137+00:00",
-      "observedAt": "2026-12-31T10:54:45.206092+00:00",
+      "observedAt": "2026-12-31T18:45:25.490539+00:00",
       "timestampType": "observed",
       "picks": [
         {
@@ -6111,135 +7634,6 @@
       ]
     },
     {
-      "id": "f174dca0c31aba70",
-      "title": "Patriots vs. Chiefs: NFL Monday Night Football Player Props & Predictions",
-      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-player-props-predictions-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Matt MacKay",
-      "publishedAt": "2026-12-21T17:22:53+00:00",
-      "picks": [
-        {
-          "selection": "DeMario Douglas 20+ Receiving Yards ( -150 )",
-          "market": "Props",
-          "context": "Best NFL Monday Night Football Player Prop Bets – Week 15: Patriots vs. Chiefs",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "DeMario Douglas",
-            "team": "Patriots",
-            "athleteId": "4427095"
-          },
-          "event": null
-        },
-        {
-          "selection": "Rhamondre Stevenson 50+ Rushing Yards ( -118 )",
-          "market": "Props",
-          "context": "Best NFL Monday Night Football Player Prop Bets – Week 15: Patriots vs. Chiefs",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Rhamondre Stevenson",
-            "team": "Patriots",
-            "athleteId": "4569173"
-          },
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Chiefs",
-        "Patriots"
-      ]
-    },
-    {
-      "id": "c86c25e63dae9e55",
-      "title": "NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs",
-      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Mike Fanelli",
-      "publishedAt": "2026-12-21T12:15:13+00:00",
-      "picks": [
-        {
-          "selection": "New England Patriots First TD Scorer: Eli Raridon (+1200)",
-          "market": "Props",
-          "context": "NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Eli Raridon",
-            "team": "Patriots",
-            "athleteId": "4831959"
-          },
-          "event": null
-        },
-        {
-          "selection": "Kansas City Chiefs First TD Scorer: Kenneth Walker III (+190)",
-          "market": "Props",
-          "context": "NFL Monday Night Football Anytime & First TD Scorers: Patriots vs. Chiefs",
-          "method": "Explicit selection in publisher feed",
-          "player": {
-            "name": "Kenneth Walker III",
-            "team": "Chiefs",
-            "athleteId": "4567048"
-          },
-          "event": null
-        }
-      ],
-      "parlays": [],
-      "markets": [
-        "Props"
-      ],
-      "teams": [
-        "Chiefs",
-        "Patriots"
-      ]
-    },
-    {
-      "id": "5e84b2449700f40a",
-      "title": "Patriots vs. Chiefs: NFL Monday Night Football Same Game Parlay",
-      "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-same-game-parlay-week-15-2026/",
-      "publisher": "BettingPros",
-      "sourceId": "bettingpros",
-      "author": "Dan Servodidio",
-      "publishedAt": "2026-12-21T12:15:06+00:00",
-      "picks": [],
-      "parlays": [
-        {
-          "label": "Expert parlay",
-          "americanOdds": 500,
-          "legs": [
-            {
-              "selection": "Josh Downs 40+ Receiving Yards (-120)",
-              "market": "Props",
-              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
-              "event": null
-            },
-            {
-              "selection": "Hunter Henry 30+ Receiving Yards (+111)",
-              "market": "Props",
-              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
-              "event": null
-            },
-            {
-              "selection": "Rhamondre Stevenson Over 2.5 Receptions (-169)",
-              "market": "Props",
-              "context": "What is the best same-game parlay for New England Patriots at Kansas City Chiefs?",
-              "event": null
-            }
-          ]
-        }
-      ],
-      "markets": [
-        "Other"
-      ],
-      "teams": [
-        "Chiefs",
-        "Patriots"
-      ]
-    },
-    {
       "id": "28d7738c679733b0",
       "title": "NFL Picks and Props for Week 15 Sunday Slate",
       "url": "https://www.rotowire.com/football/article/nfl-picks-and-props-for-week-15-sunday-slate-152564",
@@ -6659,8 +8053,8 @@
   ],
   "scheduleStatus": {
     "status": "ok",
-    "checkedAt": "2026-12-31T10:54:45.206092+00:00",
-    "lastSuccessAt": "2026-12-31T10:54:45.206092+00:00"
+    "checkedAt": "2026-12-31T18:45:25.490539+00:00",
+    "lastSuccessAt": "2026-12-31T18:45:25.490539+00:00"
   },
   "playerTeams": {
     "joeyaguilar": [
